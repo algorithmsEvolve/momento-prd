@@ -317,18 +317,11 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#wf-tamu">Wireframe Undangan Tamu</a>
     <a class="l2" href="#wf-habis">Masa Aktif Habis</a>
   </div></div>
-  <div class="grp"><div class="gh"><a href="#web-wireframe">11. Wireframe</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
-    <a class="l2" href="#wfa-landing">Landing Page</a>
-    <a class="l2" href="#wfa-harga">Harga &amp; Estimasi</a>
-    <a class="l2" href="#wfa-pesan">Pemesanan</a>
-    <a class="l2" href="#wfa-admin">Admin Page</a>
-    <a class="l2" href="#wfa-client">Client Page</a>
-    <a class="l2" href="#wfa-undangan">Digital Invitation</a>
-  </div></div>
+  <div class="grp"><div class="gh"><a href="prototype.html" target="_blank" rel="noopener">11. Wireframe ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.72 · 20 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.73 · 20 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -373,7 +366,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <a href="#web-admin"><span class="no">8</span><b>Admin Page</b><span class="d">Pembagian fitur dan wireframe admin.</span><span class="go">Buka →</span></a>
 <a href="#web-client"><span class="no">9</span><b>Client Page</b><span class="d">Dashboard client, isi data pesanan, progres, tagihan.</span><span class="go">Buka →</span></a>
 <a href="#web-undangan"><span class="no">10</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
-<a href="#web-wireframe"><span class="no">11</span><b>Wireframe</b><span class="d">Semua wireframe mobile dan desktop dalam satu tempat.</span><span class="go">Buka →</span></a>
+<a href="prototype.html" target="_blank" rel="noopener"><span class="no">11</span><b>Wireframe</b><span class="d">Prototype yang bisa diklik: semua layar mobile dan desktop dalam satu tampilan.</span><span class="go">Buka di tab baru ↗</span></a>
 </div>
 
 <div class="gh2" id="rl-log">Catatan Update</div>
@@ -13253,68 +13246,6 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <li>Nomor WA tamu disamarkan 1 tahun setelah ditutup, tetap berlaku di layar 2.</li>
 </ul></div>
 <!-- CASES START -->
-</section>
-<section class="pg"><h2 id="web-wireframe">11. Wireframe</h2>
-<p class="muted"><b>Tujuan.</b> Semua wireframe dari bagian 5 sampai 10 disatukan di sini supaya mudah dilihat berurutan. Isinya sama dengan yang ada di tiap bagian, jadi kalau ada perubahan, cukup satu tempat yang diperbarui. Klik kartu untuk melihat wireframe, lalu pilih Mobile atau Desktop.</p>
-<div class="wfv" id="wfv">
-  <div class="wfv-top"><div><b id="wfv-t">Beranda</b><small id="wfv-s"></small></div>
-    <div class="wfv-seg" role="group" aria-label="Tampilan"><button type="button" data-d="m" class="on">Mobile</button><button type="button" data-d="d">Desktop</button></div></div>
-  <div class="wfv-stage" id="wfv-stage"><iframe id="wfv-f" title="Pratinjau wireframe" style="height:1000px"></iframe></div>
-</div>
-<div id="wfv-list"></div>
-<style>
-.wfv{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;margin:12px 0 22px;scroll-margin-top:12px}
-.wfv-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--soft);flex-wrap:wrap}
-.wfv-top b{display:block;font-size:17px}.wfv-top small{color:var(--mute);font-size:13.5px}
-.wfv-seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card)}
-.wfv-seg button{font:inherit;font-size:14.5px;padding:8px 18px;min-height:40px;border:0;background:transparent;color:var(--ink);cursor:pointer}
-.wfv-seg button.on{background:var(--acc);color:#fff;font-weight:600}
-.wfv-stage{display:flex;justify-content:center;background:var(--soft)}
-.wfv-stage iframe{width:100%;max-width:100%;transition:max-width .2s}
-.wfv-stage.m iframe{max-width:440px}
-.wfv-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:8px 0 18px}
-.wfv-g button{font:inherit;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:56px;cursor:pointer}
-.wfv-g button:hover{border-color:var(--acc)}
-.wfv-g button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
-.wfv-g button b{display:block;font-size:15.5px}.wfv-g button small{color:var(--mute);font-size:13px}
-.wfv-link{font-size:14px}
-</style>
-<script>
-(function(){
-var G=[
-['wfa-landing','Landing Page (5)',[['Beranda','beranda','beranda-desktop'],['Produk Undangan Digital','produk-undangan','produk-undangan-desktop'],['Produk Sewa Seserahan','produk-seserahan','produk-seserahan-desktop'],['Produk Frame Mahar','produk-mahar','produk-mahar-desktop'],['Produk WCC & MC','produk-wcc','produk-wcc-desktop'],['Testimoni','testimoni','testimoni-desktop'],['FAQ','qna','qna-desktop']]],
-['wfa-harga','Harga & Estimasi (6)',[['Halaman Harga','pricelist','pricelist-desktop'],['Estimasi Harga','estimasi','estimasi-desktop']]],
-['wfa-pesan','Pemesanan (7)',[['Masuk dengan Google','masuk','masuk-desktop'],['Halaman Error','galat','galat-desktop'],['Alur Pemesanan','pemesanan','pemesanan-desktop'],['Halaman Bayar','bayar','bayar-desktop']]],
-['wfa-admin','Admin Page (8)',[['Admin Page','admin-hp','admin'],['Konfirmasi Pembayaran','admin-bayar','admin-bayar-desktop'],['Kelebihan dan Refund','admin-refund','admin-refund-desktop']]],
-['wfa-client','Client Page (9)',[['Client Page','client','client-desktop'],['Tracking Status Pesanan','tracking','tracking-desktop'],['Form Pesanan','isi-data','isi-data-desktop']]],
-['wfa-undangan','Digital Invitation (10)',[['Undangan untuk Tamu','undangan-tamu','undangan-tamu-desktop'],['Masa Aktif Habis','undangan-habis','undangan-habis-desktop']]]];
-var dev='m',cur=null,fr=document.getElementById('wfv-f'),st=document.getElementById('wfv-stage'),box=document.getElementById('wfv'),list=document.getElementById('wfv-list');
-function src(k){return document.querySelector('main iframe[data-wf="'+k+'"]')}
-function where(el){var c=[].slice.call(document.querySelectorAll('main h2[id],main h3[id],main h4[id],main details[id]')).filter(function(e){return e!==el&&(e.compareDocumentPosition(el)&4)});return c.length?c[c.length-1].id:''}
-function show(){
- if(!cur)return;
- var k=dev==='m'?cur[1]:cur[2],o=src(k);
- document.getElementById('wfv-t').textContent=cur[0];
- var a=o?where(o):'',sub=document.getElementById('wfv-s');
- sub.innerHTML=(dev==='m'?'Tampilan mobile':'Tampilan desktop')+(a?' · <a class="wfv-link" href="#'+a+'">Lihat di bagian aslinya</a>':'');
- st.className='wfv-stage '+dev;
- fr.removeAttribute('srcdoc');fr.removeAttribute('src');
- if(!o)return;
- if(o.hasAttribute('srcdoc'))fr.setAttribute('srcdoc',o.getAttribute('srcdoc'));else fr.setAttribute('src',o.getAttribute('src'));
- var h=o.style.height;if(h)fr.style.height=h;
- [].forEach.call(list.querySelectorAll('button'),function(b){b.classList.toggle('on',b.__e===cur)});
-}
-G.forEach(function(g){
- var h=document.createElement('h3');h.id=g[0];h.className='st';h.textContent=g[1];list.appendChild(h);
- var d=document.createElement('div');d.className='wfv-g';
- g[2].forEach(function(e){var b=document.createElement('button');b.type='button';b.__e=e;b.innerHTML='<b></b><small>Mobile dan desktop</small>';b.firstChild.textContent=e[0];
-  b.onclick=function(){cur=e;show();box.scrollIntoView({behavior:'smooth',block:'start'})};d.appendChild(b)});
- list.appendChild(d);
-});
-[].forEach.call(box.querySelectorAll('.wfv-seg button'),function(b){b.onclick=function(){dev=b.getAttribute('data-d');[].forEach.call(box.querySelectorAll('.wfv-seg button'),function(x){x.classList.toggle('on',x===b)});show()}});
-cur=G[0][2][0];show();
-})();
-</script>
 </section>
 <div class="pnav" id="pnav"></div>
 <footer>Disusun oleh Levi untuk Momento · 15 Desember 2026. Wireframe low-fidelity: fokus ke susunan, alur, dan hitungan harga, bukan warna atau font final.</footer>
