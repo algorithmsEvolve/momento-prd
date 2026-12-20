@@ -317,10 +317,18 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#wf-tamu">Wireframe Undangan Tamu</a>
     <a class="l2" href="#wf-habis">Masa Aktif Habis</a>
   </div></div>
+  <div class="grp"><div class="gh"><a href="#web-wireframe">11. Wireframe</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#wfa-landing">Landing Page</a>
+    <a class="l2" href="#wfa-harga">Harga &amp; Estimasi</a>
+    <a class="l2" href="#wfa-pesan">Pemesanan</a>
+    <a class="l2" href="#wfa-admin">Admin Page</a>
+    <a class="l2" href="#wfa-client">Client Page</a>
+    <a class="l2" href="#wfa-undangan">Digital Invitation</a>
+  </div></div>
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.71 · 20 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.72 · 20 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -365,6 +373,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <a href="#web-admin"><span class="no">8</span><b>Admin Page</b><span class="d">Pembagian fitur dan wireframe admin.</span><span class="go">Buka →</span></a>
 <a href="#web-client"><span class="no">9</span><b>Client Page</b><span class="d">Dashboard client, isi data pesanan, progres, tagihan.</span><span class="go">Buka →</span></a>
 <a href="#web-undangan"><span class="no">10</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
+<a href="#web-wireframe"><span class="no">11</span><b>Wireframe</b><span class="d">Semua wireframe mobile dan desktop dalam satu tempat.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2" id="rl-log">Catatan Update</div>
@@ -1094,7 +1103,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Beranda Mobile"></iframe></div>
+</script></body></html>" data-wf="beranda" style="height:1000px" loading="lazy" title="Wireframe Beranda Mobile"></iframe></div>
 <div class="frame" id="wf-beranda-desktop"><div class="bar"><span>Wireframe Beranda (Desktop)</span><a href="wf/beranda-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda Momento (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -1176,7 +1185,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;wa&quot; style=&quot;margin:10px 0 0;width:fit-content&quot;>Tombol WhatsApp mengambang (kanan bawah layar, tampil di semua halaman)</div><div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto di tiap section produk diatur dari admin (Konten landing page). Angka dan kutipan hanya contoh dari momento.web.id.</div><div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero dengan empat layanan, Apa Kata Mereka, section penuh per produk (bukan kartu), Hitung Budgetmu, footer. Section produk bergantian tata letaknya: judul tengah dengan strip foto (Seserahan, Mahar), teks dengan mockup HP (Undangan, WCC &amp;amp; MC). Selengkapnya ke halaman produk (5.2), Lihat semua testimoni ke 5.3, Pesan Sekarang ke Pemesanan (<a>7.1</a>).</div><div class=&quot;note&quot;><b>Tombol WhatsApp</b>Di desktop tombol mengambang di kanan bawah layar.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Beranda Desktop"></iframe></div>
+</body></html>" data-wf="beranda-desktop" style="height:1100px;width:100%" loading="lazy" title="Wireframe Beranda Desktop"></iframe></div>
 
 <h3 id="produk">5.2 Produk</h3>
 <p>Satu halaman untuk tiap produk. Tombol "Selengkapnya" di beranda dan menu Produk di navbar membuka halaman ini. Halaman produk tidak menampilkan harga dan tidak punya footer; harga dan add-on ada di halaman Harga dan Estimasi. Alur sebelum bertemu tombol (Coba Gratis, Cek Tgl Ketersediaan) punya wireframe sendiri di dalam tiap produk.</p>
@@ -1279,7 +1288,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Undangan Digital Mobile"></iframe></div>
+</script></body></html>" data-wf="produk-undangan" style="height:1000px" loading="lazy" title="Wireframe Undangan Digital Mobile"></iframe></div>
 <div class="frame"><div class="bar"><span>Wireframe Undangan Digital (Desktop)</span><a href="wf/produk-undangan-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan Digital (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -1370,7 +1379,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Publish</b>Tombol Publish mengarahkan ke Pemesanan, karena undangan contoh tidak bisa dibagikan. Data yang sudah diisi terbawa saat memesan.</div><div class=&quot;note&quot;><b>Batas coba</b>Galeri maksimal 5 foto, tanda Contoh selalu tampil.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Undangan Digital Desktop"></iframe></div></div></details>
+</body></html>" data-wf="produk-undangan-desktop" style="height:1100px;width:100%" loading="lazy" title="Wireframe Undangan Digital Desktop"></iframe></div></div></details>
 <details class="acc" id="produk-ses"><summary>5.2.2 Sewa Seserahan</summary><div class="accb">
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Bagian</th><th>Isi khusus</th></tr>
@@ -1461,7 +1470,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Sewa Seserahan Mobile"></iframe></div>
+</script></body></html>" data-wf="produk-seserahan" style="height:1000px" loading="lazy" title="Wireframe Sewa Seserahan Mobile"></iframe></div>
 <div class="frame"><div class="bar"><span>Wireframe Sewa Seserahan (Desktop)</span><a href="wf/produk-seserahan-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Sewa Seserahan (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -1549,7 +1558,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Tanpa menyebut client lain</b>Tipe yang tidak tersedia hanya abu-abu dengan keterangan &quot;Tidak tersedia di tanggal ini&quot;. Alasan (client lain) tidak ditampilkan (1.3).</div><div class=&quot;note&quot;><b>Pesan untuk tanggal ini</b>Membuka Pemesanan dengan tanggal acara sudah terisi.</div><div class=&quot;note&quot;><b>Tanggal lewat batas</b>Kalau tanggal lebih dekat dari H-45, tampil pesan &quot;Tanggal ini sudah lewat batas pemesanan&quot; dan saran hubungi admin.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Sewa Seserahan Desktop"></iframe></div></div></details>
+</body></html>" data-wf="produk-seserahan-desktop" style="height:1100px;width:100%" loading="lazy" title="Wireframe Sewa Seserahan Desktop"></iframe></div></div></details>
 <details class="acc" id="produk-mah"><summary>5.2.3 Frame Mahar</summary><div class="accb">
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Bagian</th><th>Isi khusus</th></tr>
@@ -1640,7 +1649,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Frame Mahar Mobile"></iframe></div>
+</script></body></html>" data-wf="produk-mahar" style="height:1000px" loading="lazy" title="Wireframe Frame Mahar Mobile"></iframe></div>
 <div class="frame"><div class="bar"><span>Wireframe Frame Mahar (Desktop)</span><a href="wf/produk-mahar-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Frame Mahar (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -1728,7 +1737,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Hasil</b>Hanya status tanggal. Model dan ukuran dipilih saat pemesanan karena kuota dihitung per client, bukan per model (1.3).</div><div class=&quot;note&quot;><b>Tanpa menyebut client lain</b>Tanggal penuh tidak menjelaskan alasannya.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Frame Mahar Desktop"></iframe></div></div></details>
+</body></html>" data-wf="produk-mahar-desktop" style="height:1100px;width:100%" loading="lazy" title="Wireframe Frame Mahar Desktop"></iframe></div></div></details>
 <details class="acc" id="produk-wcc"><summary>5.2.4 WCC &amp; MC</summary><div class="accb">
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Bagian</th><th>Isi khusus</th></tr>
@@ -1811,7 +1820,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe WCC &amp; MC Mobile"></iframe></div>
+</script></body></html>" data-wf="produk-wcc" style="height:1000px" loading="lazy" title="Wireframe WCC &amp; MC Mobile"></iframe></div>
 <div class="frame"><div class="bar"><span>Wireframe WCC &amp; MC (Desktop)</span><a href="wf/produk-wcc-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe WCC &amp; MC (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -1893,7 +1902,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;wa&quot; style=&quot;margin:10px 0 0;width:fit-content&quot;>Tombol WhatsApp mengambang (kanan bawah layar, tampil di semua halaman)</div><div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Bagian halaman</b>Hero, Benefit, Highlight Hasil Video WCC, Highlight Dokumentasi Saat MC, Siap memesan. Tanpa harga, tanpa alur, tanpa footer.</div><div class=&quot;note&quot;><b>Tanyakan Admin</b>Membuka WhatsApp ke nomor di pengaturan admin, dengan pesan awal tentang WCC dan MC.</div><div class=&quot;note&quot;><b>Isi dari admin</b>Video dan foto highlight dari tim partner diatur dari admin (Konten landing page).</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe WCC &amp; MC Desktop"></iframe></div></div></details>
+</body></html>" data-wf="produk-wcc-desktop" style="height:1100px;width:100%" loading="lazy" title="Wireframe WCC &amp; MC Desktop"></iframe></div></div></details>
 <div class="note">Alamat keempat halaman produk masih usulan dan ikut masuk daftar nama yang dicadangkan. Tiap produk punya wireframe sendiri (mobile dan desktop) di dalam kotaknya. Batas pesan WCC/MC diatur partner @ay.guideyou dan Custom Mahar belum punya alur pesan sendiri.</div>
 
 <h3 id="cerita">5.3 Testimoni</h3>
@@ -2058,7 +2067,7 @@ document.addEventListener('click',e=>{
 </script>
 </body>
 </html>
-" style="height:1000px" loading="lazy" title="Wireframe Halaman Testimoni Mobile"></iframe></div>
+" data-wf="testimoni" style="height:1000px" loading="lazy" title="Wireframe Halaman Testimoni Mobile"></iframe></div>
 <div class="frame" id="wf-cerita-desktop"><div class="bar"><span>Wireframe Halaman Testimoni (Desktop)</span><a href="wf/testimoni-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -2259,7 +2268,7 @@ html body details.nt .notes li{margin-bottom:3px}
 </script>
 </body>
 </html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Testimoni Desktop"></iframe></div>
+" data-wf="testimoni-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Testimoni Desktop"></iframe></div>
 
 
 <!-- QNA -->
@@ -2556,7 +2565,7 @@ document.getElementById('emp').style.display=n?'none':'block';}
 sel.addEventListener('change',ap);q.addEventListener('input',ap);ap();})();
 </script></body>
 </html>
-" style="height:900px" loading="lazy" title="FAQ"></iframe></div>
+" data-wf="qna" style="height:900px" loading="lazy" title="FAQ"></iframe></div>
 <div class="frame" id="wf-faq-desktop"><div class="bar"><span>Wireframe FAQ (Desktop)</span><a href="wf/qna-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -2795,7 +2804,7 @@ document.getElementById('emp').style.display=n?'none':'block';}
 sel.addEventListener('change',ap);q.addEventListener('input',ap);ap();})();
 </script></body>
 </html>
-" style="height:900px;width:100%" loading="lazy" title="Wireframe FAQ Desktop"></iframe></div>
+" data-wf="qna-desktop" style="height:900px;width:100%" loading="lazy" title="Wireframe FAQ Desktop"></iframe></div>
 
 
 </section>
@@ -3244,7 +3253,7 @@ html body footer{font-size:14px;line-height:1.6}
 
 </body>
 </html>
-" style="height:860px" loading="lazy" title="Wireframe pricelist"></iframe></div>
+" data-wf="pricelist" style="height:860px" loading="lazy" title="Wireframe pricelist"></iframe></div>
 <div class="frame" id="wf-pricelist-desktop"><div class="bar"><span>Wireframe Halaman Harga (Desktop)</span><a href="wf/pricelist-desktop.html?v=158" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -3743,7 +3752,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" style="height:970px;width:100%" loading="lazy" title="Wireframe Halaman Harga Desktop"></iframe></div>
+" data-wf="pricelist-desktop" style="height:970px;width:100%" loading="lazy" title="Wireframe Halaman Harga Desktop"></iframe></div>
 <div class="note dev"><b>Notes for developer</b><ul>
   <li><b>Tab menempel di atas:</b> Paket, Seserahan, Mahar, Undangan, WCC &amp; MC. Tab menyala sesuai bagian yang sedang dilihat.</li>
   <li><b>Paket Bundling:</b> 4 kartu paket (harga, coret, label hemat, isi, tag gratis, upgrade lengkap per produk, tombol pesan) + tabel bandingkan paket dengan tanda ✕ untuk yang tidak termasuk.</li>
@@ -4298,7 +4307,7 @@ renderAll();
 
 </body>
 </html>
-" style="height:980px" loading="lazy" title="Wireframe Estimasi Harga"></iframe></div>
+" data-wf="estimasi" style="height:980px" loading="lazy" title="Wireframe Estimasi Harga"></iframe></div>
 <div class="frame" id="wf-estimasi-desktop"><div class="bar"><span>Wireframe Estimasi Harga (Desktop)</span><a href="wf/estimasi-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -4926,7 +4935,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Estimasi Harga Desktop"></iframe></div>
+" data-wf="estimasi-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Estimasi Harga Desktop"></iframe></div>
 
 </section>
 <section class="pg"><h2 id="web-pesan">7. Pemesanan <span class="muted">(momento.web.id/pesan)</span></h2>
@@ -5041,7 +5050,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Masuk dengan Google Mobile"></iframe></div>
+</script></body></html>" data-wf="masuk" style="height:1000px;width:100%" loading="lazy" title="Masuk dengan Google Mobile"></iframe></div>
 <div class="frame" id="wf-masuk-desktop"><div class="bar"><span>Wireframe Masuk dengan Google (Desktop)</span><a href="wf/masuk-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Masuk dengan Google (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -5138,7 +5147,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Kondisi</b>Jendela Google ditutup, izin ditolak, atau koneksi putus. Pilihan di Pemesanan tidak hilang.</div><div class=&quot;note&quot;><b>Login admin</b>Admin masuk lewat momento.web.id/admin dengan Google juga, tetapi hanya akun yang terdaftar sebagai Owner atau Admin yang bisa masuk. Layar penolakannya belum dibuat.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Masuk dengan Google Desktop"></iframe></div>
+</body></html>" data-wf="masuk-desktop" style="height:1000px;width:100%" loading="lazy" title="Masuk dengan Google Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Halaman masuk</td><td>Satu tombol "Masuk dengan Google", tulisan "HP ini diingat 30 hari", info bahwa client tanpa pesanan tetap bisa masuk dan coba undangan, tautan S&amp;K dan Kebijakan Privasi. Muncul dari tombol Masuk, Coba Gratis, atau Pesan Sekarang saat belum login.</td></tr>
@@ -5241,7 +5250,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Error (Mobile)"></iframe></div>
+</script></body></html>" data-wf="galat" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Error (Mobile)"></iframe></div>
 <div class="frame" id="wf-galat-desktop"><div class="bar"><span>Wireframe Halaman Error (Desktop)</span><a href="wf/galat-desktop.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Error (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -5335,7 +5344,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Asumsi Levi</b>Sesi berakhir bila tidak aktif lama. Isian form disimpan sebagai draft supaya client tidak mengetik ulang.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Error (Desktop)"></iframe></div>
+</body></html>" data-wf="galat-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Error (Desktop)"></iframe></div>
 <div class="note dev"><b>Notes for developer</b><ul>
 <li>Pesan error tidak menyebut nama mempelai atau isi pesanan, supaya data tidak bocor lewat tebakan alamat.</li>
 <li>Penolakan login admin dicatat (waktu dan email) di log Admin Page.</li>
@@ -6490,7 +6499,7 @@ render();
 
 </body>
 </html>
-" style="height:980px" loading="lazy" title="Wireframe pemesanan"></iframe></div>
+" data-wf="pemesanan" style="height:980px" loading="lazy" title="Wireframe pemesanan"></iframe></div>
 <div class="frame" id="wf-alur-desktop"><div class="bar"><span>Wireframe Alur Pemesanan (Desktop)</span><a href="wf/pemesanan-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -7726,7 +7735,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Alur Pemesanan Desktop"></iframe></div>
+" data-wf="pemesanan-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Alur Pemesanan Desktop"></iframe></div>
 
 <h3 id="wf-bayar" class="st">Wireframe Halaman Bayar</h3>
 <p>Layar transfer manual ke Bank Jago untuk langkah 6 sampai 7 alur pemesanan (aturan di <a href="#bayar">1.4</a>). 5 layar, versi mobile dan desktop. Nominal, kode unik, dan invoice memakai contoh paket Diamond (kasus P4). Nomor rekening masih placeholder.</p>
@@ -7815,7 +7824,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Halaman Bayar Mobile"></iframe></div>
+</script></body></html>" data-wf="bayar" style="height:1000px;width:100%" loading="lazy" title="Halaman Bayar Mobile"></iframe></div>
 <div class="frame" id="wf-bayar-desktop"><div class="bar"><span>Wireframe Halaman Bayar (Desktop)</span><a href="wf/bayar-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Bayar (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -7909,7 +7918,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Ongkir</b>Ongkir diisi admin setelah alamat masuk, lalu otomatis menambah tagihan pelunasan.</div><div class=&quot;note&quot;><b>Asumsi Levi</b>Pelunasan tidak punya batas 6 jam, hanya batas tanggal pelunasan per bagian.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Halaman Bayar Desktop"></iframe></div>
+</body></html>" data-wf="bayar-desktop" style="height:1000px;width:100%" loading="lazy" title="Halaman Bayar Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Selesaikan pembayaran</td><td>Hitung mundur 6 jam, nominal persis dengan kode unik (tambahan Rp1 sampai Rp50), rekening Bank Jago (tombol salin), rincian per bagian beserta sisa pelunasan, unggah bukti, tombol "Saya sudah transfer" (aktif setelah bukti dipilih). Tanggal, kuota, box, dan ringbox ditahan selama hitungan jalan.</td></tr>
@@ -8565,7 +8574,7 @@ if(location.hash){const c=document.getElementById(location.hash.slice(1));if(c&a
 
 </body>
 </html>
-" style="height:1060px" loading="lazy" title="Admin Page"></iframe></div>
+" data-wf="admin" style="height:1060px" loading="lazy" title="Admin Page"></iframe></div>
 
 <h3 id="wf-admin-hp" class="st">Wireframe Mobile View</h3>
 <p><b>Terima barang dari client.</b> Dipakai di workshop saat client datang mengantar barang seserahan. Admin mengecek barang di depan client sambil mengisi data dan memotret, dan Client Page di HP client ikut berubah saat itu juga. Contoh MMT-0209 Nadia &amp; Raka, barang diantar Selasa, 8 Juni 2027 (data rekaan). Menggantikan layar A1 di Client Page.</p>
@@ -9013,7 +9022,7 @@ document.addEventListener('click',e=>{
 
 </body>
 </html>
-" style="height:1000px" loading="lazy" title="Admin HP Terima Barang"></iframe></div>
+" data-wf="admin-hp" style="height:1000px" loading="lazy" title="Admin HP Terima Barang"></iframe></div>
 
 
 <h3 id="wf-admin-bayar" class="st">8.3 Wireframe Admin: Konfirmasi Pembayaran</h3>
@@ -9103,7 +9112,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Admin Konfirmasi Pembayaran Mobile"></iframe></div>
+</script></body></html>" data-wf="admin-bayar" style="height:1000px;width:100%" loading="lazy" title="Admin Konfirmasi Pembayaran Mobile"></iframe></div>
 <div class="frame" id="wf-admin-bayar-desktop"><div class="bar"><span>Wireframe Admin: Konfirmasi Pembayaran (Desktop)</span><a href="wf/admin-bayar-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Konfirmasi Pembayaran (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -9197,7 +9206,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Transfer setelah batas 6 jam: admin dihubungi dulu, uang dikembalikan manual. Pesanan tidak dihidupkan lagi untuk sementara.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Admin Konfirmasi Pembayaran Desktop"></iframe></div>
+</body></html>" data-wf="admin-bayar-desktop" style="height:1000px;width:100%" loading="lazy" title="Admin Konfirmasi Pembayaran Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Antrean pembayaran</td><td>Tab Perlu konfirmasi, Menunggu transfer, Kedaluwarsa, Semua. Urut batas konfirmasi 1x24 jam yang terdekat, yang mendesak diberi tanda. Kolom: invoice, client, jenis (DP atau pelunasan), nominal yang harus masuk, bukti, sisa waktu.</td></tr>
@@ -9297,7 +9306,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Admin Refund Mobile"></iframe></div>
+</script></body></html>" data-wf="admin-refund" style="height:1000px;width:100%" loading="lazy" title="Admin Refund Mobile"></iframe></div>
 <div class="frame" id="wf-admin-refund-desktop"><div class="bar"><span>Wireframe Admin: Kelebihan dan Refund (Desktop)</span><a href="wf/admin-refund-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Kelebihan Transfer dan Refund (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -9388,7 +9397,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Sementara pilihan satu-satunya: hubungi client lalu kembalikan. Opsi hidupkan lagi disimpan untuk nanti.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Admin Refund Desktop"></iframe></div>
+</body></html>" data-wf="admin-refund-desktop" style="height:1000px;width:100%" loading="lazy" title="Admin Refund Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Daftar kelebihan dan refund</td><td>Tab Perlu dicek, Menunggu dikembalikan, Sudah dikembalikan. Muncul saat admin menandai uang masuk sebagai kelebihan.</td></tr>
@@ -10247,7 +10256,7 @@ document.addEventListener('click',e=>{
 
 </body>
 </html>
-" style="height:1000px" loading="lazy" title="Client Page"></iframe></div>
+" data-wf="client" style="height:1000px" loading="lazy" title="Client Page"></iframe></div>
 <div class="frame" id="wf-client-desktop"><div class="bar"><span>Wireframe Client Page (Desktop)</span><a href="wf/client-desktop.html?v=163" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -11135,7 +11144,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Client Page Desktop"></iframe></div>
+" data-wf="client-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Client Page Desktop"></iframe></div>
 
 <h3 id="wf-tracking" class="st">Wireframe Tracking Status Pesanan</h3>
 <p>Cara client memantau Seserahan dan Mahar: beranda pesanan dengan kartu status, progres tiap produk, persetujuan desain Mahar, dan foto hasil. Status mengikuti tabel <a href="#st-prod">Status produksi</a>. 4 layar, mobile dan desktop. Nama, tanggal, dan nominal hanya contoh.</p>
@@ -11221,7 +11230,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Wireframe Tracking Status Pesanan (Mobile)"></iframe></div>
+</script></body></html>" data-wf="tracking" style="height:1000px;width:100%" loading="lazy" title="Wireframe Tracking Status Pesanan (Mobile)"></iframe></div>
 <div class="frame" id="wf-tracking-desktop"><div class="bar"><span>Wireframe Tracking Status Pesanan (Desktop)</span><a href="wf/tracking-desktop.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Tracking Status Pesanan (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -11312,7 +11321,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Foto</b>Diunggah admin. Galeri bisa dibagikan tanpa login dan hanya berisi foto (9.1, Catatan).</div><div class=&quot;note&quot;><b>WA otomatis</b>Tiap perubahan status memicu notifikasi WA ke client (Notifikasi WA di 9.1).</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Wireframe Tracking Status Pesanan (Desktop)"></iframe></div>
+</body></html>" data-wf="tracking-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Tracking Status Pesanan (Desktop)"></iframe></div>
 <div class="note dev"><b>Notes for developer</b><ul>
 <li>Status hanya diubah admin. Client hanya menyetujui desain Mahar dan mengonfirmasi daftar barang.</li>
 <li>Tombol "Setujui, desain fix" menandai desain fix dan memulai hitungan pengerjaan 14 sampai 20 hari. Teks S&amp;K pembatalan ditampilkan di dekat tombol.</li>
@@ -12062,7 +12071,7 @@ cal.innerHTML=h;})();
 
 </body>
 </html>
-" style="height:1000px" loading="lazy" title="Isi Data Pesanan"></iframe></div>
+" data-wf="isi-data" style="height:1000px" loading="lazy" title="Isi Data Pesanan"></iframe></div>
 <div class="frame" id="wf-isidata-desktop"><div class="bar"><span>Wireframe Form Pesanan (Desktop)</span><a href="wf/isi-data-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -12807,7 +12816,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Form Pesanan Desktop"></iframe></div>
+" data-wf="isi-data-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Form Pesanan Desktop"></iframe></div>
 
 </section>
 <section class="pg"><h2 id="web-undangan">10. Digital Invitation</h2>
@@ -12947,7 +12956,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Undangan untuk Tamu Mobile"></iframe></div>
+</script></body></html>" data-wf="undangan-tamu" style="height:1000px;width:100%" loading="lazy" title="Undangan untuk Tamu Mobile"></iframe></div>
 <div class="frame" id="wf-tamu-desktop"><div class="bar"><span>Wireframe Undangan untuk Tamu (Desktop)</span><a href="wf/undangan-tamu-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan untuk Tamu (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -13041,7 +13050,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Moderasi</b>Client bisa menyembunyikan atau menghapus ucapan dari tab Tamu (keputusan 46).</div><div class=&quot;note&quot;><b>Masa aktif habis</b>Kalau masa aktif undangan sudah berakhir, semua layar ini diganti halaman info &quot;Masa aktif undangan sudah berakhir&quot; dengan tombol hubungi Momento (keputusan 45). Layarnya ada di wireframe Masa Aktif Habis (10.4).</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Undangan untuk Tamu Desktop"></iframe></div>
+</body></html>" data-wf="undangan-tamu-desktop" style="height:1000px;width:100%" loading="lazy" title="Undangan untuk Tamu Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Cover</td><td>Foto cover, nama mempelai, tanggal, kotak "Kepada Yth." berisi nama tamu dari kode di link (<a href="#st-tamu">10.2</a>), tombol Buka Undangan. Kode tidak dikenal memakai sapaan umum.</td></tr>
@@ -13139,7 +13148,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px;width:100%" loading="lazy" title="Masa Aktif Habis Mobile"></iframe></div>
+</script></body></html>" data-wf="undangan-habis" style="height:1000px;width:100%" loading="lazy" title="Masa Aktif Habis Mobile"></iframe></div>
 <div class="frame" id="wf-habis-desktop"><div class="bar"><span>Wireframe Masa Aktif Habis (Desktop)</span><a href="wf/undangan-habis-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan: Masa Aktif Habis (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
@@ -13230,7 +13239,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Admin</b>Admin mengubah masa aktif dan membuat tagihan manual. Alurnya ikut transfer manual Bank Jago dan konfirmasi admin.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-</body></html>" style="height:1000px;width:100%" loading="lazy" title="Masa Aktif Habis Desktop"></iframe></div>
+</body></html>" data-wf="undangan-habis-desktop" style="height:1000px;width:100%" loading="lazy" title="Masa Aktif Habis Desktop"></iframe></div>
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
   <tr><td>1 · Tamu membuka link</td><td>Seluruh undangan diganti halaman info "Masa aktif undangan sudah berakhir" dan tombol Hubungi Momento. Tanpa nama mempelai dan tanpa RSVP.</td></tr>
@@ -13244,6 +13253,68 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <li>Nomor WA tamu disamarkan 1 tahun setelah ditutup, tetap berlaku di layar 2.</li>
 </ul></div>
 <!-- CASES START -->
+</section>
+<section class="pg"><h2 id="web-wireframe">11. Wireframe</h2>
+<p class="muted"><b>Tujuan.</b> Semua wireframe dari bagian 5 sampai 10 disatukan di sini supaya mudah dilihat berurutan. Isinya sama dengan yang ada di tiap bagian, jadi kalau ada perubahan, cukup satu tempat yang diperbarui. Klik kartu untuk melihat wireframe, lalu pilih Mobile atau Desktop.</p>
+<div class="wfv" id="wfv">
+  <div class="wfv-top"><div><b id="wfv-t">Beranda</b><small id="wfv-s"></small></div>
+    <div class="wfv-seg" role="group" aria-label="Tampilan"><button type="button" data-d="m" class="on">Mobile</button><button type="button" data-d="d">Desktop</button></div></div>
+  <div class="wfv-stage" id="wfv-stage"><iframe id="wfv-f" title="Pratinjau wireframe" style="height:1000px"></iframe></div>
+</div>
+<div id="wfv-list"></div>
+<style>
+.wfv{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;margin:12px 0 22px;scroll-margin-top:12px}
+.wfv-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--soft);flex-wrap:wrap}
+.wfv-top b{display:block;font-size:17px}.wfv-top small{color:var(--mute);font-size:13.5px}
+.wfv-seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card)}
+.wfv-seg button{font:inherit;font-size:14.5px;padding:8px 18px;min-height:40px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.wfv-seg button.on{background:var(--acc);color:#fff;font-weight:600}
+.wfv-stage{display:flex;justify-content:center;background:var(--soft)}
+.wfv-stage iframe{width:100%;max-width:100%;transition:max-width .2s}
+.wfv-stage.m iframe{max-width:440px}
+.wfv-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:8px 0 18px}
+.wfv-g button{font:inherit;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:56px;cursor:pointer}
+.wfv-g button:hover{border-color:var(--acc)}
+.wfv-g button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.wfv-g button b{display:block;font-size:15.5px}.wfv-g button small{color:var(--mute);font-size:13px}
+.wfv-link{font-size:14px}
+</style>
+<script>
+(function(){
+var G=[
+['wfa-landing','Landing Page (5)',[['Beranda','beranda','beranda-desktop'],['Produk Undangan Digital','produk-undangan','produk-undangan-desktop'],['Produk Sewa Seserahan','produk-seserahan','produk-seserahan-desktop'],['Produk Frame Mahar','produk-mahar','produk-mahar-desktop'],['Produk WCC & MC','produk-wcc','produk-wcc-desktop'],['Testimoni','testimoni','testimoni-desktop'],['FAQ','qna','qna-desktop']]],
+['wfa-harga','Harga & Estimasi (6)',[['Halaman Harga','pricelist','pricelist-desktop'],['Estimasi Harga','estimasi','estimasi-desktop']]],
+['wfa-pesan','Pemesanan (7)',[['Masuk dengan Google','masuk','masuk-desktop'],['Halaman Error','galat','galat-desktop'],['Alur Pemesanan','pemesanan','pemesanan-desktop'],['Halaman Bayar','bayar','bayar-desktop']]],
+['wfa-admin','Admin Page (8)',[['Admin Page','admin-hp','admin'],['Konfirmasi Pembayaran','admin-bayar','admin-bayar-desktop'],['Kelebihan dan Refund','admin-refund','admin-refund-desktop']]],
+['wfa-client','Client Page (9)',[['Client Page','client','client-desktop'],['Tracking Status Pesanan','tracking','tracking-desktop'],['Form Pesanan','isi-data','isi-data-desktop']]],
+['wfa-undangan','Digital Invitation (10)',[['Undangan untuk Tamu','undangan-tamu','undangan-tamu-desktop'],['Masa Aktif Habis','undangan-habis','undangan-habis-desktop']]]];
+var dev='m',cur=null,fr=document.getElementById('wfv-f'),st=document.getElementById('wfv-stage'),box=document.getElementById('wfv'),list=document.getElementById('wfv-list');
+function src(k){return document.querySelector('main iframe[data-wf="'+k+'"]')}
+function where(el){var c=[].slice.call(document.querySelectorAll('main h2[id],main h3[id],main h4[id],main details[id]')).filter(function(e){return e!==el&&(e.compareDocumentPosition(el)&4)});return c.length?c[c.length-1].id:''}
+function show(){
+ if(!cur)return;
+ var k=dev==='m'?cur[1]:cur[2],o=src(k);
+ document.getElementById('wfv-t').textContent=cur[0];
+ var a=o?where(o):'',sub=document.getElementById('wfv-s');
+ sub.innerHTML=(dev==='m'?'Tampilan mobile':'Tampilan desktop')+(a?' · <a class="wfv-link" href="#'+a+'">Lihat di bagian aslinya</a>':'');
+ st.className='wfv-stage '+dev;
+ fr.removeAttribute('srcdoc');fr.removeAttribute('src');
+ if(!o)return;
+ if(o.hasAttribute('srcdoc'))fr.setAttribute('srcdoc',o.getAttribute('srcdoc'));else fr.setAttribute('src',o.getAttribute('src'));
+ var h=o.style.height;if(h)fr.style.height=h;
+ [].forEach.call(list.querySelectorAll('button'),function(b){b.classList.toggle('on',b.__e===cur)});
+}
+G.forEach(function(g){
+ var h=document.createElement('h3');h.id=g[0];h.className='st';h.textContent=g[1];list.appendChild(h);
+ var d=document.createElement('div');d.className='wfv-g';
+ g[2].forEach(function(e){var b=document.createElement('button');b.type='button';b.__e=e;b.innerHTML='<b></b><small>Mobile dan desktop</small>';b.firstChild.textContent=e[0];
+  b.onclick=function(){cur=e;show();box.scrollIntoView({behavior:'smooth',block:'start'})};d.appendChild(b)});
+ list.appendChild(d);
+});
+[].forEach.call(box.querySelectorAll('.wfv-seg button'),function(b){b.onclick=function(){dev=b.getAttribute('data-d');[].forEach.call(box.querySelectorAll('.wfv-seg button'),function(x){x.classList.toggle('on',x===b)});show()}});
+cur=G[0][2][0];show();
+})();
+</script>
 </section>
 <div class="pnav" id="pnav"></div>
 <footer>Disusun oleh Levi untuk Momento · 15 Desember 2026. Wireframe low-fidelity: fokus ke susunan, alur, dan hitungan harga, bukan warna atau font final.</footer>
