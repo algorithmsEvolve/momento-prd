@@ -321,7 +321,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.73 · 20 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.74 · 20 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -389,8 +389,10 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>Kagayaki</td><td>Premium</td><td class="r">100.000</td><td class="r">540.000</td><td class="r">720.000</td><td class="r">900.000</td></tr>
 </table>
 <div class="note"><ul>
-  <li>Bonus satuan: 8 box gratis sewa ringbox. 10 box gratis sewa ringbox + hias bedcover.</li>
-  <li>Sewa satuan minimal 3 box. 3 sampai 5 box memakai harga satuan per box, 6, 8, dan 10 box memakai harga set. 7 dan 9 box tidak dibuka karena 8 dan 10 box lebih murah.</li>
+  <li>Bonus satuan: 8 box gratis sewa ringbox. 10 box gratis sewa ringbox + hias bedcover. Bonus ikut set yang terpakai, bukan angka pesanan.</li>
+  <li>Sewa satuan minimal 3 box, maksimal 11 box (sesuai stok per tipe). 3 sampai 5 box memakai harga satuan per box, 6, 8, dan 10 box memakai harga set.</li>
+  <li><b>Jumlah di luar set dipecah otomatis.</b> Client bebas mengisi jumlah box 3 sampai 11. Sistem memakai set terbesar yang muat, sisanya harga satuan per box, lalu harga dan bonus berubah otomatis di Estimasi, Pemesanan, dan invoice. Contoh: 9 box = set 8 box + 1 box satuan, dapat gratis ringbox. 11 box = set 10 box + 1 box satuan, dapat gratis ringbox + hias bedcover. 7 box = set 6 box + 1 box satuan, belum ada bonus.</li>
+  <li>Rincian ditampilkan ke client sebelum bayar, contoh "Set 8 box 480.000 + 1 box 70.000". Admin bisa mengubah batas bonus dan batas maksimal dari admin.</li>
 </ul></div>
 <table>
   <tr><th>Add-on seserahan</th><th class="r">Harga</th></tr>
@@ -410,7 +412,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>Keiko (bahan premium)</td><td>30x40 <b>955.000</b> · 50x40 <b>1.200.000</b></td></tr>
   <tr><td>Custom Mahar</td><td>By request · harga menyesuaikan</td></tr>
 </table>
-<div class="note">Sudah termasuk: replika rupiah kertas maks. 10 lembar, packaging kardus, dan bubblewrap.</div>
+<div class="note">Sudah termasuk: replika rupiah kertas maks. 10 lembar, packaging kardus, dan bubblewrap.<br><b>Satu item per transaksi.</b> Satu pemesanan hanya bisa memuat 1 frame mahar (satu model dan satu ukuran). Tidak ada keranjang atau jumlah lebih dari 1. Client yang mau mahar kedua membuat pemesanan baru, dan kedua pesanan dihitung terpisah (invoice, DP, kuota, dan tanggal).</div>
 <table class="addon4">
   <colgroup><col style="width:32%"><col style="width:18%"><col style="width:32%"><col style="width:18%"></colgroup>
   <tr><th>Add-on replika</th><th class="r">Harga</th><th>Add-on replika</th><th class="r">Harga</th></tr>
@@ -541,6 +543,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <colgroup><col style="width:24%"><col></colgroup>
   <tr><th>Aturan</th><th>Isi</th></tr>
   <tr><td><b>Stok</b></td><td>Momento punya 11 box untuk tiap tipe. Ringbox dihitung per model (Sorā, Hāku, Hinōki, Yorū, Shirō, Kurō). Jumlah stok per tipe disimpan di admin.</td></tr>
+  <tr><td><b>Jumlah box bebas 3 sampai 11</b></td><td>Client boleh menambah box ke jumlah mana pun, termasuk 7, 9, dan 11 box. Sistem memecah ke set terbesar + sisa satuan, dan bonus ringbox atau hias bedcover mengikuti set yang terpakai (lihat <a href="#satuan">1.1</a>). Penambahan box saat client sudah memesan menghitung ulang harga dan bonus otomatis.</td></tr>
   <tr><td><b>Satu pesanan = satu tipe</b></td><td>Satu pesanan mengunci satu tipe penuh, berapa pun jumlah box yang dipesan, karena client bisa menambah box mendadak. Contoh: client A pesan 3 box Shirayuki untuk 19 Des, client B tidak bisa pesan Shirayuki untuk 20 Des walau hanya 3 box.</td></tr>
   <tr><td><b>Jeda 14 hari</b></td><td>Tipe atau model yang sama baru bisa dipesan lagi kalau selisih tanggal acara kedua pesanan <b>minimal 14 hari</b>, ke depan maupun ke belakang. Ada jeda untuk pengembalian, pengecekan, dan hias berikutnya. Alasan di <a href="#waktu-tray">Aturan Waktu Pengerjaan</a>. Contoh: A 19 Des 2026, B 2 Jan 2027 (14 hari) bisa; B 1 Jan 2027 (13 hari) tidak bisa.</td></tr>
   <tr><td><b>Urutan pengerjaan</b></td><td>Daftar kerja seserahan di admin diurutkan menurut tanggal acara. Tipe yang sama dikerjakan setelah box acara sebelumnya kembali dan dicek. Tipe berbeda boleh dicicil lebih awal.</td></tr>
