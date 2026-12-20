@@ -322,7 +322,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.76 · 21 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.77 · 21 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -375,6 +375,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Catatan perkembangan pembangunan. Yang terbaru di atas. Status tiap rilis ada di <a href="#rl-tahap">3.1</a>.</p>
 <table>
   <tr><th>Tanggal</th><th>Catatan</th></tr>
+  <tr><td>21 Des 2026</td><td><b>v1.77 Prototype disamakan dengan aturan PRD.</b> Jumlah box seserahan satuan sekarang bebas 3 sampai 11 di Estimasi dan Pemesanan: sistem memakai set terbesar yang muat plus sisa satuan (contoh 9 box = set 8 + 1 satuan), ringbox gratis mulai set 8, hias bedcover gratis mulai set 10 (11 box ikut dapat). Tampilan prototype di layar 390 px (HP) tidak lagi terpotong.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.76 Sinkronisasi PRD, wireframe, dan prototype.</b> Add-on Tambah crew 300rb dihapus dari semua daftar harga dan kalkulator WCC (wireframe dan prototype), IG takeover jadi urutan pertama. Next Idea dipindah dari 3.3 ke section 12 (nomor 10 sudah dipakai Digital Invitation). Halaman 9.2 Form Pesanan berganti nama jadi Form Isi Data, supaya tidak tertukar dengan halaman Pemesanan. Prototype: tiap web tampil satu layar, menu Produk jadi dropdown, layar yang belum tersambung tampil sebagai chip di atas, dan 11. Wireframe berganti nama jadi 11. Prototype.</td></tr>
   <tr><td>20 Des 2026</td><td><b>Rilis 1 (Pesan online) mulai dikerjakan developer</b>, dimulai dari Pricelist dan Estimasi harga. Status Rilis 1 di 3.1 jadi Dikerjakan.</td></tr>
 </table>
@@ -3932,6 +3933,10 @@ const SES = {
   suisho: { n: 'Suisho', p: { 3: 270, 4: 360, 5: 450, 6: 480, 8: 640, 10: 800 }, extra: 80 },
   kagayaki: { n: 'Kagayaki', p: { 3: 300, 4: 400, 5: 500, 6: 540, 8: 720, 10: 900 }, extra: 90 }
 };
+
+function sesSet(n){ return n >= 10 ? 10 : n >= 8 ? 8 : n >= 6 ? 6 : 0; }
+function sesP(d, n){ if (d.p[n] !== undefined) return d.p[n]; const s = sesSet(n); return d.p[s] + (n - s) * (d.p[3] / 3); }
+function sesNote(d, n){ if (d.p[n] !== undefined) return ''; const s = sesSet(n); return ' (set ' + s + ' + ' + (n - s) + ' satuan)'; }
 const MAHAR = [
   ['arisa-30x30', 'Arisa', '30x30', 395], ['arisa-30x40', 'Arisa', '30x40', 495], ['arisa-50x50', 'Arisa', '50x50', 515],
   ['fumiko-30x40', 'Fumiko', '30x40', 495], ['fumiko-40x50', 'Fumiko', '40x50', 585],
@@ -3952,6 +3957,7 @@ const UND = {
   emerald: { n: 'Emerald', p: 215, d: 'Essence, Pulse, Prelude · aktif 1 tahun · galeri 10 foto' },
   sapphire: { n: 'Sapphire', p: 355, d: 'Semua tema · aktif selamanya · galeri 15 foto' }
 };
+
 const UND_ADD = [
   { id: 'tpl', n: 'Add Yours Instagram', p: 50 }, { id: 'sub', n: 'Subdomain Momento', p: 100 },
   { id: 'forever', n: 'Masa aktif selamanya', p: 150 }, { id: 'dom', n: 'Custom domain .com', p: 200 },
@@ -4002,10 +4008,10 @@ function satuan() {
   const o = mk(), s = E.sel;
   if (s.has('ses')) {
     const d = SES[E.ses.design];
-    o.add(`Seserahan ${E.ses.count} box · ${d.n}`, d.p[E.ses.count]);
+    o.add(`Seserahan ${E.ses.count} box · ${d.n}${sesNote(d, E.ses.count)}`, sesP(d, E.ses.count));
     if (E.ses.count >= 8) o.add('Sewa ringbox', 'gratis', 'ind');
     if (E.ses.ringX) o.add(`Ringbox tambahan x${E.ses.ringX}`, E.ses.ringX * 60, 'ind');
-    if (E.ses.count === 10) o.add('Hias bedcover', 'gratis', 'ind'); else if (E.ses.bed) o.add('Hias bedcover', 65, 'ind');
+    if (E.ses.count >= 10) o.add('Hias bedcover', 'gratis', 'ind'); else if (E.ses.bed) o.add('Hias bedcover', 65, 'ind');
     if (E.ses.kotak) o.add('Sewa kotak mahar asli', 65, 'ind');
   }
   if (s.has('mahar')) {
@@ -4036,7 +4042,7 @@ function paket(id) {
   else if (E.ses.count < b) gains.push(`+${b - E.ses.count} box seserahan`);
   o.add('Sewa ringbox', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count >= 8)) gains.push('Ringbox gratis');
   if (hasS &amp;&amp; E.ses.ringX) o.add(`Ringbox tambahan x${E.ses.ringX}`, E.ses.ringX * 60, 'ind');
-  o.add('Hias bedcover', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count === 10)) gains.push('Hias bedcover gratis');
+  o.add('Hias bedcover', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count >= 10)) gains.push('Hias bedcover gratis');
   const hasM = P.items.includes('mahar');
   if (hasM) { o.add('Sewa kotak mahar asli', 'gratis', 'ind'); gains.push('Kotak mahar asli gratis'); }
   else if (hasS &amp;&amp; E.ses.kotak) o.add('Sewa kotak mahar asli', 65, 'ind');
@@ -4109,11 +4115,11 @@ function configHTML(id) {
     h += `<div class=&quot;sub&quot;>Tipe box</div>`;
     h += chipFull('sesType', 'std', 'Kurogane / Shirayuki / Mokuyo / Himitsu', 'Harga sama untuk keempat tipe', d === 'std');
     h += `<div class=&quot;chips&quot; style=&quot;margin-top:5px&quot;>${chip('sesType', 'suisho', 'Suisho', d === 'suisho', 'premium')}${chip('sesType', 'kagayaki', 'Kagayaki', d === 'kagayaki', 'premium')}</div>`;
-    h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 8, 10].map(n => chip('sesCount', n, n + ' box', E.ses.count === n, k(SES[d].p[n]))).join('')}</div>`;
-    h += `<div class=&quot;info&quot;>3 sampai 5 box: harga satuan per box. 8 box: gratis ringbox. 10 box: gratis ringbox + hias bedcover.</div>`;
+    h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 7, 8, 9, 10, 11].map(n => chip('sesCount', n, n + ' box', E.ses.count === n, k(sesP(SES[d], n)))).join('')}</div>`;
+    h += `<div class=&quot;info&quot;>Jumlah bebas 3 sampai 11. 3 sampai 5 box: harga satuan per box. Jumlah di luar set (7, 9, 11) dipecah: set terbesar + sisa satuan. Mulai 8 box gratis ringbox, 10 box ke atas gratis ringbox + hias bedcover.</div>`;
     h += `<div class=&quot;sub&quot;>Add-on</div>`;
     h += `<div class=&quot;row&quot;><span>${E.ses.count >= 8 ? 'Ringbox tambahan' : 'Sewa ringbox'} <span class=&quot;muted&quot;>60rb/pcs</span></span>${qty('ringX', '', E.ses.ringX)}</div>`;
-    h += `<div class=&quot;row&quot;><span>Hias bedcover <span class=&quot;muted&quot;>65rb</span></span>${E.ses.count === 10 ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', E.ses.bed ? 'Ditambah' : 'Tambah', E.ses.bed)}</div>`;
+    h += `<div class=&quot;row&quot;><span>Hias bedcover <span class=&quot;muted&quot;>65rb</span></span>${E.ses.count >= 10 ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', E.ses.bed ? 'Ditambah' : 'Tambah', E.ses.bed)}</div>`;
     h += `<div class=&quot;row&quot;><span>Sewa kotak mahar asli <span class=&quot;muted&quot;>65rb</span></span>${chip('kotak', '', E.ses.kotak ? 'Ditambah' : 'Tambah', E.ses.kotak)}</div>`;
   }
   if (id === 'mahar') {
@@ -4525,6 +4531,10 @@ const SES = {
   suisho: { n: 'Suisho', p: { 3: 270, 4: 360, 5: 450, 6: 480, 8: 640, 10: 800 }, extra: 80 },
   kagayaki: { n: 'Kagayaki', p: { 3: 300, 4: 400, 5: 500, 6: 540, 8: 720, 10: 900 }, extra: 90 }
 };
+
+function sesSet(n){ return n >= 10 ? 10 : n >= 8 ? 8 : n >= 6 ? 6 : 0; }
+function sesP(d, n){ if (d.p[n] !== undefined) return d.p[n]; const s = sesSet(n); return d.p[s] + (n - s) * (d.p[3] / 3); }
+function sesNote(d, n){ if (d.p[n] !== undefined) return ''; const s = sesSet(n); return ' (set ' + s + ' + ' + (n - s) + ' satuan)'; }
 const MAHAR = [
   ['arisa-30x30', 'Arisa', '30x30', 395], ['arisa-30x40', 'Arisa', '30x40', 495], ['arisa-50x50', 'Arisa', '50x50', 515],
   ['fumiko-30x40', 'Fumiko', '30x40', 495], ['fumiko-40x50', 'Fumiko', '40x50', 585],
@@ -4595,10 +4605,10 @@ function satuan() {
   const o = mk(), s = E.sel;
   if (s.has('ses')) {
     const d = SES[E.ses.design];
-    o.add(`Seserahan ${E.ses.count} box · ${d.n}`, d.p[E.ses.count]);
+    o.add(`Seserahan ${E.ses.count} box · ${d.n}${sesNote(d, E.ses.count)}`, sesP(d, E.ses.count));
     if (E.ses.count >= 8) o.add('Sewa ringbox', 'gratis', 'ind');
     if (E.ses.ringX) o.add(`Ringbox tambahan x${E.ses.ringX}`, E.ses.ringX * 60, 'ind');
-    if (E.ses.count === 10) o.add('Hias bedcover', 'gratis', 'ind'); else if (E.ses.bed) o.add('Hias bedcover', 65, 'ind');
+    if (E.ses.count >= 10) o.add('Hias bedcover', 'gratis', 'ind'); else if (E.ses.bed) o.add('Hias bedcover', 65, 'ind');
     if (E.ses.kotak) o.add('Sewa kotak mahar asli', 65, 'ind');
   }
   if (s.has('mahar')) {
@@ -4629,7 +4639,7 @@ function paket(id) {
   else if (E.ses.count < b) gains.push(`+${b - E.ses.count} box seserahan`);
   o.add('Sewa ringbox', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count >= 8)) gains.push('Ringbox gratis');
   if (hasS &amp;&amp; E.ses.ringX) o.add(`Ringbox tambahan x${E.ses.ringX}`, E.ses.ringX * 60, 'ind');
-  o.add('Hias bedcover', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count === 10)) gains.push('Hias bedcover gratis');
+  o.add('Hias bedcover', 'gratis', 'ind'); if (!(hasS &amp;&amp; E.ses.count >= 10)) gains.push('Hias bedcover gratis');
   const hasM = P.items.includes('mahar');
   if (hasM) { o.add('Sewa kotak mahar asli', 'gratis', 'ind'); gains.push('Kotak mahar asli gratis'); }
   else if (hasS &amp;&amp; E.ses.kotak) o.add('Sewa kotak mahar asli', 65, 'ind');
@@ -4702,11 +4712,11 @@ function configHTML(id) {
     h += `<div class=&quot;sub&quot;>Tipe box</div>`;
     h += chipFull('sesType', 'std', 'Kurogane / Shirayuki / Mokuyo / Himitsu', 'Harga sama untuk keempat tipe', d === 'std');
     h += `<div class=&quot;chips&quot; style=&quot;margin-top:5px&quot;>${chip('sesType', 'suisho', 'Suisho', d === 'suisho', 'premium')}${chip('sesType', 'kagayaki', 'Kagayaki', d === 'kagayaki', 'premium')}</div>`;
-    h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 8, 10].map(n => chip('sesCount', n, n + ' box', E.ses.count === n, k(SES[d].p[n]))).join('')}</div>`;
-    h += `<div class=&quot;info&quot;>3 sampai 5 box: harga satuan per box. 8 box: gratis ringbox. 10 box: gratis ringbox + hias bedcover.</div>`;
+    h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 7, 8, 9, 10, 11].map(n => chip('sesCount', n, n + ' box', E.ses.count === n, k(sesP(SES[d], n)))).join('')}</div>`;
+    h += `<div class=&quot;info&quot;>Jumlah bebas 3 sampai 11. 3 sampai 5 box: harga satuan per box. Jumlah di luar set (7, 9, 11) dipecah: set terbesar + sisa satuan. Mulai 8 box gratis ringbox, 10 box ke atas gratis ringbox + hias bedcover.</div>`;
     h += `<div class=&quot;sub&quot;>Add-on</div>`;
     h += `<div class=&quot;row&quot;><span>${E.ses.count >= 8 ? 'Ringbox tambahan' : 'Sewa ringbox'} <span class=&quot;muted&quot;>60rb/pcs</span></span>${qty('ringX', '', E.ses.ringX)}</div>`;
-    h += `<div class=&quot;row&quot;><span>Hias bedcover <span class=&quot;muted&quot;>65rb</span></span>${E.ses.count === 10 ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', E.ses.bed ? 'Ditambah' : 'Tambah', E.ses.bed)}</div>`;
+    h += `<div class=&quot;row&quot;><span>Hias bedcover <span class=&quot;muted&quot;>65rb</span></span>${E.ses.count >= 10 ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', E.ses.bed ? 'Ditambah' : 'Tambah', E.ses.bed)}</div>`;
     h += `<div class=&quot;row&quot;><span>Sewa kotak mahar asli <span class=&quot;muted&quot;>65rb</span></span>${chip('kotak', '', E.ses.kotak ? 'Ditambah' : 'Tambah', E.ses.kotak)}</div>`;
   }
   if (id === 'mahar') {
@@ -6024,6 +6034,10 @@ const SES = {
   suisho: { n: 'Suisho', p: { 3: 270, 4: 360, 5: 450, 6: 480, 8: 640, 10: 800 }, extra: 80 },
   kagayaki: { n: 'Kagayaki', p: { 3: 300, 4: 400, 5: 500, 6: 540, 8: 720, 10: 900 }, extra: 90 }
 };
+
+function sesSet(n){ return n >= 10 ? 10 : n >= 8 ? 8 : n >= 6 ? 6 : 0; }
+function sesP(d, n){ if (d.p[n] !== undefined) return d.p[n]; const s = sesSet(n); return d.p[s] + (n - s) * (d.p[3] / 3); }
+function sesNote(d, n){ if (d.p[n] !== undefined) return ''; const s = sesSet(n); return ' (set ' + s + ' + ' + (n - s) + ' satuan)'; }
 const STD_NAMES = ['Kurogane', 'Shirayuki', 'Mokuyo', 'Himitsu'];
 const RINGBOX = ['Sorā', 'Hāku', 'Hinōki', 'Yorū', 'Shirō', 'Kurō'];
 const UNAV = { ok: [], some: ['Shirayuki', 'Mokuyo', 'Himitsu', 'Shirō'], full: ['Kurogane', 'Shirayuki', 'Mokuyo', 'Himitsu', 'Shirō'] };
@@ -6128,8 +6142,8 @@ function compute() {
       if (ex) add(`Tambah ${S.ses.count - b} box ${dn}`, ex, 'ind');
       freeRing = true; freeBed = true;
     } else {
-      add(`Seserahan ${S.ses.count} box · ${dn}`, d.p[S.ses.count]);
-      freeRing = S.ses.count >= 8; freeBed = S.ses.count === 10;
+      add(`Seserahan ${S.ses.count} box · ${dn}${sesNote(d, S.ses.count)}`, sesP(d, S.ses.count));
+      freeRing = S.ses.count >= 8; freeBed = S.ses.count >= 10;
     }
     if (freeRing) { add(`Sewa ringbox ${S.ses.ring}`, 'gratis', 'ind'); bonus += 60; }
     S.ses.rings.forEach(r => add(`Ringbox ${r}`, 60, 'ind'));
@@ -6248,7 +6262,7 @@ function renderS2() {
     if (paket) {
       h += `<div class=&quot;row&quot;><span>Jumlah box<br><span class=&quot;muted&quot;>Tambah box ${k(SES[d].extra)}/box</span></span>${qty('sesCount', '', S.ses.count)}</div>`;
     } else {
-      h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 8, 10].map(n => chip('sesCountSat', n, n + ' box', S.ses.count === n, k(SES[d].p[n]))).join('')}</div>`;
+      h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 7, 8, 9, 10, 11].map(n => chip('sesCountSat', n, n + ' box', S.ses.count === n, k(sesP(SES[d], n)))).join('')}</div>`;
       h += `<div class=&quot;info&quot;>3 sampai 5 box: harga satuan per box. 8 box: gratis sewa ringbox. 10 box: gratis ringbox + hias bedcover.</div>`;
     }
     const freeRing = paket || S.ses.count >= 8;
@@ -6256,7 +6270,7 @@ function renderS2() {
     h += `<div class=&quot;sub&quot;>${freeRing ? 'Tambah ringbox lain' : 'Sewa ringbox'} <span class=&quot;muted&quot;>· 60rb/pcs</span></div><div class=&quot;chips&quot;>${RINGBOX.map(r => chip('rings', r, r, S.ses.rings.has(r))).join('')}</div>`;
     h += `<div class=&quot;info&quot;>Warna bunga Hāku dan Yorū bisa diganti (diisi di form Tahap 2).</div>`;
     h += `<div class=&quot;sub&quot;>Add-on</div>`;
-    const freeBed = paket || S.ses.count === 10;
+    const freeBed = paket || S.ses.count >= 10;
     h += `<div class=&quot;row&quot;><span>Hias bedcover</span>${freeBed ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', S.ses.bed ? 'Ditambah' : 'Tambah', S.ses.bed, '65rb')}</div>`;
     const kotakFree = inPk('mahar');
     h += `<div class=&quot;row&quot;><span>Sewa kotak mahar asli</span>${kotakFree ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('kotak', '', S.ses.kotak ? 'Ditambah' : 'Tambah', S.ses.kotak, '65rb')}</div>`;
@@ -7212,6 +7226,10 @@ const SES = {
   suisho: { n: 'Suisho', p: { 3: 270, 4: 360, 5: 450, 6: 480, 8: 640, 10: 800 }, extra: 80 },
   kagayaki: { n: 'Kagayaki', p: { 3: 300, 4: 400, 5: 500, 6: 540, 8: 720, 10: 900 }, extra: 90 }
 };
+
+function sesSet(n){ return n >= 10 ? 10 : n >= 8 ? 8 : n >= 6 ? 6 : 0; }
+function sesP(d, n){ if (d.p[n] !== undefined) return d.p[n]; const s = sesSet(n); return d.p[s] + (n - s) * (d.p[3] / 3); }
+function sesNote(d, n){ if (d.p[n] !== undefined) return ''; const s = sesSet(n); return ' (set ' + s + ' + ' + (n - s) + ' satuan)'; }
 const STD_NAMES = ['Kurogane', 'Shirayuki', 'Mokuyo', 'Himitsu'];
 const RINGBOX = ['Sorā', 'Hāku', 'Hinōki', 'Yorū', 'Shirō', 'Kurō'];
 const UNAV = { ok: [], some: ['Shirayuki', 'Mokuyo', 'Himitsu', 'Shirō'], full: ['Kurogane', 'Shirayuki', 'Mokuyo', 'Himitsu', 'Shirō'] };
@@ -7316,8 +7334,8 @@ function compute() {
       if (ex) add(`Tambah ${S.ses.count - b} box ${dn}`, ex, 'ind');
       freeRing = true; freeBed = true;
     } else {
-      add(`Seserahan ${S.ses.count} box · ${dn}`, d.p[S.ses.count]);
-      freeRing = S.ses.count >= 8; freeBed = S.ses.count === 10;
+      add(`Seserahan ${S.ses.count} box · ${dn}${sesNote(d, S.ses.count)}`, sesP(d, S.ses.count));
+      freeRing = S.ses.count >= 8; freeBed = S.ses.count >= 10;
     }
     if (freeRing) { add(`Sewa ringbox ${S.ses.ring}`, 'gratis', 'ind'); bonus += 60; }
     S.ses.rings.forEach(r => add(`Ringbox ${r}`, 60, 'ind'));
@@ -7436,7 +7454,7 @@ function renderS2() {
     if (paket) {
       h += `<div class=&quot;row&quot;><span>Jumlah box<br><span class=&quot;muted&quot;>Tambah box ${k(SES[d].extra)}/box</span></span>${qty('sesCount', '', S.ses.count)}</div>`;
     } else {
-      h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 8, 10].map(n => chip('sesCountSat', n, n + ' box', S.ses.count === n, k(SES[d].p[n]))).join('')}</div>`;
+      h += `<div class=&quot;sub&quot;>Jumlah box</div><div class=&quot;chips&quot;>${[3, 4, 5, 6, 7, 8, 9, 10, 11].map(n => chip('sesCountSat', n, n + ' box', S.ses.count === n, k(sesP(SES[d], n)))).join('')}</div>`;
       h += `<div class=&quot;info&quot;>3 sampai 5 box: harga satuan per box. 8 box: gratis sewa ringbox. 10 box: gratis ringbox + hias bedcover.</div>`;
     }
     const freeRing = paket || S.ses.count >= 8;
@@ -7444,7 +7462,7 @@ function renderS2() {
     h += `<div class=&quot;sub&quot;>${freeRing ? 'Tambah ringbox lain' : 'Sewa ringbox'} <span class=&quot;muted&quot;>· 60rb/pcs</span></div><div class=&quot;chips&quot;>${RINGBOX.map(r => chip('rings', r, r, S.ses.rings.has(r))).join('')}</div>`;
     h += `<div class=&quot;info&quot;>Warna bunga Hāku dan Yorū bisa diganti (diisi di form Tahap 2).</div>`;
     h += `<div class=&quot;sub&quot;>Add-on</div>`;
-    const freeBed = paket || S.ses.count === 10;
+    const freeBed = paket || S.ses.count >= 10;
     h += `<div class=&quot;row&quot;><span>Hias bedcover</span>${freeBed ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('bed', '', S.ses.bed ? 'Ditambah' : 'Tambah', S.ses.bed, '65rb')}</div>`;
     const kotakFree = inPk('mahar');
     h += `<div class=&quot;row&quot;><span>Sewa kotak mahar asli</span>${kotakFree ? '<span class=&quot;tag free&quot;>Gratis</span>' : chip('kotak', '', S.ses.kotak ? 'Ditambah' : 'Tambah', S.ses.kotak, '65rb')}</div>`;
