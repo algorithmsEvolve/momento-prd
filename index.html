@@ -192,7 +192,7 @@ details.acc>summary small{font-weight:400;color:var(--mute);margin-left:8px;font
 .about{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
 .about h3{margin:16px 0 6px;font-size:16px}.about h3:first-child{margin-top:0}.about p,.about li{line-height:1.6}
 .about ul{margin:4px 0 0;padding-left:20px}
-.contact{display:grid;grid-template-columns:minmax(170px,1fr) minmax(260px,3fr);gap:8px;margin-top:6px}
+.contact{display:grid;grid-template-columns:minmax(200px,1fr) minmax(260px,2fr);gap:8px;margin-top:6px}.contact .ct-addr{grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;justify-content:center}@media (max-width:640px){.contact{grid-template-columns:1fr}.contact .ct-addr{grid-column:1;grid-row:auto}}
 .contact div{background:var(--soft);border-radius:8px;padding:7px 12px;line-height:1.4;font-size:14px}
 .contact small{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--mute)}
 .gate{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:4px 0 8px}
@@ -307,7 +307,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="contact">
 <div><small>WhatsApp</small><a href="https://wa.me/6285117797966">+62 851-1779-7966</a></div>
 <div><small>Email</small><a href="mailto:hello.momentoproject@gmail.com">hello.momentoproject@gmail.com</a></div>
-<div><small>Alamat</small>Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131 (<a href="https://maps.app.goo.gl/uyzBHfnHuaoifDpX8">Google Maps</a>)</div>
+<div class="ct-addr"><small>Alamat</small><span>Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131 (<a href="https://maps.app.goo.gl/uyzBHfnHuaoifDpX8">Google Maps</a>)</span></div>
 </div>
 </div>
 
@@ -421,6 +421,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </table>
 
 <h3 id="paket">1.2 Paket Bundling</h3>
+<p class="muted caselink">Lihat contoh case: <a href="#case-p1">P1</a> Engagement, <a href="#case-p2">P2</a> Gold, <a href="#case-p3">P3</a> Platinum, <a href="#case-p4">P4</a> Diamond (<a href="#cs-pak">semua paket</a>).</p>
 <p class="muted">Urutan tampil: Engagement, lalu dari yang termurah ke termahal.</p>
 <div class="grid2">
   <div class="card pk"><h4>Paket Engagement</h4>
@@ -490,6 +491,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>WCC &amp; MC</td><td><b>Transport:</b> gratis untuk area Tangerang. Di luar Tangerang, MC (Engagement) dan WCC (Diamond) ditanggung paket Rp50rb, lebihnya dan transport pesanan satuan dibahas langsung oleh tim @ay.guideyou setelah DP. Website tidak menghitung biaya ini.</td></tr>
 </table>
 <h3 id="stok">1.3 Ketersediaan Produk</h3>
+<p class="muted caselink">Lihat contoh case: <a href="#case-s1">S1</a> (box tidak cukup, ditolak), <a href="#case-s5">S5</a> (tipe dan ringbox sudah dipesan di tanggal berdekatan).</p>
 <p class="muted">Saat ini yang dibatasi stok hanya box seserahan dan ringbox. Kuota client per minggu dan per bulan ada di <a href="#aturan">Aturan Promo</a>.</p>
 <table>
   <colgroup><col style="width:24%"><col></colgroup>
@@ -508,6 +510,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Tampilannya ada di Wireframe Pemesanan (<a href="#wf-pemesanan">5.3</a>), layar 2 bagian Sewa Seserahan: pilih simulasi "Semua tersedia", "Sebagian tipe penuh", atau "Semua tipe standar penuh". Contoh lengkap dengan tanggal client lain ada di case <a href="#case-s5">S5</a>.</p>
 
 <h3 id="bayar">1.4 Skema Pembayaran</h3>
+<p class="muted caselink">Lihat contoh case: DP dan sisa tagihan tiap produk ada di kotak ringkasan setiap case (<a href="#cs-cara">cara baca</a>). Pembulatan DP naik ada di semua case.</p>
 <p>DP dihitung per bagian pesanan. Satu paket dihitung satu bagian, dan tiap produk satuan dihitung satu bagian sendiri. Client membayar total semua DP sekaligus di checkout.</p>
 <table>
   <tr><th>Bagian</th><th>DP</th><th>Pelunasan paling lambat</th></tr>
@@ -550,6 +553,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 
 <!-- waktu -->
 <h3 id="waktu">1.5 Waktu Pengerjaan</h3>
+<p class="muted caselink">Lihat contoh case: <a href="#case-u3">U3</a> (undangan pesan mepet), <a href="#case-s4">S4</a> (seserahan dikirim), <a href="#case-p3">P3</a> (mahar dikirim lebih awal).</p>
 <p class="muted">Semua batas waktu produk di satu tempat, dihitung dari tanggal acara (H-). Kalau ada bagian lain PRD yang berbeda, yang berlaku bagian ini.</p>
 <table>
   <tr><th>Produk</th><th>Batas pesan</th><th>Batas data / desain fix</th><th>Pengerjaan</th><th>Selesai &amp; diserahkan</th><th>Bayar</th></tr>
@@ -922,6 +926,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 
 <h3 id="produk">5.2 Produk</h3>
 <p>Satu halaman untuk tiap produk. Tombol "Selengkapnya" di kartu produk beranda dan menu Produk di navbar membuka halaman ini. Harga lengkap tetap di halaman Harga; di sini cukup harga mulai dan tautan ke Harga.</p>
+<p class="muted caselink">Lihat contoh case: Undangan Digital: <a href="#case-u1">U1</a>, <a href="#case-u2">U2</a>, <a href="#case-u3">U3</a>. Frame Mahar: <a href="#case-m1">M1</a>. Sewa Seserahan: <a href="#case-s1">S1</a> sampai <a href="#case-s5">S5</a>. WCC &amp; MC: <a href="#case-p1">P1</a> (MC Lamaran), <a href="#case-p4">P4</a> (WCC Intimate).</p>
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Bagian</th><th>Isi (sama untuk semua produk)</th></tr>
   <tr><td>1 · Hero</td><td>Nama produk, satu kalimat penjelasan, foto utama, tombol Pesan.</td></tr>
@@ -2075,6 +2080,7 @@ document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttri
 </section>
 <section class="pg"><h2 id="web-harga">6. Harga &amp; Estimasi <span class="muted">(momento.web.id/harga)</span></h2>
 <p class="muted"><b>Tujuan.</b> Calon client bisa melihat semua harga dan paket, lalu menghitung estimasi biaya tanpa login. Paket bundling ditonjolkan dengan hitungan hemat yang transparan.</p>
+<p class="muted caselink">Lihat contoh case: paket <a href="#case-p1">P1</a> sampai <a href="#case-p4">P4</a>; satuan <a href="#case-u1">U1</a>, <a href="#case-m1">M1</a>, <a href="#case-s2">S2</a>.</p>
 
 <h3 id="wf-pricelist">6.1 Halaman Harga</h3>
 <p>Satu halaman scroll di <code>momento.web.id/harga</code>, tersedia dalam wireframe mobile dan desktop. Keduanya bisa diklik langsung di bawah.</p>
@@ -4204,6 +4210,7 @@ html body details.nt .notes li{margin-bottom:3px}
 </section>
 <section class="pg"><h2 id="web-pesan">7. Pemesanan <span class="muted">(momento.web.id/pesan)</span></h2>
 <p class="muted"><b>Tujuan.</b> Calon client bisa memesan dan membayar DP online tanpa harus tanya-jawab dulu lewat WhatsApp. Pemesanan wajib login dengan akun Google.</p>
+<p class="muted caselink">Lihat contoh case: <a href="#case-s1">S1</a> (ditolak lalu ganti jumlah), <a href="#case-s5">S5</a> (tanggal berdekatan), <a href="#case-u3">U3</a> (pesan mepet), <a href="#case-p2">P2</a> (paket).</p>
 
 <h3 id="alur">7.1 Alur Pemesanan</h3>
 <div class="flow" aria-label="Alur pemesanan 11 langkah">
@@ -6663,6 +6670,7 @@ html body details.nt .notes li{margin-bottom:3px}
 </section>
 <section class="pg"><h2 id="web-admin">8. Admin Page <span class="muted">(momento.web.id/admin)</span></h2>
 <p class="muted"><b>Tujuan.</b> Semua pesanan masuk ke satu tempat dan dipecah per produk. Harga, paket, kalender, kuota, pembayaran, dan penerimaan barang seserahan diatur dari sini, tidak ditulis mati di kode.</p>
+<p class="muted caselink">Lihat contoh case: <a href="#case-s4">S4</a> (seserahan dikirim), <a href="#case-s5">S5</a>, <a href="#case-p3">P3</a> (mahar dikirim lebih awal).</p>
 <p class="muted">Halaman pengaturan untuk Owner dan Admin.</p>
 
 <h3 id="st-admin">8.1 Pembagian Fitur</h3>
@@ -7746,6 +7754,7 @@ document.addEventListener('click',e=>{
 </section>
 <section class="pg"><h2 id="web-client">9. Client Page <span class="muted">(momento.web.id/client)</span></h2>
 <p class="muted"><b>Tujuan.</b> Client masuk dengan akun Google. Yang sudah pesan bisa mengisi data pesanan, memantau progres tiap produk, melihat tagihan, dan mengelola daftar tamu undangan. Yang belum pesan melihat dashboard kosong dan bisa mencoba isi undangan.</p>
+<p class="muted caselink">Lihat contoh case: <a href="#case-u2">U2</a> (undangan dengan add-on), <a href="#case-s3">S3</a>, <a href="#case-p4">P4</a> (banyak produk dalam satu pesanan).</p>
 <p class="muted">Halaman untuk client yang sudah pesan: isi data, pantau progres, invoice, dan daftar tamu undangan.</p>
 
 <h3 id="st-customer">9.1 Pembagian Fitur</h3>
@@ -10950,6 +10959,7 @@ html body details.nt .notes li{margin-bottom:3px}
 </section>
 <section class="pg"><h2 id="web-undangan">10. Digital Invitation</h2>
 <p class="muted"><b>Tujuan.</b> Undangan client tampil di alamat sesuai paketnya, dengan link khusus per tamu dan masa aktif yang jelas.</p>
+<p class="muted caselink">Lihat contoh case: <a href="#case-u1">U1</a> Amethyst, <a href="#case-u2">U2</a> Emerald + Subdomain, <a href="#case-u3">U3</a> Sapphire.</p>
 <p class="muted">Alamat undangan client dan link per tamu.</p>
 
 <h3 id="st-undangan">10.1 Tipe Undangan</h3>
