@@ -250,6 +250,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <div class="lbl">PRD</div>
   <div class="grp"><div class="gh"><a href="#web-utama">5. Landing Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-utama">Navigation Bar</a>
+    <a class="l2" href="#wf-beranda">Wireframe Beranda</a>
     <a class="l2" href="#produk">Produk</a>
     <a class="l3" href="#produk-und">Undangan Digital</a>
     <a class="l3" href="#produk-ses">Sewa Seserahan</a>
@@ -935,7 +936,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </section>
 <section class="pg"><h2 id="web-utama">5. Landing Page <span class="muted">(momento.web.id)</span></h2>
 <p class="muted"><b>Tujuan.</b> Etalase publik Momento: calon client mengenal produk, membaca testimoni client, dan menemukan jawaban di FAQ. Halaman ini mengarahkan ke Harga &amp; Estimasi dan Pemesanan, supaya client tidak perlu tanya-jawab dulu lewat WhatsApp.</p>
-<p class="muted">Isi dokumen ini: navigasi, halaman produk, wireframe beranda, testimoni client, dan FAQ. Harga dan estimasi ada di <a href="#web-harga">Harga &amp; Estimasi</a>, pemesanan di <a href="#web-pesan">Pemesanan</a>.</p>
+<p class="muted">Isi dokumen ini: navigasi, wireframe beranda, halaman produk, testimoni client, dan FAQ. Harga dan estimasi ada di <a href="#web-harga">Harga &amp; Estimasi</a>, pemesanan di <a href="#web-pesan">Pemesanan</a>.</p>
 
 <h3 id="st-utama">5.1 Navigation Bar</h3>
 <table>
@@ -953,6 +954,160 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <li><b>Nama yang dicadangkan</b> (tidak boleh jadi nama link undangan): semua nama halaman di atas dan di repo (harga, pesan, estimasi, info-produk, portofolio, blog, panduan, faq, qna, testimoni, masuk, daftar, akun, api, admin, client, login, dan lainnya), nama halaman produk dan Testimoni (<a href="#produk">5.2</a>, <a href="#cerita">5.3</a>), ditambah subdomain sistem (admin, client, www, api, mail). Di repo, <code>panduan</code> belum masuk daftar ini, jadi perlu ditambahkan saat update kode.</li>
 </ul></div>
 
+
+<h3 class="st" id="wf-beranda">Wireframe Beranda (Landing Page)</h3>
+<p>Halaman pertama <code>momento.web.id</code>. Gambaran besarnya mengikuti website yang sekarang, disesuaikan ke PRD (menu, istilah, dan produk). Ada versi mobile (beranda dan menu terbuka) dan desktop. Foto, angka, dan kutipan hanya contoh.</p>
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian beranda</th><th>Isi</th></tr>
+  <tr><td>1 · Navigation Bar</td><td>Logo, menu sesuai <a href="#st-utama">5.1</a> (Produk, Harga, Testimoni, FAQ), tombol Masuk dan Pesan Sekarang. Di HP jadi menu hamburger.</td></tr>
+  <tr><td>2 · Hero</td><td>"Everything For Your Special Moments", kata produk yang berganti otomatis, tombol Pesan Sekarang dan Hitung Estimasi Harga.</td></tr>
+  <tr><td>3 · Apa Kata Mereka</td><td>Angka bukti (diatur admin) dan kutipan testimoni yang bergeser, tombol Lihat semua testimoni ke <a href="#cerita">5.3</a>.</td></tr>
+  <tr><td>4 · Produk</td><td>Empat kartu: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp; MC. Tombol Selengkapnya ke halaman produk (<a href="#produk">5.2</a>).</td></tr>
+  <tr><td>5 · Hitung Budgetmu</td><td>Ajakan memakai Estimasi Harga tanpa login (<a href="#wf-pricelist">6.1</a>).</td></tr>
+  <tr><td>6 · Footer</td><td>Info Momento Project, Instagram, WhatsApp, email, alamat, tautan Harga, FAQ, Testimoni, dan tombol Contact Us. Tombol WhatsApp mengambang tampil di semua halaman.</td></tr>
+</table>
+<div class="frame"><div class="bar"><span>Wireframe Beranda (Mobile)</span><a href="wf/beranda.html?v=168" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
+header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
+.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
+.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
+.stepper a b{margin-right:4px}.stepper a.on{background:#333;color:#fff;border-color:#333}
+.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
+.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
+.flabel{font-weight:700;font-size:14px}.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
+.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.notes{width:300px}.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}.note b{display:block;margin-bottom:2px}
+.nav{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
+.logo{font-weight:700;letter-spacing:2px;font-size:15px}.logo small{display:block;font-weight:400;letter-spacing:1px;font-size:10px;color:#777}
+.scroll{flex:1;overflow-y:auto}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font:600 14px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
+.btn.pri{background:#333;color:#fff}.btn.sm{min-height:44px;font-size:13px;padding:0 12px}
+.ph{background:#e6e6e6;color:#777;font-size:12px;display:flex;align-items:flex-end;padding:10px;border-radius:12px}
+.sec{padding:22px 16px;border-bottom:1px solid #eee}.sec h3{margin:0 0 4px;font-size:20px}.sec p{margin:0 0 12px;color:#666;font-size:14px;line-height:1.5}
+.tag{display:inline-block;font-size:10px;background:#333;color:#fff;border-radius:10px;padding:1px 7px;margin-right:6px;vertical-align:middle}
+.hero{padding:26px 16px;text-align:center;background:#f6f6f4}.hero h1{margin:0 0 8px;font-size:30px;line-height:1.15}.hero .rot{display:inline-block;border:1.5px dashed #888;border-radius:8px;padding:2px 10px;font-size:16px;margin-bottom:14px}
+.hero .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}.stat{border:1.5px solid #ccc;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:#666}
+.quote{border:1.5px solid #ccc;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.55;margin-bottom:8px}.quote b{display:block;margin-bottom:4px;font-size:13px}
+.dots{text-align:center;color:#999;letter-spacing:4px;margin:6px 0 12px}
+.pc{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px}.pc .ph{height:120px;border-radius:0}.pc .bd{padding:12px 14px}.pc .nm{font-weight:700;font-size:16px}.pc .sub{font-size:13px;color:#666;margin:3px 0 8px;line-height:1.45}.pc a{font-size:13px;text-decoration:underline;color:#333}
+.cta{text-align:center;background:#f6f6f4}
+.fo{padding:20px 16px;background:#333;color:#eee;font-size:13px;line-height:1.7}.fo b{color:#fff}.fo a{color:#fff;text-decoration:underline}
+.wa{position:absolute;right:12px;bottom:12px;min-width:48px;height:48px;border-radius:24px;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;padding:0 14px;border:2px solid #fff;z-index:3}
+.menu{padding:8px 16px;flex:1}.mi{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #eee;font-size:16px}.mi.sub{padding-left:18px;font-size:15px;color:#555;min-height:44px}.mi.sel{font-weight:700}
+footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
+<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
+</head><body>
+<header class=&quot;top&quot;><h1>Wireframe Beranda Momento (Mobile)</h1><p>Halaman pertama momento.web.id. Dua layar: beranda dan menu terbuka. Nama, foto, angka, dan kutipan hanya contoh.</p></header>
+<nav class=&quot;stepper&quot; id=&quot;stepper&quot;><a href=&quot;#b&quot; data-goto=&quot;b&quot; class=&quot;on&quot;><b>1</b>Beranda</a><a href=&quot;#m&quot; data-goto=&quot;m&quot;><b>2</b>Menu terbuka</a></nav>
+<div class=&quot;flow&quot; id=&quot;flow&quot;>
+<div class=&quot;col&quot; id=&quot;b&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
+<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;m&quot;>&amp;#9776;</span></div>
+<div class=&quot;scroll&quot;>
+<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
+<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
+<div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
+<div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
+<div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div>
+<div class=&quot;dots&quot;>&amp;bull; &amp;bull; &amp;bull; &amp;bull;</div><div class=&quot;btn&quot; style=&quot;width:fit-content&quot;>Lihat semua testimoni</div></div>
+<div class=&quot;sec&quot; data-name=&quot;produk&quot;><h3>Produk Momento</h3><p>Pilih yang kamu butuhkan, harga lengkap ada di halaman Harga.</p>
+<div class=&quot;&quot;>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Sewa Seserahan</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sewa Seserahan</div><div class=&quot;sub&quot;>Box seserahan untuk lamaran dan pernikahan, dihias sesuai tema.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Undangan Digital</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Undangan Digital</div><div class=&quot;sub&quot;>Responsif di semua perangkat, ada daftar tamu dan RSVP.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Frame Mahar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Frame Mahar</div><div class=&quot;sub&quot;>Mahar yang bisa disimpan selamanya, bebas pilih warna tema.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
+</div></div>
+<div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
+<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div><div class=&quot;wa&quot;>WhatsApp</div></div>
+<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
+<div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
+<div class=&quot;note&quot;><b>Tombol WhatsApp</b>Tombol mengambang tanya admin tampil di semua halaman, nomor dari pengaturan admin.</div></div></div>
+<div class=&quot;col&quot; id=&quot;m&quot;><div class=&quot;flabel&quot;><span>2</span>Menu terbuka</div>
+<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;b&quot;>&amp;#10005;</span></div>
+<div class=&quot;menu&quot;><div class=&quot;mi sel&quot;>Produk</div><div class=&quot;mi sub&quot;>Undangan Digital</div><div class=&quot;mi sub&quot;>Sewa Seserahan</div><div class=&quot;mi sub&quot;>Frame Mahar</div><div class=&quot;mi sub&quot;>WCC &amp;amp; MC</div><div class=&quot;mi&quot;>Harga</div><div class=&quot;mi&quot;>Testimoni</div><div class=&quot;mi&quot;>FAQ</div><div class=&quot;mi&quot;>Masuk</div></div>
+<div style=&quot;padding:16px&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div></div></div>
+<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Menu</b>Sesuai Navigation Bar (5.1): Produk (dropdown), Harga, Testimoni, FAQ, Masuk, dan tombol Pesan Sekarang. Setelah login, &quot;Masuk&quot; berubah jadi &quot;Akun saya&quot;. Logo membawa kembali ke beranda.</div></div></div>
+</div>
+<footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
+<script>
+const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
+function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
+</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Beranda Mobile"></iframe></div>
+<div class="frame" id="wf-beranda-desktop"><div class="bar"><span>Wireframe Beranda (Desktop)</span><a href="wf/beranda-desktop.html?v=168" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
+header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
+.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
+.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
+.stepper a b{margin-right:4px}.stepper a.on{background:#333;color:#fff;border-color:#333}
+.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
+.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
+.flabel{font-weight:700;font-size:14px}.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
+.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.notes{width:300px}.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}.note b{display:block;margin-bottom:2px}
+.nav{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
+.logo{font-weight:700;letter-spacing:2px;font-size:15px}.logo small{display:block;font-weight:400;letter-spacing:1px;font-size:10px;color:#777}
+.scroll{flex:1;overflow-y:auto}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font:600 14px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
+.btn.pri{background:#333;color:#fff}.btn.sm{min-height:44px;font-size:13px;padding:0 12px}
+.ph{background:#e6e6e6;color:#777;font-size:12px;display:flex;align-items:flex-end;padding:10px;border-radius:12px}
+.sec{padding:22px 16px;border-bottom:1px solid #eee}.sec h3{margin:0 0 4px;font-size:20px}.sec p{margin:0 0 12px;color:#666;font-size:14px;line-height:1.5}
+.tag{display:inline-block;font-size:10px;background:#333;color:#fff;border-radius:10px;padding:1px 7px;margin-right:6px;vertical-align:middle}
+.hero{padding:26px 16px;text-align:center;background:#f6f6f4}.hero h1{margin:0 0 8px;font-size:30px;line-height:1.15}.hero .rot{display:inline-block;border:1.5px dashed #888;border-radius:8px;padding:2px 10px;font-size:16px;margin-bottom:14px}
+.hero .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}.stat{border:1.5px solid #ccc;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:#666}
+.quote{border:1.5px solid #ccc;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.55;margin-bottom:8px}.quote b{display:block;margin-bottom:4px;font-size:13px}
+.dots{text-align:center;color:#999;letter-spacing:4px;margin:6px 0 12px}
+.pc{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px}.pc .ph{height:120px;border-radius:0}.pc .bd{padding:12px 14px}.pc .nm{font-weight:700;font-size:16px}.pc .sub{font-size:13px;color:#666;margin:3px 0 8px;line-height:1.45}.pc a{font-size:13px;text-decoration:underline;color:#333}
+.cta{text-align:center;background:#f6f6f4}
+.fo{padding:20px 16px;background:#333;color:#eee;font-size:13px;line-height:1.7}.fo b{color:#fff}.fo a{color:#fff;text-decoration:underline}
+.wa{position:absolute;right:12px;bottom:12px;min-width:48px;height:48px;border-radius:24px;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;padding:0 14px;border:2px solid #fff;z-index:3}
+.menu{padding:8px 16px;flex:1}.mi{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #eee;font-size:16px}.mi.sub{padding-left:18px;font-size:15px;color:#555;min-height:44px}.mi.sel{font-weight:700}
+footer{padding:0 28px 28px;font-size:12px;color:#777}
+body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font-size:15.5px}
+.flow{display:block;padding:18px 24px 40px;overflow:visible}.col{width:100%}
+.phone{width:100%;height:auto;border-radius:12px;display:block}.scroll{overflow:visible}
+.notes{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.note{margin:0}
+.dnav{display:flex;align-items:center;gap:26px;padding:10px 32px;border-bottom:1px solid #e3e3e3;min-height:64px;position:relative}
+.dnav .lk{font-size:15px;min-height:44px;display:flex;align-items:center;cursor:default}.dnav .sp{margin-left:auto;display:flex;gap:14px;align-items:center}
+.dd{position:absolute;left:230px;top:58px;background:#fff;border:1.5px solid #888;border-radius:10px;padding:6px 0;width:220px;z-index:5;box-shadow:0 4px 12px rgba(0,0,0,.12)}.dd div{padding:11px 16px;font-size:14px}
+.hero{padding:56px 32px}.hero h1{font-size:46px}.sec{padding:36px 32px}.sec h3{font-size:26px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.g4 .pc{margin:0}
+.stats{grid-template-columns:repeat(4,1fr)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two .quote{margin:0}
+.fo{padding:28px 32px}.wa{position:static;display:inline-flex;margin:0}
+@media(max-width:760px){.g4{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.dnav{gap:12px;padding:8px 14px;flex-wrap:wrap}.dd{left:14px}}</style>
+<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
+</head><body>
+<header class=&quot;top&quot;><h1>Wireframe Beranda Momento (Desktop)</h1><p>Halaman pertama momento.web.id, isi sama dengan versi mobile. Menu Produk berupa dropdown berisi empat halaman produk. Nama, foto, angka, dan kutipan hanya contoh.</p></header>
+<div class=&quot;flow&quot;><div class=&quot;col&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
+<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;font-weight:700;margin-left:20px&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot;>Testimoni</div><div class=&quot;lk&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div>
+</div>
+<div class=&quot;scroll&quot;>
+<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
+<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
+<div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
+<div class=&quot;two&quot;><div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
+<div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div></div>
+<div class=&quot;dots&quot;>&amp;bull; &amp;bull; &amp;bull; &amp;bull;</div><div class=&quot;btn&quot; style=&quot;width:fit-content&quot;>Lihat semua testimoni</div></div>
+<div class=&quot;sec&quot; data-name=&quot;produk&quot;><h3>Produk Momento</h3><p>Pilih yang kamu butuhkan, harga lengkap ada di halaman Harga.</p>
+<div class=&quot;g4&quot;>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Sewa Seserahan</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sewa Seserahan</div><div class=&quot;sub&quot;>Box seserahan untuk lamaran dan pernikahan, dihias sesuai tema.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Undangan Digital</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Undangan Digital</div><div class=&quot;sub&quot;>Responsif di semua perangkat, ada daftar tamu dan RSVP.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Frame Mahar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Frame Mahar</div><div class=&quot;sub&quot;>Mahar yang bisa disimpan selamanya, bebas pilih warna tema.</div><a>Selengkapnya</a></div></div>
+<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
+</div></div>
+<div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
+<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div></div>
+<div class=&quot;wa&quot; style=&quot;margin:10px 0 0;width:fit-content&quot;>Tombol WhatsApp mengambang (kanan bawah layar, tampil di semua halaman)</div>
+<div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
+<div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
+<div class=&quot;note&quot;><b>Tombol WhatsApp</b>Di desktop tombol mengambang di kanan bawah layar.</div></div></div></div>
+<footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer></body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Beranda Desktop"></iframe></div>
 
 <h3 id="produk">5.2 Produk</h3>
 <p>Satu halaman untuk tiap produk. Tombol "Selengkapnya" di kartu produk beranda dan menu Produk di navbar membuka halaman ini. Harga lengkap tetap di halaman Harga; di sini cukup harga mulai dan tautan ke Harga.</p>
@@ -1648,162 +1803,6 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Bagian halaman</b>Mengikuti pola 5.2 dengan label partner di atas. Tidak ada tombol khusus.</div><div class=&quot;note&quot;><b>Batas pesan</b>PRD 1.5 belum mencantumkan batas pesan WCC dan MC. Di wireframe diberi tanda [belum ditetapkan]. Perlu keputusan Vira.</div><div class=&quot;note&quot;><b>Galeri</b>Contoh hasil konten dari partner, diatur dari admin.</div></div></div></div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer></body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe WCC &amp; MC Desktop"></iframe></div></div></details>
 <div class="note">Alamat keempat halaman produk masih usulan dan ikut masuk daftar nama yang dicadangkan. Tiap produk punya wireframe sendiri (mobile dan desktop) di dalam kotaknya. Custom Mahar dan batas pesan WCC/MC di wireframe masih bertanda usulan (<a href="#op-g">poin G</a>).</div>
-
-<h3 class="st" id="wf-beranda">Wireframe Beranda (Landing Page)</h3>
-<p>Halaman pertama <code>momento.web.id</code>. Gambaran besarnya mengikuti website yang sekarang, disesuaikan ke PRD (menu, istilah, dan produk). Ada versi mobile (beranda dan menu terbuka) dan desktop. Foto, angka, dan kutipan hanya contoh.</p>
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian beranda</th><th>Isi</th></tr>
-  <tr><td>1 · Navigation Bar</td><td>Logo, menu sesuai <a href="#st-utama">5.1</a> (Produk, Harga, Testimoni, FAQ), tombol Masuk dan Pesan Sekarang. Di HP jadi menu hamburger.</td></tr>
-  <tr><td>2 · Hero</td><td>"Everything For Your Special Moments", kata produk yang berganti otomatis, tombol Pesan Sekarang dan Hitung Estimasi Harga.</td></tr>
-  <tr><td>3 · Apa Kata Mereka</td><td>Angka bukti (diatur admin) dan kutipan testimoni yang bergeser, tombol Lihat semua testimoni ke <a href="#cerita">5.3</a>.</td></tr>
-  <tr><td>4 · Produk</td><td>Empat kartu: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp; MC. Tombol Selengkapnya ke halaman produk (<a href="#produk">5.2</a>).</td></tr>
-  <tr><td>5 · Hitung Budgetmu</td><td>Ajakan memakai Estimasi Harga tanpa login (<a href="#wf-pricelist">6.1</a>).</td></tr>
-  <tr><td>6 · Footer</td><td>Info Momento Project, Instagram, WhatsApp, email, alamat, tautan Harga, FAQ, Testimoni, dan tombol Contact Us. Tombol WhatsApp mengambang tampil di semua halaman.</td></tr>
-</table>
-<div class="frame"><div class="bar"><span>Wireframe Beranda (Mobile)</span><a href="wf/beranda.html?v=168" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
-<iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
-header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
-.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
-.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
-.stepper a b{margin-right:4px}.stepper a.on{background:#333;color:#fff;border-color:#333}
-.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
-.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
-.flabel{font-weight:700;font-size:14px}.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
-.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.notes{width:300px}.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}.note b{display:block;margin-bottom:2px}
-.nav{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
-.logo{font-weight:700;letter-spacing:2px;font-size:15px}.logo small{display:block;font-weight:400;letter-spacing:1px;font-size:10px;color:#777}
-.scroll{flex:1;overflow-y:auto}
-.btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font:600 14px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
-.btn.pri{background:#333;color:#fff}.btn.sm{min-height:44px;font-size:13px;padding:0 12px}
-.ph{background:#e6e6e6;color:#777;font-size:12px;display:flex;align-items:flex-end;padding:10px;border-radius:12px}
-.sec{padding:22px 16px;border-bottom:1px solid #eee}.sec h3{margin:0 0 4px;font-size:20px}.sec p{margin:0 0 12px;color:#666;font-size:14px;line-height:1.5}
-.tag{display:inline-block;font-size:10px;background:#333;color:#fff;border-radius:10px;padding:1px 7px;margin-right:6px;vertical-align:middle}
-.hero{padding:26px 16px;text-align:center;background:#f6f6f4}.hero h1{margin:0 0 8px;font-size:30px;line-height:1.15}.hero .rot{display:inline-block;border:1.5px dashed #888;border-radius:8px;padding:2px 10px;font-size:16px;margin-bottom:14px}
-.hero .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}.stat{border:1.5px solid #ccc;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:#666}
-.quote{border:1.5px solid #ccc;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.55;margin-bottom:8px}.quote b{display:block;margin-bottom:4px;font-size:13px}
-.dots{text-align:center;color:#999;letter-spacing:4px;margin:6px 0 12px}
-.pc{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px}.pc .ph{height:120px;border-radius:0}.pc .bd{padding:12px 14px}.pc .nm{font-weight:700;font-size:16px}.pc .sub{font-size:13px;color:#666;margin:3px 0 8px;line-height:1.45}.pc a{font-size:13px;text-decoration:underline;color:#333}
-.cta{text-align:center;background:#f6f6f4}
-.fo{padding:20px 16px;background:#333;color:#eee;font-size:13px;line-height:1.7}.fo b{color:#fff}.fo a{color:#fff;text-decoration:underline}
-.wa{position:absolute;right:12px;bottom:12px;min-width:48px;height:48px;border-radius:24px;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;padding:0 14px;border:2px solid #fff;z-index:3}
-.menu{padding:8px 16px;flex:1}.mi{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #eee;font-size:16px}.mi.sub{padding-left:18px;font-size:15px;color:#555;min-height:44px}.mi.sel{font-weight:700}
-footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
-<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
-</head><body>
-<header class=&quot;top&quot;><h1>Wireframe Beranda Momento (Mobile)</h1><p>Halaman pertama momento.web.id. Dua layar: beranda dan menu terbuka. Nama, foto, angka, dan kutipan hanya contoh.</p></header>
-<nav class=&quot;stepper&quot; id=&quot;stepper&quot;><a href=&quot;#b&quot; data-goto=&quot;b&quot; class=&quot;on&quot;><b>1</b>Beranda</a><a href=&quot;#m&quot; data-goto=&quot;m&quot;><b>2</b>Menu terbuka</a></nav>
-<div class=&quot;flow&quot; id=&quot;flow&quot;>
-<div class=&quot;col&quot; id=&quot;b&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
-<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;m&quot;>&amp;#9776;</span></div>
-<div class=&quot;scroll&quot;>
-<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
-<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
-<div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
-<div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
-<div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div>
-<div class=&quot;dots&quot;>&amp;bull; &amp;bull; &amp;bull; &amp;bull;</div><div class=&quot;btn&quot; style=&quot;width:fit-content&quot;>Lihat semua testimoni</div></div>
-<div class=&quot;sec&quot; data-name=&quot;produk&quot;><h3>Produk Momento</h3><p>Pilih yang kamu butuhkan, harga lengkap ada di halaman Harga.</p>
-<div class=&quot;&quot;>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Sewa Seserahan</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sewa Seserahan</div><div class=&quot;sub&quot;>Box seserahan untuk lamaran dan pernikahan, dihias sesuai tema.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Undangan Digital</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Undangan Digital</div><div class=&quot;sub&quot;>Responsif di semua perangkat, ada daftar tamu dan RSVP.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Frame Mahar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Frame Mahar</div><div class=&quot;sub&quot;>Mahar yang bisa disimpan selamanya, bebas pilih warna tema.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
-</div></div>
-<div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
-<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div><div class=&quot;wa&quot;>WhatsApp</div></div>
-<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
-<div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
-<div class=&quot;note&quot;><b>Tombol WhatsApp</b>Tombol mengambang tanya admin tampil di semua halaman, nomor dari pengaturan admin.</div></div></div>
-<div class=&quot;col&quot; id=&quot;m&quot;><div class=&quot;flabel&quot;><span>2</span>Menu terbuka</div>
-<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;b&quot;>&amp;#10005;</span></div>
-<div class=&quot;menu&quot;><div class=&quot;mi sel&quot;>Produk</div><div class=&quot;mi sub&quot;>Undangan Digital</div><div class=&quot;mi sub&quot;>Sewa Seserahan</div><div class=&quot;mi sub&quot;>Frame Mahar</div><div class=&quot;mi sub&quot;>WCC &amp;amp; MC</div><div class=&quot;mi&quot;>Harga</div><div class=&quot;mi&quot;>Testimoni</div><div class=&quot;mi&quot;>FAQ</div><div class=&quot;mi&quot;>Masuk</div></div>
-<div style=&quot;padding:16px&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div></div></div>
-<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Menu</b>Sesuai Navigation Bar (5.1): Produk (dropdown), Harga, Testimoni, FAQ, Masuk, dan tombol Pesan Sekarang. Setelah login, &quot;Masuk&quot; berubah jadi &quot;Akun saya&quot;. Logo membawa kembali ke beranda.</div></div></div>
-</div>
-<footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
-<script>
-const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('stepper');
-function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
-document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
-</script></body></html>" style="height:1000px" loading="lazy" title="Wireframe Beranda Mobile"></iframe></div>
-<div class="frame" id="wf-beranda-desktop"><div class="bar"><span>Wireframe Beranda (Desktop)</span><a href="wf/beranda-desktop.html?v=168" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
-<iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
-header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
-.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
-.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
-.stepper a b{margin-right:4px}.stepper a.on{background:#333;color:#fff;border-color:#333}
-.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
-.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
-.flabel{font-weight:700;font-size:14px}.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
-.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.notes{width:300px}.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}.note b{display:block;margin-bottom:2px}
-.nav{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
-.logo{font-weight:700;letter-spacing:2px;font-size:15px}.logo small{display:block;font-weight:400;letter-spacing:1px;font-size:10px;color:#777}
-.scroll{flex:1;overflow-y:auto}
-.btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font:600 14px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
-.btn.pri{background:#333;color:#fff}.btn.sm{min-height:44px;font-size:13px;padding:0 12px}
-.ph{background:#e6e6e6;color:#777;font-size:12px;display:flex;align-items:flex-end;padding:10px;border-radius:12px}
-.sec{padding:22px 16px;border-bottom:1px solid #eee}.sec h3{margin:0 0 4px;font-size:20px}.sec p{margin:0 0 12px;color:#666;font-size:14px;line-height:1.5}
-.tag{display:inline-block;font-size:10px;background:#333;color:#fff;border-radius:10px;padding:1px 7px;margin-right:6px;vertical-align:middle}
-.hero{padding:26px 16px;text-align:center;background:#f6f6f4}.hero h1{margin:0 0 8px;font-size:30px;line-height:1.15}.hero .rot{display:inline-block;border:1.5px dashed #888;border-radius:8px;padding:2px 10px;font-size:16px;margin-bottom:14px}
-.hero .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}.stat{border:1.5px solid #ccc;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:#666}
-.quote{border:1.5px solid #ccc;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.55;margin-bottom:8px}.quote b{display:block;margin-bottom:4px;font-size:13px}
-.dots{text-align:center;color:#999;letter-spacing:4px;margin:6px 0 12px}
-.pc{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px}.pc .ph{height:120px;border-radius:0}.pc .bd{padding:12px 14px}.pc .nm{font-weight:700;font-size:16px}.pc .sub{font-size:13px;color:#666;margin:3px 0 8px;line-height:1.45}.pc a{font-size:13px;text-decoration:underline;color:#333}
-.cta{text-align:center;background:#f6f6f4}
-.fo{padding:20px 16px;background:#333;color:#eee;font-size:13px;line-height:1.7}.fo b{color:#fff}.fo a{color:#fff;text-decoration:underline}
-.wa{position:absolute;right:12px;bottom:12px;min-width:48px;height:48px;border-radius:24px;background:#333;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;padding:0 14px;border:2px solid #fff;z-index:3}
-.menu{padding:8px 16px;flex:1}.mi{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #eee;font-size:16px}.mi.sub{padding-left:18px;font-size:15px;color:#555;min-height:44px}.mi.sel{font-weight:700}
-footer{padding:0 28px 28px;font-size:12px;color:#777}
-body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font-size:15.5px}
-.flow{display:block;padding:18px 24px 40px;overflow:visible}.col{width:100%}
-.phone{width:100%;height:auto;border-radius:12px;display:block}.scroll{overflow:visible}
-.notes{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.note{margin:0}
-.dnav{display:flex;align-items:center;gap:26px;padding:10px 32px;border-bottom:1px solid #e3e3e3;min-height:64px;position:relative}
-.dnav .lk{font-size:15px;min-height:44px;display:flex;align-items:center;cursor:default}.dnav .sp{margin-left:auto;display:flex;gap:14px;align-items:center}
-.dd{position:absolute;left:230px;top:58px;background:#fff;border:1.5px solid #888;border-radius:10px;padding:6px 0;width:220px;z-index:5;box-shadow:0 4px 12px rgba(0,0,0,.12)}.dd div{padding:11px 16px;font-size:14px}
-.hero{padding:56px 32px}.hero h1{font-size:46px}.sec{padding:36px 32px}.sec h3{font-size:26px}
-.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.g4 .pc{margin:0}
-.stats{grid-template-columns:repeat(4,1fr)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two .quote{margin:0}
-.fo{padding:28px 32px}.wa{position:static;display:inline-flex;margin:0}
-@media(max-width:760px){.g4{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.dnav{gap:12px;padding:8px 14px;flex-wrap:wrap}.dd{left:14px}}</style>
-<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
-</head><body>
-<header class=&quot;top&quot;><h1>Wireframe Beranda Momento (Desktop)</h1><p>Halaman pertama momento.web.id, isi sama dengan versi mobile. Menu Produk berupa dropdown berisi empat halaman produk. Nama, foto, angka, dan kutipan hanya contoh.</p></header>
-<div class=&quot;flow&quot;><div class=&quot;col&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
-<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;font-weight:700;margin-left:20px&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot;>Testimoni</div><div class=&quot;lk&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div>
-</div>
-<div class=&quot;scroll&quot;>
-<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
-<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
-<div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
-<div class=&quot;two&quot;><div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
-<div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div></div>
-<div class=&quot;dots&quot;>&amp;bull; &amp;bull; &amp;bull; &amp;bull;</div><div class=&quot;btn&quot; style=&quot;width:fit-content&quot;>Lihat semua testimoni</div></div>
-<div class=&quot;sec&quot; data-name=&quot;produk&quot;><h3>Produk Momento</h3><p>Pilih yang kamu butuhkan, harga lengkap ada di halaman Harga.</p>
-<div class=&quot;g4&quot;>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Sewa Seserahan</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sewa Seserahan</div><div class=&quot;sub&quot;>Box seserahan untuk lamaran dan pernikahan, dihias sesuai tema.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Undangan Digital</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Undangan Digital</div><div class=&quot;sub&quot;>Responsif di semua perangkat, ada daftar tamu dan RSVP.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto Frame Mahar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Frame Mahar</div><div class=&quot;sub&quot;>Mahar yang bisa disimpan selamanya, bebas pilih warna tema.</div><a>Selengkapnya</a></div></div>
-<div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
-</div></div>
-<div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
-<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div></div>
-<div class=&quot;wa&quot; style=&quot;margin:10px 0 0;width:fit-content&quot;>Tombol WhatsApp mengambang (kanan bawah layar, tampil di semua halaman)</div>
-<div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
-<div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
-<div class=&quot;note&quot;><b>Tombol WhatsApp</b>Di desktop tombol mengambang di kanan bawah layar.</div></div></div></div>
-<footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer></body></html>" style="height:1100px;width:100%" loading="lazy" title="Wireframe Beranda Desktop"></iframe></div>
-
-
 
 <h3 id="cerita">5.3 Testimoni</h3>
 <p>Galeri foto hasil produk per client, lengkap dengan cerita di baliknya dan nama client, sebagai bukti hasil kerja dan bahan promosi.</p>
