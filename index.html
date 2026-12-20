@@ -211,15 +211,16 @@ main .gate a b{display:block;font-size:17px;margin-bottom:4px;color:inherit}
 .mbar,.scrim{display:none}
 @media (max-width:900px){
  .top{flex-direction:column;align-items:flex-start;gap:0}.top h1{margin:0 0 6px}.top .pill{margin-top:0}
- .mbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 12px}
+ .mbar{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 12px}
  .mbar button{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
  .mbar button i{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
  body.menu-open .mbar button i:nth-child(1){transform:translateY(7px) rotate(45deg)}
  body.menu-open .mbar button i:nth-child(2){opacity:0}
  body.menu-open .mbar button i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
- .mbar span{font-weight:700;font-size:16px}
- aside{position:fixed;left:0;top:0;bottom:0;height:100vh;width:min(84vw,310px);z-index:60;transform:translateX(-102%);transition:transform .22s ease;box-shadow:none}
- body.menu-open aside{transform:none;box-shadow:6px 0 24px rgba(0,0,0,.35)}
+ .mbar span{font-weight:700;font-size:16px;order:1}
+ .mbar button{order:2}
+ aside{position:fixed;right:0;left:auto;top:0;bottom:0;height:100vh;width:min(84vw,310px);z-index:60;transform:translateX(102%);transition:transform .22s ease;box-shadow:none}
+ body.menu-open aside{transform:none;box-shadow:-6px 0 24px rgba(0,0,0,.35)}
  .scrim{display:block;position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s}
  body.menu-open .scrim{opacity:1;pointer-events:auto}
  body.menu-open{overflow:hidden}
@@ -305,7 +306,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.69 · 20 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.70 · 20 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -652,7 +653,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>Pembayaran</td><td>DP 50%, lunas H-1 sebelum diambil atau dikirim, ditambah ongkir kalau dikirim.</td></tr>
   <tr><td>Data &amp; desain</td><td>Isi data paling lambat H-45. Desain fix paling lambat H-30; revisi yang lewat H-30 dianggap fix dengan desain terakhir. Perubahan yang mengubah harga (model, ukuran, replika berbayar) lewat admin.</td></tr>
   <tr><td>Pengerjaan &amp; kirim</td><td>14 sampai 20 hari setelah desain fix. Diambil di workshop atau dikirim (Pulau Jawa).</td></tr>
-  <tr><td>Pembatalan</td><td>DP hangus. Kalau sudah lunas, dana dikembalikan 50%.</td></tr>
+  <tr><td>Pembatalan</td><td>(1) Batal saat baru DP, <b>sebelum desain fix</b>: DP dikembalikan setengahnya. (2) Batal setelah desain fix atau saat sudah dalam pengerjaan: DP hangus. (3) Batal setelah pesanan selesai: tidak ada refund. (4) Kendala dari pihak Momento: client berhak refund 100% atau sesuai kendala yang terjadi (masih tentatif, disesuaikan kasusnya).</td></tr>
   <tr><td>Ganti tanggal</td><td><b>Diundur:</b> kena biaya ganti tanggal (baris di bawah), karena tanggal ikut tercetak. <b>Dimajukan:</b> sisa waktu 60 hari ke atas gratis (biaya ganti tanggal tetap berlaku). Sisa 30 sampai 59 hari: Rp150.000. Kurang dari 30 hari: admin cek dulu apakah workshop sanggup.</td></tr>
   <tr><td>Biaya ganti tanggal</td><td>Berlaku saat diundur maupun dimajukan, ditambahkan ke biaya kilat kalau ada. Desain belum fix: gratis. Desain sudah fix, belum diproduksi: Rp50.000. Sudah diproduksi: sesuai bagian yang harus dibuat ulang, admin menginfokan nominalnya sebelum dikerjakan.</td></tr>
 </table></div></details>
@@ -758,7 +759,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><th>Rilis</th><th>Isi</th><th>Kenapa di sini</th><th>Status</th></tr>
   <tr><td><b>1. Pesan online</b></td><td>Landing Page, Pricelist, Estimasi, FAQ, halaman Pemesanan, bayar DP via transfer Bank Jago + konfirmasi admin. Admin: daftar pesanan, konfirmasi bayar, harga & paket, kalender, kuota, stok box, tambah pesanan manual</td><td>Inti tujuan PRD: client pesan tanpa tanya-jawab WA. Kalender dan stok harus ada sejak awal supaya tidak ada pesanan bentrok</td><td><span class="pill warn">Dikerjakan</span> dimulai dari Pricelist dan Estimasi harga</td></tr>
   <tr><td><b>2. Client Page</b></td><td>Login Google, dashboard kosong &amp; coba undangan, isi data pesanan, progres per produk, tagihan & pelunasan, riwayat, template WA satu klik. Admin versi HP terima barang</td><td>Sebelum rilis ini jadi, isi data dan update progres masih lewat WA seperti sekarang</td><td>Belum mulai</td></tr>
-  <tr><td><b>3. Undangan di sistem baru</b></td><td>Undangan Amethyst/Emerald/Sapphire di alamat baru, subdomain, daftar tamu, link tamu, RSVP & ucapan, masa aktif</td><td>Bagian paling besar, dan menunggu <a href="#op-a">poin A</a> (field isi data). Selama belum jadi, undangan tetap dibuat dengan cara sekarang</td><td>Belum mulai</td></tr>
+  <tr><td><b>3. Undangan di sistem baru</b></td><td>Undangan Amethyst/Emerald/Sapphire di alamat baru, subdomain, daftar tamu, link tamu, RSVP & ucapan, masa aktif</td><td>Bagian paling besar. Field isi data sudah diputuskan (<a href="#f-und">Field Undangan</a>). Selama belum jadi, undangan tetap dibuat dengan cara sekarang</td><td>Belum mulai</td></tr>
   <tr><td><b>Nanti</b></td><td>WA otomatis, kode promo, laporan keuangan lengkap, payment gateway (lihat <a href="#next">Next Idea</a>)</td><td>Bukan syarat untuk mulai jalan</td><td>Belum mulai</td></tr>
 </table>
 <p><b>Perlu dibahas:</b> target tanggal tiap rilis <b>?</b></p>
@@ -776,12 +777,13 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>Ketentuan WCC dan MC</td><td>Diatur partner @ay.guideyou</td><td><a href="#waktu">1.5</a></td></tr>
   <tr><td>Pembayaran undangan template</td><td>Satuan lunas di depan, di paket bisa DP 50% (ikut DP paket)</td><td><a href="#transfer">1.4</a>, <a href="#case-u1">U1 sampai U5</a></td></tr>
   <tr><td>Perpanjang undangan</td><td>Rp50.000 per tahun, link tetap berbentuk momento.web.id/nama-mempelai seperti Amethyst dan Emerald (bukan subdomain atau domain .com)</td><td><a href="#st-undangan">10.1</a>, <a href="#wf-habis">10.4</a></td></tr>
+  <tr><td>Pembatalan Frame Mahar</td><td>Batal saat DP sebelum desain fix: DP kembali setengah. Setelah desain fix atau dalam pengerjaan: DP hangus. Setelah selesai: tidak ada refund. Kendala dari Momento: refund 100% atau sesuai kendala (tentatif)</td><td><a href="#snk-mah">1.6 Frame Mahar</a></td></tr>
   <tr><td>Konfirmasi bayar dari HP</td><td>Boleh. Admin cek mutasi Jago lewat HP, tanpa sistem tambahan</td><td><a href="#st-admin">8.1</a>, <a href="#wf-admin-bayar">8.3</a></td></tr>
 </table>
 <h4>Field isi data undangan</h4>
 <p class="muted">Keputusan 20 Des 2026: field mengikuti PRD (bagian <a href="#f-und">Undangan</a>), ditambah tiga field dari repo: kutipan / quotes pembuka, ucapan tamu (aktif atau tidak), dan catatan / quotes penutup. Field lain di repo yang tidak ada di PRD tidak dipakai. Repo disesuaikan dengan PRD oleh developer.</p>
 <h4>Masih terbuka</h4>
-<p class="muted">Tidak ada poin terbuka. Poin berikutnya ditulis di sini mulai dari A.</p>
+<ol class="op"><li id="op-a"><b>A. Pembatalan Mahar yang sudah lunas, belum selesai.</b> Aturan baru hanya mengatur batal saat DP, setelah selesai, dan kendala Momento. Berapa yang dikembalikan kalau client sudah melunasi tapi batal sebelum pesanan selesai? Sementara tertulis di 1.6 tanpa aturan khusus lunas.</li><li id="op-b"><b>B. Kendala dari Momento (tentatif).</b> Perlu daftar contoh kendala (misal workshop tidak sanggup, barang rusak) dan kapan refund 100% atau sebagian, supaya admin tidak menebak.</li></ol>
 
 
 
@@ -964,7 +966,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <details class="acc xcase-acc" id="case-w1"><summary><div class="xhead"><span class="xid">W1</span><div><b>WCC Pre-Event (siraman) satuan + Highlight, di luar Tangerang</b><div class="muted">Aisyah &amp; Naufal · Min, 11 Apr 2027 · Bogor · MMT-0220 · DP dibayar 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama saja</div>
 <div class="xsum"><span>Total <b>400.000</b></span><span>DP <b>200.000</b> (50%)</span><span>Sisa <b>200.000</b>, H-7 acara (4 Apr 2027)</span></div>
 <div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pricelist</div><div class="xph"><div class="xt"><span>Paket</span><span>Seserahan</span><span>Mahar</span><span>Undangan</span><span class="on">WCC &amp; MC</span></div><div class="xh">WCC &amp; MC</div><div class="xs">Layanan partner @ay.guideyou</div><div class="xcard"><b>WCC Pre-Event</b><span>300.000</span><small>3 jam · siraman, lamaran, pengajian</small></div><div class="xcard dim"><b>WCC Intimate</b><span>450.000</span></div><div class="xb">Pesan Pre-Event</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Estimasi Harga</div><div class="xph"><div class="xc">✓ WCC Pre-Event</div><div class="xc">+ Highlight 100rb</div><div class="xr"><span>Total satuan</span><span>400.000</span></div><div class="xn">Tidak ada saran paket (1 produk). Estimasi tanpa transport</div><div class="xb">Pesan sekarang</div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Pemesanan</div><div class="xph"><div class="xs">2 · Tipe &amp; add-on</div><div class="xc">Pre-Event</div><div class="xc">✓ Highlight +100.000</div><div class="xs">3 · Data Tahap 1</div><div class="xf"><span>Tanggal acara</span><div>Min, 11 Apr 2027</div></div><div class="xf"><span>Jam</span><div>09.00 sampai 12.00</div></div><div class="xf"><span>Lokasi</span><div>Bogor, [alamat acara]</div></div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Pembayaran DP</div><div class="xph"><div class="xr"><span>WCC Pre-Event · partner</span><span>300.000</span></div><div class="xr"><span>· Highlight</span><span>100.000</span></div><div class="xr"><span>Transport</span><span>dibahas dengan partner</span></div><div class="xr xtot"><span>Total</span><span>400.000</span></div><div class="xr"><span>DP 50%</span><span>200.000</span></div><div class="xr"><span>Kode unik</span><span>+1</span></div><div class="xr xtot"><span>Transfer tepat</span><span>200.001</span></div><div class="xr"><span>Sisa · 4 Apr 2027</span><span>200.000</span></div><div class="xb">Saya sudah transfer</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Link WhatsApp</div><div class="xph"><div class="xh">Pembayaran dikonfirmasi admin</div><div class="xs">MMT-0220 · DP Rp200.000</div><div class="xw"><div class="xws">WA otomatis dari Momento</div>Halo Aisyah, DP Rp200.000 untuk MMT-0220 sudah kami terima. Tim @ay.guideyou akan menghubungimu untuk meeting konsep dan transport. Cek pesanan &amp; isi data di momento.web.id/client</div></div></div><div class="xstep"><div class="xlbl"><span>6</span>Isi Form</div><div class="xph"><div class="xs">Daftar Form</div><div class="xc">Data Bersama · Acara 1: Siraman</div><div class="xg">WCC: cukup Data Bersama</div><div class="xf"><span>Nama &amp; orang tua</span><div>diisi</div></div><div class="xf"><span>Jam &amp; lokasi</span><div>dari Tahap 1</div></div></div></div><div class="xstep"><div class="xlbl"><span>7</span>Client Page</div><div class="xph"><div class="xs">Dilihat 25 Mar 2027</div><div class="xhero"><b>Aisyah &amp; Naufal</b><small>11 Apr 2027</small></div><div class="xn">Perlu tindakanmu: lunasi sebelum 4 Apr 2027</div><div class="xcard"><b>WCC Pre-Event · partner</b><span>Jadwal &amp; progres langsung dengan tim @ay.guideyou</span></div><div class="xs">Tanpa langkah status</div><div class="xr"><span>Sisa tagihan</span><span>200.000</span></div></div></div></div>
-<div class="xchk"><b>Notes for developer</b><ul><li>WCC dan MC <b>tidak ikut kuota client</b> (3 per minggu, 8 sampai 10 per bulan). Seserahan <a href="#case-s1">S1</a> di minggu yang sama (10 Apr 2027) tidak mengurangi atau ditambah oleh case ini.</li><li>Tidak ada form sendiri dan tidak ada langkah status di Client Page. Yang tampil kartu partner. Data Bersama diteruskan ke @ay.guideyou.</li><li>Transport gratis untuk area Tangerang. Bogor di luar Tangerang: tarif dan pembayaran transport dibahas langsung oleh partner setelah DP, <b>website tidak menghitungnya</b> (tertulis "dibahas dengan partner").</li><li>DP 50% = 200.000, pas kelipatan 50rb, tidak dibulatkan. Pelunasan H-7 acara.</li><li>Invoice diberi label "Layanan partner @ay.guideyou". Admin mencatat pembayaran ke partner (nominal, tanggal, sudah/belum) supaya tidak masuk omzet Momento.</li><li>S&amp;K, pembatalan, dan ganti tanggal mengikuti kebijakan @ay.guideyou.</li><li>Batas minimal pesan WCC dan MC belum tertulis di Waktu Pengerjaan (1.5). Ditanyakan di <a href="#op-g">poin terbuka G</a>.</li></ul></div>
+<div class="xchk"><b>Notes for developer</b><ul><li>WCC dan MC <b>tidak ikut kuota client</b> (3 per minggu, 8 sampai 10 per bulan). Seserahan <a href="#case-s1">S1</a> di minggu yang sama (10 Apr 2027) tidak mengurangi atau ditambah oleh case ini.</li><li>Tidak ada form sendiri dan tidak ada langkah status di Client Page. Yang tampil kartu partner. Data Bersama diteruskan ke @ay.guideyou.</li><li>Transport gratis untuk area Tangerang. Bogor di luar Tangerang: tarif dan pembayaran transport dibahas langsung oleh partner setelah DP, <b>website tidak menghitungnya</b> (tertulis "dibahas dengan partner").</li><li>DP 50% = 200.000, pas kelipatan 50rb, tidak dibulatkan. Pelunasan H-7 acara.</li><li>Invoice diberi label "Layanan partner @ay.guideyou". Admin mencatat pembayaran ke partner (nominal, tanggal, sudah/belum) supaya tidak masuk omzet Momento.</li><li>S&amp;K, pembatalan, dan ganti tanggal mengikuti kebijakan @ay.guideyou.</li><li>Batas minimal pesan WCC dan MC diatur partner @ay.guideyou (keputusan 20 Des 2026).</li></ul></div>
 </div></details>
 
 <!-- CASES END -->
@@ -11157,7 +11159,7 @@ html body footer{font-size:14px;line-height:1.6}
 
 <!-- 1 MASUK -->
 <div class=&quot;col&quot; id=&quot;masuk&quot; data-label=&quot;Masuk&quot; data-num=&quot;1&quot;>
-  <div class=&quot;flabel&quot;><span>1</span>Masuk pakai nomor invoice</div>
+  <div class=&quot;flabel&quot;><span>1</span>Masuk dengan Google</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
     <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
@@ -11881,7 +11883,7 @@ p.lead{font-size:16px}
 
 <!-- 1 MASUK -->
 <div class=&quot;col&quot; id=&quot;masuk&quot; data-label=&quot;Masuk&quot; data-num=&quot;1&quot;>
-  <div class=&quot;flabel&quot;><span>1</span>Masuk pakai nomor invoice</div>
+  <div class=&quot;flabel&quot;><span>1</span>Masuk dengan Google</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
     <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
