@@ -267,8 +267,6 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <div class="grp"><div class="gh"><a href="#rilis">3. Release Plan</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#rl-tahap">Tahap rilis</a>
     <a class="l2" href="#rl-dec">Keputusan &amp; pertanyaan</a>
-    <a class="l2" href="#next">Next Idea</a>
-    <a class="l3" href="#ni-gateway">Payment gateway</a>
   </div></div>
   <div class="grp"><div class="gh"><a href="#cases">4. Example Case</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#cs-und">Undangan</a>
@@ -309,7 +307,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <div class="grp"><div class="gh"><a href="#web-client">9. Client Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-customer">Pembagian Fitur</a>
     <a class="l2" href="#wf-tracking">Tracking Status</a>
-    <a class="l2" href="#isidata">Form Pesanan</a>
+    <a class="l2" href="#isidata">Form Isi Data</a>
   </div></div>
   <div class="grp"><div class="gh"><a href="#web-undangan">10. Digital Invitation</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-undangan">Tipe Undangan</a>
@@ -318,10 +316,13 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#wf-habis">Masa Aktif Habis</a>
   </div></div>
   <div class="grp"><div class="gh"><a href="prototype.html" target="_blank" rel="noopener">11. Prototype ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
+  <div class="grp"><div class="gh"><a href="#next">12. Next Idea</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#ni-gateway">Payment gateway</a>
+  </div></div>
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.75 · 21 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.76 · 21 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -354,8 +355,9 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="gate">
 <a href="#pricelist"><span class="no">1</span><b>Business Rules</b><span class="d">Harga, paket bundling, kuota, pembayaran, waktu pengerjaan, S&amp;K.</span><span class="go">Buka →</span></a>
 <a href="#struktur"><span class="no">2</span><b>Web Architecture</b><span class="d">Peta alamat web, data utama, keamanan dan backup.</span><span class="go">Buka →</span></a>
-<a href="#rilis"><span class="no">3</span><b>Release Plan</b><span class="d">Tahap rilis, keputusan dan pertanyaan, serta Next Idea.</span><span class="go">Buka →</span></a>
+<a href="#rilis"><span class="no">3</span><b>Release Plan</b><span class="d">Tahap rilis, serta keputusan dan pertanyaan.</span><span class="go">Buka →</span></a>
 <a href="#cases"><span class="no">4</span><b>Example Case</b><span class="d">Contoh kasus pesanan dari awal sampai selesai.</span><span class="go">Buka →</span></a>
+<a href="#next"><span class="no">12</span><b>Next Idea</b><span class="d">Ide yang sudah dipikirkan tapi belum dikerjakan, misalnya payment gateway.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2">Product Requirement Document (PRD)</div>
@@ -373,6 +375,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Catatan perkembangan pembangunan. Yang terbaru di atas. Status tiap rilis ada di <a href="#rl-tahap">3.1</a>.</p>
 <table>
   <tr><th>Tanggal</th><th>Catatan</th></tr>
+  <tr><td>21 Des 2026</td><td><b>v1.76 Sinkronisasi PRD, wireframe, dan prototype.</b> Add-on Tambah crew 300rb dihapus dari semua daftar harga dan kalkulator WCC (wireframe dan prototype), IG takeover jadi urutan pertama. Next Idea dipindah dari 3.3 ke section 12 (nomor 10 sudah dipakai Digital Invitation). Halaman 9.2 Form Pesanan berganti nama jadi Form Isi Data, supaya tidak tertukar dengan halaman Pemesanan. Prototype: tiap web tampil satu layar, menu Produk jadi dropdown, layar yang belum tersambung tampil sebagai chip di atas, dan 11. Wireframe berganti nama jadi 11. Prototype.</td></tr>
   <tr><td>20 Des 2026</td><td><b>Rilis 1 (Pesan online) mulai dikerjakan developer</b>, dimulai dari Pricelist dan Estimasi harga. Status Rilis 1 di 3.1 jadi Dikerjakan.</td></tr>
 </table>
 </section>
@@ -806,52 +809,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 
 
 
-<h3 id="next">3.3 Next Idea</h3>
-<p class="muted">Hal yang sudah dipikirkan dan dibahas, tapi belum dikerjakan untuk saat ini. Bukan bagian dari rilis yang sedang dibangun, jadi developer tidak perlu membuatnya sekarang. Kalau salah satu mau dijalankan, pindahkan ke section terkait dan Release Plan.</p>
-<table>
-  <tr><th>Ide</th><th>Kenapa belum sekarang</th><th>Detail</th></tr>
-  <tr><td><b>Payment gateway</b></td><td>Pesanan masih sedikit, transfer manual cukup dan tanpa biaya. Xendit juga belum menerima usaha perorangan</td><td><a href="#ni-gateway">3.3.1</a></td></tr>
-  <tr><td><b>Kode promo</b></td><td>Ide marketing (early bird, bundling musiman), belum ada rencana promonya</td><td><span class="muted">Belum ada</span></td></tr>
-  <tr><td><b>Akses kedua untuk pasangan</b></td><td>Satu pesanan bisa dibuka dua akun Google (mempelai dan pasangan/keluarga). Rilis 1 cukup satu akun per pesanan</td><td><a href="#login">5.2</a></td></tr>
-  <tr><td><b>WA otomatis</b></td><td>Butuh WhatsApp resmi berbayar per pesan. Untuk sekarang WA dikirim manual pakai template</td><td><a href="#rl-tahap">3.1</a></td></tr>
-</table>
-<h3 id="ni-gateway">3.3.1 Payment gateway (Midtrans / Xendit)</h3>
-<div class="note">Rilis awal memakai transfer manual ke Bank Jago (<a href="#transfer">1.4</a>). Bagian ini menyimpan hasil riset gateway untuk dipakai saat pesanan makin banyak dan konfirmasi manual mulai merepotkan. Yang perlu dibuka lagi: pilih Midtrans (bisa perorangan) atau Xendit (perlu CV/PT), biaya ditanggung siapa, dan metode yang dibuka.</div>
-<p><b>Yang berubah kalau gateway dipakai:</b> client bayar lewat Virtual Account atau QRIS, status lunas masuk otomatis, tanggal langsung terkunci tanpa menunggu admin, undangan template bisa aktif saat itu juga, dan batas bayar bisa dipersingkat jadi 1 jam. Alur pesanan lainnya tetap sama.</p>
-<p><b>Hasil cek Levi (18 Des): Midtrans paling cocok untuk usaha perorangan.</b> Midtrans adalah payment gateway besar milik GoTo. Pendaftaran Bisnis Individu cukup dengan KTP untuk Virtual Account (transfer bank), QRIS, dan GoPay. NPWP baru diminta kalau mau membuka kartu kredit dan cara bayar lain. Tidak ada biaya pendaftaran atau bulanan, hanya biaya per transaksi yang berhasil.</p>
-<table>
-  <tr><th>Gateway</th><th>Usaha perorangan</th><th>Biaya (perkiraan)</th><th>Catatan</th></tr>
-  <tr><td><b>Midtrans</b> (saran)</td><td>Bisa, cukup KTP untuk VA, QRIS, GoPay</td><td>VA Rp4.000 per transaksi, QRIS 0,7%, GoPay 2%</td><td>Pemain besar, dokumentasi lengkap untuk developer</td></tr>
-  <tr><td>Xendit</td><td>Belum diterima, minimal Perseroan Perorangan/CV/PT</td><td>VA sekitar Rp4.000 sampai Rp4.500, QRIS sekitar 0,7%</td><td>Opsi kalau nanti Momento sudah berbadan usaha</td></tr>
-  <tr><td>Duitku</td><td>Disebut menerima perorangan</td><td>VA Rp1.500 sampai Rp5.000 (halaman lama)</td><td>Lebih kecil, syarat terbaru perlu dicek</td></tr>
-  <tr><td>Tripay, iPaymu</td><td>Bisa, KTP (sebagian sumber menyebut iPaymu minta NPWP)</td><td>Belum dicek</td><td>Lebih kecil, cocok untuk toko online sederhana</td></tr>
-  <tr><td>Mayar</td><td>Belum terkonfirmasi</td><td>VA Rp4.000</td><td>Lebih ke link bayar untuk kreator</td></tr>
-</table>
-<p class="muted">Sumber: situs Midtrans (syarat dokumen), dokumentasi Mayar dan Duitku, serta artikel perbandingan pihak ketiga, dicari 18 Des 2026. Biaya Midtrans dari sumber pihak ketiga; cek ulang semua angka saat mendaftar.</p>
-<p><b>Langkah yang disarankan:</b> daftar Midtrans sebagai Bisnis Individu dengan KTP pemilik, aktifkan VA dan QRIS, lalu daftarkan rekening Jago sebagai tujuan penarikan (biasanya harus atas nama yang sama dengan pendaftar, pastikan Jago ada di daftar bank). Saran lain di bawah tetap berlaku, tinggal ganti "Xendit" dengan gateway yang dipilih.</p>
-<div class="note dev"><b>Notes for developer</b>Buat pembayaran lewat satu pintu di sistem, sehingga mengganti gateway (atau pindah dari manual ke payment gateway) tidak mengubah alur pesanan.</div>
-<details class="acc" id="ni-xendit"><summary>Catatan awal tentang Xendit (disimpan sementara)</summary><div class="accb">
-<p class="muted">Ditulis sebelum hasil cek gateway di atas. Dipertahankan karena masih masuk planning, bukan bagian rilis awal.</p>
-<p><b>Kenapa payment gateway seperti Xendit cocok:</b> client bisa bayar dari bank apa pun (Virtual Account dan QRIS), status bayar masuk otomatis ke sistem, jadi tanggal langsung terkunci setelah DP tanpa admin mengecek mutasi rekening satu per satu.</p>
-<p><b>Hubungannya dengan Bank Jago:</b> Xendit bukan rekening. Uang client masuk ke saldo Xendit dulu, lalu ditarik (manual atau otomatis) ke rekening bank yang didaftarkan, yaitu Jago. Tidak perlu memilih bank tertentu untuk client. Jago belum bisa dipastikan ada di daftar bank tujuan penarikan karena daftarnya tidak bisa dibuka, tapi Jago ikut jaringan BI-FAST, jadi kemungkinan besar bisa. Pastikan saat mendaftar.</p>
-<table>
-  <tr><th>Cara bayar</th><th>Uang masuk saldo (perkiraan)</th><th>Biaya per transaksi (perkiraan, belum terkonfirmasi)</th></tr>
-  <tr><td>Virtual Account (BCA, BNI, BRI, Mandiri, BSI, dll.)</td><td>Hampir langsung; BCA 1 hari kerja</td><td>Sekitar Rp4.000 sampai Rp4.500</td></tr>
-  <tr><td>QRIS</td><td>2 hari kerja</td><td>Sekitar 0,7% (DP Rp400.000 kena sekitar Rp2.800)</td></tr>
-  <tr><td>E-wallet</td><td>1 sampai 2 hari kerja</td><td>Sekitar 1,5% sampai 2%</td></tr>
-  <tr><td>Alfamart/Indomaret, kartu kredit</td><td>Sekitar 5 hari kerja</td><td>Lebih mahal</td></tr>
-</table>
-<p class="muted">Sumber: dokumentasi Xendit (diperbarui 4 Des 2026) untuk daftar bank dan waktu dana masuk. Angka biaya dari ingatan Levi karena halaman harga Xendit tidak bisa dibuka, wajib dicek ulang saat mendaftar.</p>
-<div class="note warn"><b>Kendala utama:</b> dokumentasi Xendit menulis bahwa pendaftaran <b>perorangan dan perseroan perorangan belum diterima</b>. Artinya Momento perlu berbentuk CV atau PT untuk memakai Xendit.</div>
-<p><b>Saran Levi:</b></p>
-<ol>
-  <li><b>Cek dulu bentuk usaha Momento.</b> Kalau sudah CV/PT, lanjut daftar Xendit dan tujuan penarikan ke Jago.</li>
-  <li><b>Kalau belum, jangan menahan peluncuran web.</b> Tahap awal pakai transfer manual ke rekening Jago, lalu admin menekan "Konfirmasi bayar" (fitur bayar manual sudah ada di admin). Alur pesanan, kunci tanggal, dan Client Page tetap jalan, hanya konfirmasinya manual. Sambil jalan, bandingkan gateway lain yang menerima pendaftaran perorangan (syaratnya perlu dicek) atau urus CV.</li>
-  <li><b>Biaya transaksi ditanggung Momento</b> untuk Virtual Account dan QRIS. Nilainya kecil dibanding harga produk, dan tambahan biaya di layar bayar membuat client ragu di detik terakhir.</li>
-  <li><b>Tampilkan Virtual Account dan QRIS saja di awal.</b> Dua cara ini sudah mencakup hampir semua client, biayanya paling rendah, dan uangnya cepat masuk. E-wallet, retail, dan kartu bisa dibuka nanti kalau ada permintaan.</li>
-  <li><b>Penarikan otomatis harian ke Jago</b>, supaya saldo tidak mengendap di Xendit.</li>
-</ol>
-</div></details>
+
 
 
 
@@ -3186,7 +3144,6 @@ html body footer{font-size:14px;line-height:1.6}
       <div class=&quot;row&quot;><span>Highlight</span><b>100rb</b></div>
       <div class=&quot;row&quot;><span>Trend video</span><b>150rb</b></div>
       <div class=&quot;row&quot;><span>Story</span><b>25rb</b></div>
-      <div class=&quot;row&quot;><span>Tambah crew</span><b>300rb</b></div>
       <div class=&quot;row&quot;><span>Crew livestream IG 3 jam</span><b>300rb</b></div>
     </details>
     <a class=&quot;btn sec block sec-cta&quot; href=&quot;pemesanan.html?v=156&amp;produk=wcc&quot;>Pesan WCC</a>
@@ -3660,7 +3617,6 @@ html body footer{font-size:14px;line-height:1.6}
         <div class=&quot;row&quot;><span>Highlight</span><b>100rb</b></div>
         <div class=&quot;row&quot;><span>Trend video</span><b>150rb</b></div>
         <div class=&quot;row&quot;><span>Story</span><b>25rb</b></div>
-        <div class=&quot;row&quot;><span>Tambah crew</span><b>300rb</b></div>
         <div class=&quot;row&quot;><span>Crew livestream IG 3 jam</span><b>300rb</b></div>
       </details>
       <a class=&quot;btn sec sec-cta&quot; href=&quot;pemesanan.html?v=156&amp;produk=wcc&quot;>Pesan WCC</a>
@@ -4009,9 +3965,9 @@ const WCC = {
   wedding: { n: 'Wedding', p: 600, d: 'Akad DAN resepsi · 6 jam' }
 };
 const WCC_ADD = [
-  { id: 'story', n: 'Story', p: 25 }, { id: 'ig', n: 'IG takeover', p: 50 },
+  { id: 'ig', n: 'IG takeover', p: 50 }, { id: 'story', n: 'Story', p: 25 },
   { id: 'jam', n: 'Tambah 1 jam', p: 100 }, { id: 'hl', n: 'Highlight', p: 100 }, { id: 'trend', n: 'Trend video', p: 150 },
-  { id: 'crew', n: 'Tambah crew', p: 300 }, { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
+  { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
 ];
 const PRODUK = {
   ses: { n: 'Sewa Seserahan', from: 'mulai Rp360rb' },
@@ -4602,9 +4558,9 @@ const WCC = {
   wedding: { n: 'Wedding', p: 600, d: 'Akad DAN resepsi · 6 jam' }
 };
 const WCC_ADD = [
-  { id: 'story', n: 'Story', p: 25 }, { id: 'ig', n: 'IG takeover', p: 50 },
+  { id: 'ig', n: 'IG takeover', p: 50 }, { id: 'story', n: 'Story', p: 25 },
   { id: 'jam', n: 'Tambah 1 jam', p: 100 }, { id: 'hl', n: 'Highlight', p: 100 }, { id: 'trend', n: 'Trend video', p: 150 },
-  { id: 'crew', n: 'Tambah crew', p: 300 }, { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
+  { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
 ];
 const PRODUK = {
   ses: { n: 'Sewa Seserahan', from: 'mulai Rp360rb' },
@@ -5832,7 +5788,6 @@ html body footer{font-size:14px;line-height:1.6}
       <div class=&quot;row&quot;><span>Highlight</span><b>100rb</b></div>
       <div class=&quot;row&quot;><span>Trend video</span><b>150rb</b></div>
       <div class=&quot;row&quot;><span>Story</span><b>25rb</b></div>
-      <div class=&quot;row&quot;><span>Tambah crew</span><b>300rb</b></div>
       <div class=&quot;row&quot;><span>Crew livestream IG 3 jam</span><b>300rb</b></div>
     </details>
     <a class=&quot;btn sec block sec-cta&quot; href=&quot;#&quot; data-go-pr=&quot;wcc&quot;>Pesan WCC</a>
@@ -6109,9 +6064,9 @@ const WCC = {
   wedding: { n: 'Wedding', p: 600, d: 'Akad DAN resepsi · 6 jam · 12 story, 1 highlight, 6 candid, 1 video trend' }
 };
 const WCC_ADD = [
-  { id: 'story', n: 'Story', p: 25 }, { id: 'ig', n: 'IG takeover', p: 50 },
+  { id: 'ig', n: 'IG takeover', p: 50 }, { id: 'story', n: 'Story', p: 25 },
   { id: 'jam', n: 'Tambah 1 jam', p: 100 }, { id: 'hl', n: 'Highlight', p: 100 }, { id: 'trend', n: 'Trend video', p: 150 },
-  { id: 'crew', n: 'Tambah crew', p: 300 }, { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
+  { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
 ];
 const PRODUK = {
   ses: { n: 'Sewa Seserahan', from: 'mulai Rp360rb · 6 box' },
@@ -7021,7 +6976,6 @@ body .flow{display:block;padding:18px 24px 40px;overflow:visible}
       <div class=&quot;row&quot;><span>Highlight</span><b>100rb</b></div>
       <div class=&quot;row&quot;><span>Trend video</span><b>150rb</b></div>
       <div class=&quot;row&quot;><span>Story</span><b>25rb</b></div>
-      <div class=&quot;row&quot;><span>Tambah crew</span><b>300rb</b></div>
       <div class=&quot;row&quot;><span>Crew livestream IG 3 jam</span><b>300rb</b></div>
     </details>
     <a class=&quot;btn sec block sec-cta&quot; href=&quot;#&quot; data-go-pr=&quot;wcc&quot;>Pesan WCC</a>
@@ -7298,9 +7252,9 @@ const WCC = {
   wedding: { n: 'Wedding', p: 600, d: 'Akad DAN resepsi · 6 jam · 12 story, 1 highlight, 6 candid, 1 video trend' }
 };
 const WCC_ADD = [
-  { id: 'story', n: 'Story', p: 25 }, { id: 'ig', n: 'IG takeover', p: 50 },
+  { id: 'ig', n: 'IG takeover', p: 50 }, { id: 'story', n: 'Story', p: 25 },
   { id: 'jam', n: 'Tambah 1 jam', p: 100 }, { id: 'hl', n: 'Highlight', p: 100 }, { id: 'trend', n: 'Trend video', p: 150 },
-  { id: 'crew', n: 'Tambah crew', p: 300 }, { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
+  { id: 'live', n: 'Crew livestream IG 3 jam', p: 300 }
 ];
 const PRODUK = {
   ses: { n: 'Sewa Seserahan', from: 'mulai Rp360rb · 6 box' },
@@ -7804,9 +7758,9 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 <div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Kapan muncul</b>Setelah client menyetujui S&amp;amp;K dan menekan tombol bayar di ringkasan (langkah 6 alur pemesanan). Halaman ini hanya bisa dibuka client yang login dan pemilik invoice.</div><div class=&quot;note&quot;><b>Aturan nominal</b>Nominal = DP semua bagian, dibulatkan, ditambah kode unik Rp1 sampai Rp50. Kode unik dimulai dari 1 untuk tiap nominal yang sama (500.001 dan 300.001; dua tagihan 300.000 jadi 300.001 dan 300.002). Client diberi tahu di layar ini bahwa ada tambahan angka. Kode unik ikut omzet. Khusus transfer ganda, transfer kedua dikembalikan seluruhnya termasuk kode unik.</div><div class=&quot;note&quot;><b>Hitung mundur</b>6 jam (diatur admin). Tanggal, kuota, box, dan ringbox ditahan selama hitungan jalan.</div><div class=&quot;note&quot;><b>Data rekening</b>Nomor rekening dan nama pemilik dibaca dari pengaturan admin, tidak ditulis mati di kode. Di wireframe masih placeholder.</div></div></div>
 <div class=&quot;col&quot; id=&quot;b2&quot;><div class=&quot;flabel&quot;><span>2</span>Menunggu konfirmasi admin</div>
 <div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;padding:6px 10px&quot;>&amp;#9776;</span></div><div class=&quot;scroll&quot;><div style=&quot;padding:16px&quot;><div class=&quot;cen&quot;><div style=&quot;font-size:34px&quot;>&amp;#9203;</div><h3 style=&quot;margin:4px 0 6px&quot;>Bukti transfer diterima</h3><div class=&quot;mini&quot;>Admin sedang mengecek mutasi rekening. Paling lambat 1x24 jam setelah bukti diunggah.</div></div><div style=&quot;margin:14px 0&quot;><div class=&quot;st4&quot; style=&quot;--c:1&quot;><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;&quot;><span>Pesanan dibuat</span><span class=&quot;st&quot;>selesai</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;&quot;><span>Transfer &amp;amp; unggah bukti</span><span class=&quot;st&quot;>selesai</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;border-color:#333;font-weight:700&quot;><span>Admin cek mutasi</span><span class=&quot;st&quot;>sedang berjalan</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#999&quot;><span>Tanggal terkunci, link Client Page dikirim via WA</span><span class=&quot;st no&quot;>menunggu</span></div></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Invoice MMT-0123 (contoh)</b><div style=&quot;margin-top:4px&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Nominal diunggah</span><b style=&quot;text-align:right&quot;>Rp1.200.001</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Status</span><b style=&quot;text-align:right&quot;>Menunggu konfirmasi</b></div></div></div><div style=&quot;display:grid;gap:8px;&quot;><div class=&quot;btn pri&quot;>Kirim info ke WhatsApp admin</div><div class=&quot;btn&quot;>Lihat pesanan saya</div></div></div></div></div>
-<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Setelah bukti diunggah</b>Tombol WA membawa teks otomatis berisi nomor invoice. &quot;Lihat pesanan saya&quot; membuka Client Page, tapi form pesanan belum terbuka sampai pembayaran dikonfirmasi.</div><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Selama admin mengecek, tanggal dan stok tetap ditahan (tidak ikut hitungan 6 jam).</div></div></div>
+<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Setelah bukti diunggah</b>Tombol WA membawa teks otomatis berisi nomor invoice. &quot;Lihat pesanan saya&quot; membuka Client Page, tapi form isi data belum terbuka sampai pembayaran dikonfirmasi.</div><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Selama admin mengecek, tanggal dan stok tetap ditahan (tidak ikut hitungan 6 jam).</div></div></div>
 <div class=&quot;col&quot; id=&quot;b3&quot;><div class=&quot;flabel&quot;><span>3</span>Pembayaran terkonfirmasi</div>
-<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;padding:6px 10px&quot;>&amp;#9776;</span></div><div class=&quot;scroll&quot;><div style=&quot;padding:16px&quot; class=&quot;cen&quot;><div style=&quot;font-size:40px;color:#2a7&quot;>&amp;#10003;</div><h3 style=&quot;margin:4px 0 6px&quot;>Pembayaran terkonfirmasi</h3><div class=&quot;mini&quot;>Tanggal acara <b>12 Juni 2027</b> sudah terkunci untukmu.</div><div style=&quot;margin:14px 0;text-align:left&quot;><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Dibayar</span><b style=&quot;text-align:right&quot;>Rp1.200.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Sisa pelunasan</span><b style=&quot;text-align:right&quot;>Rp1.159.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Batas pelunasan</span><b style=&quot;text-align:right&quot;>H-1 sebelum seserahan dikirim</b></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Selanjutnya</b><ul class=&quot;ul&quot;><li>Link Client Page dikirim ke WhatsApp-mu</li><li>Isi form pesanan per produk di Client Page</li><li>Pantau status produksi dan tagihan di sana</li></ul></div></div><div class=&quot;btn pri&quot;>Buka Client Page</div></div></div></div>
+<div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;padding:6px 10px&quot;>&amp;#9776;</span></div><div class=&quot;scroll&quot;><div style=&quot;padding:16px&quot; class=&quot;cen&quot;><div style=&quot;font-size:40px;color:#2a7&quot;>&amp;#10003;</div><h3 style=&quot;margin:4px 0 6px&quot;>Pembayaran terkonfirmasi</h3><div class=&quot;mini&quot;>Tanggal acara <b>12 Juni 2027</b> sudah terkunci untukmu.</div><div style=&quot;margin:14px 0;text-align:left&quot;><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Dibayar</span><b style=&quot;text-align:right&quot;>Rp1.200.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Sisa pelunasan</span><b style=&quot;text-align:right&quot;>Rp1.159.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Batas pelunasan</span><b style=&quot;text-align:right&quot;>H-1 sebelum seserahan dikirim</b></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Selanjutnya</b><ul class=&quot;ul&quot;><li>Link Client Page dikirim ke WhatsApp-mu</li><li>Isi data pesanan per produk di Client Page</li><li>Pantau status produksi dan tagihan di sana</li></ul></div></div><div class=&quot;btn pri&quot;>Buka Client Page</div></div></div></div>
 <div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Pemicu</b>Admin menekan &quot;Konfirmasi bayar&quot; setelah mencocokkan mutasi Jago. Halaman ini terbuka otomatis kalau client masih membukanya; kalau tidak, informasinya lewat WA dan Client Page.</div><div class=&quot;note&quot;><b>Akses undangan</b>Di paket, akses undangan terbuka setelah DP paket dikonfirmasi.</div></div></div>
 <div class=&quot;col&quot; id=&quot;b4&quot;><div class=&quot;flabel&quot;><span>4</span>Waktu habis, pesanan batal</div>
 <div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;padding:6px 10px&quot;>&amp;#9776;</span></div><div class=&quot;scroll&quot;><div style=&quot;padding:16px&quot; class=&quot;cen&quot;><div style=&quot;font-size:38px&quot;>&amp;#9888;</div><h3 style=&quot;margin:4px 0 6px&quot;>Batas waktu transfer habis</h3><div class=&quot;mini&quot;>Pesanan MMT-0123 (contoh) dibatalkan otomatis. Tanggal, kuota, dan box sudah dilepas dan bisa dipesan orang lain.</div><div style=&quot;margin:14px 0;display:grid;gap:8px;&quot;><div class=&quot;btn pri&quot;>Pesan lagi</div><div class=&quot;btn&quot;>Sudah transfer? Hubungi admin</div></div><div class=&quot;mini&quot;>Sudah telanjur transfer setelah batas waktu? Hubungi admin lewat WhatsApp. Dana dicek manual lalu dikembalikan, pesanan lama tidak dihidupkan lagi.</div></div></div></div>
@@ -7902,9 +7856,9 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Kapan muncul</b>Setelah client menyetujui S&amp;amp;K dan menekan tombol bayar di ringkasan (langkah 6 alur pemesanan). Halaman ini hanya bisa dibuka client yang login dan pemilik invoice.</div><div class=&quot;note&quot;><b>Aturan nominal</b>Nominal = DP semua bagian, dibulatkan, ditambah kode unik Rp1 sampai Rp50. Kode unik dimulai dari 1 untuk tiap nominal yang sama (500.001 dan 300.001; dua tagihan 300.000 jadi 300.001 dan 300.002). Client diberi tahu di layar ini bahwa ada tambahan angka. Kode unik ikut omzet. Khusus transfer ganda, transfer kedua dikembalikan seluruhnya termasuk kode unik.</div><div class=&quot;note&quot;><b>Hitung mundur</b>6 jam (diatur admin). Tanggal, kuota, box, dan ringbox ditahan selama hitungan jalan.</div><div class=&quot;note&quot;><b>Data rekening</b>Nomor rekening dan nama pemilik dibaca dari pengaturan admin, tidak ditulis mati di kode. Di wireframe masih placeholder.</div></div></div>
 <div class=&quot;col&quot; id=&quot;b2&quot;><div class=&quot;flabel&quot;><span>2</span>Menunggu konfirmasi admin</div>
 <div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;margin-left:20px;&quot;>Home</div><div class=&quot;lk&quot; style=&quot;&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot; style=&quot;&quot;>Testimoni</div><div class=&quot;lk&quot; style=&quot;&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div></div><div class=&quot;scroll&quot;><div style=&quot;max-width:980px;margin:0 auto&quot;><div style=&quot;padding:28px 24px&quot;><div class=&quot;cen&quot;><div style=&quot;font-size:34px&quot;>&amp;#9203;</div><h3 style=&quot;margin:4px 0 6px&quot;>Bukti transfer diterima</h3><div class=&quot;mini&quot;>Admin sedang mengecek mutasi rekening. Paling lambat 1x24 jam setelah bukti diunggah.</div></div><div style=&quot;margin:14px 0&quot;><div class=&quot;st4&quot; style=&quot;--c:1&quot;><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;&quot;><span>Pesanan dibuat</span><span class=&quot;st&quot;>selesai</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;&quot;><span>Transfer &amp;amp; unggah bukti</span><span class=&quot;st&quot;>selesai</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;border-color:#333;font-weight:700&quot;><span>Admin cek mutasi</span><span class=&quot;st&quot;>sedang berjalan</span></div><div style=&quot;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#999&quot;><span>Tanggal terkunci, link Client Page dikirim via WA</span><span class=&quot;st no&quot;>menunggu</span></div></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Invoice MMT-0123 (contoh)</b><div style=&quot;margin-top:4px&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Nominal diunggah</span><b style=&quot;text-align:right&quot;>Rp1.200.001</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Status</span><b style=&quot;text-align:right&quot;>Menunggu konfirmasi</b></div></div></div><div style=&quot;display:grid;gap:8px;grid-template-columns:1fr 1fr&quot;><div class=&quot;btn pri&quot;>Kirim info ke WhatsApp admin</div><div class=&quot;btn&quot;>Lihat pesanan saya</div></div></div></div></div></div>
-<div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Setelah bukti diunggah</b>Tombol WA membawa teks otomatis berisi nomor invoice. &quot;Lihat pesanan saya&quot; membuka Client Page, tapi form pesanan belum terbuka sampai pembayaran dikonfirmasi.</div><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Selama admin mengecek, tanggal dan stok tetap ditahan (tidak ikut hitungan 6 jam).</div></div></div>
+<div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Setelah bukti diunggah</b>Tombol WA membawa teks otomatis berisi nomor invoice. &quot;Lihat pesanan saya&quot; membuka Client Page, tapi form isi data belum terbuka sampai pembayaran dikonfirmasi.</div><div class=&quot;note&quot;><b>Keputusan 20 Des</b>Selama admin mengecek, tanggal dan stok tetap ditahan (tidak ikut hitungan 6 jam).</div></div></div>
 <div class=&quot;col&quot; id=&quot;b3&quot;><div class=&quot;flabel&quot;><span>3</span>Pembayaran terkonfirmasi</div>
-<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;margin-left:20px;&quot;>Home</div><div class=&quot;lk&quot; style=&quot;&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot; style=&quot;&quot;>Testimoni</div><div class=&quot;lk&quot; style=&quot;&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div></div><div class=&quot;scroll&quot;><div style=&quot;max-width:980px;margin:0 auto&quot;><div style=&quot;padding:28px 24px&quot; class=&quot;cen&quot;><div style=&quot;font-size:40px;color:#2a7&quot;>&amp;#10003;</div><h3 style=&quot;margin:4px 0 6px&quot;>Pembayaran terkonfirmasi</h3><div class=&quot;mini&quot;>Tanggal acara <b>12 Juni 2027</b> sudah terkunci untukmu.</div><div style=&quot;margin:14px 0;text-align:left&quot;><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Dibayar</span><b style=&quot;text-align:right&quot;>Rp1.200.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Sisa pelunasan</span><b style=&quot;text-align:right&quot;>Rp1.159.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Batas pelunasan</span><b style=&quot;text-align:right&quot;>H-1 sebelum seserahan dikirim</b></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Selanjutnya</b><ul class=&quot;ul&quot;><li>Link Client Page dikirim ke WhatsApp-mu</li><li>Isi form pesanan per produk di Client Page</li><li>Pantau status produksi dan tagihan di sana</li></ul></div></div><div class=&quot;btn pri&quot;>Buka Client Page</div></div></div></div></div>
+<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;margin-left:20px;&quot;>Home</div><div class=&quot;lk&quot; style=&quot;&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot; style=&quot;&quot;>Testimoni</div><div class=&quot;lk&quot; style=&quot;&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div></div><div class=&quot;scroll&quot;><div style=&quot;max-width:980px;margin:0 auto&quot;><div style=&quot;padding:28px 24px&quot; class=&quot;cen&quot;><div style=&quot;font-size:40px;color:#2a7&quot;>&amp;#10003;</div><h3 style=&quot;margin:4px 0 6px&quot;>Pembayaran terkonfirmasi</h3><div class=&quot;mini&quot;>Tanggal acara <b>12 Juni 2027</b> sudah terkunci untukmu.</div><div style=&quot;margin:14px 0;text-align:left&quot;><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Dibayar</span><b style=&quot;text-align:right&quot;>Rp1.200.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Sisa pelunasan</span><b style=&quot;text-align:right&quot;>Rp1.159.000</b></div><div style=&quot;display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:5px 0;&quot;><span>Batas pelunasan</span><b style=&quot;text-align:right&quot;>H-1 sebelum seserahan dikirim</b></div></div><div class=&quot;tc&quot; style=&quot;margin-bottom:10px;&quot;><b>Selanjutnya</b><ul class=&quot;ul&quot;><li>Link Client Page dikirim ke WhatsApp-mu</li><li>Isi data pesanan per produk di Client Page</li><li>Pantau status produksi dan tagihan di sana</li></ul></div></div><div class=&quot;btn pri&quot;>Buka Client Page</div></div></div></div></div>
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Pemicu</b>Admin menekan &quot;Konfirmasi bayar&quot; setelah mencocokkan mutasi Jago. Halaman ini terbuka otomatis kalau client masih membukanya; kalau tidak, informasinya lewat WA dan Client Page.</div><div class=&quot;note&quot;><b>Akses undangan</b>Di paket, akses undangan terbuka setelah DP paket dikonfirmasi.</div></div></div>
 <div class=&quot;col&quot; id=&quot;b4&quot;><div class=&quot;flabel&quot;><span>4</span>Waktu habis, pesanan batal</div>
 <div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;margin-left:20px;&quot;>Home</div><div class=&quot;lk&quot; style=&quot;&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot; style=&quot;&quot;>Testimoni</div><div class=&quot;lk&quot; style=&quot;&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div></div><div class=&quot;scroll&quot;><div style=&quot;max-width:980px;margin:0 auto&quot;><div style=&quot;padding:28px 24px&quot; class=&quot;cen&quot;><div style=&quot;font-size:38px&quot;>&amp;#9888;</div><h3 style=&quot;margin:4px 0 6px&quot;>Batas waktu transfer habis</h3><div class=&quot;mini&quot;>Pesanan MMT-0123 (contoh) dibatalkan otomatis. Tanggal, kuota, dan box sudah dilepas dan bisa dipesan orang lain.</div><div style=&quot;margin:14px 0;display:grid;gap:8px;grid-template-columns:1fr 1fr&quot;><div class=&quot;btn pri&quot;>Pesan lagi</div><div class=&quot;btn&quot;>Sudah transfer? Hubungi admin</div></div><div class=&quot;mini&quot;>Sudah telanjur transfer setelah batas waktu? Hubungi admin lewat WhatsApp. Dana dicek manual lalu dikembalikan, pesanan lama tidak dihidupkan lagi.</div></div></div></div></div>
@@ -9712,7 +9666,7 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Satu pintu</b>Halaman ini menggantikan halaman Form Pesanan (9.2) sebagai pintu masuk. Form isi data sekarang jadi tab &quot;Data&quot; di dalam Client Page, jadi client cukup simpan satu link.</div>
+    <div class=&quot;note&quot;><b>Satu pintu</b>Halaman ini menggantikan halaman Form Isi Data (9.2) sebagai pintu masuk. Form isi data sekarang jadi tab &quot;Data&quot; di dalam Client Page, jadi client cukup simpan satu link.</div>
     <div class=&quot;note&quot;><b>Satu-satunya cara masuk</b>Login Google di momento.web.id/client. Link di WA (momento.web.id/client/MMT-0123) membawa client ke pesanan itu setelah login. Satu pesanan terikat ke satu akun Google.</div>
     <div class=&quot;note&quot;><b>Belum pesan</b>Client masuk ke dashboard kosong: tiap menu menampilkan section produk dan tombol pesan, dan bisa mencoba isi undangan (tanda Contoh, galeri maks. 5 foto, tidak bisa publish).</div>
     <div class=&quot;note&quot;><b>Ingat saya</b>HP diingat 30 hari. Client yang buka dari HP sendiri tidak perlu masuk ulang tiap ada notifikasi.</div>
@@ -10532,7 +10486,7 @@ p.lead{font-size:16px}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Satu pintu</b>Halaman ini menggantikan halaman Form Pesanan (9.2) sebagai pintu masuk. Form isi data sekarang jadi tab &quot;Data&quot; di dalam Client Page, jadi client cukup simpan satu link.</div>
+    <div class=&quot;note&quot;><b>Satu pintu</b>Halaman ini menggantikan halaman Form Isi Data (9.2) sebagai pintu masuk. Form isi data sekarang jadi tab &quot;Data&quot; di dalam Client Page, jadi client cukup simpan satu link.</div>
     <div class=&quot;note&quot;><b>Satu-satunya cara masuk</b>Login Google di momento.web.id/client. Link di WA (momento.web.id/client/MMT-0123) membawa client ke pesanan itu setelah login. Satu pesanan terikat ke satu akun Google.</div>
     <div class=&quot;note&quot;><b>Belum pesan</b>Client masuk ke dashboard kosong: tiap menu menampilkan section produk dan tombol pesan, dan bisa mencoba isi undangan (tanda Contoh, galeri maks. 5 foto, tidak bisa publish).</div>
     <div class=&quot;note&quot;><b>Ingat saya</b>HP diingat 30 hari. Client yang buka dari HP sendiri tidak perlu masuk ulang tiap ada notifikasi.</div>
@@ -11324,7 +11278,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <li>Perkiraan selesai dihias dihitung 10 sampai 14 hari sejak barang diterima dan bisa diubah admin (asumsi Levi).</li>
 </ul></div>
 
-<h3 id="isidata">9.2 Form Pesanan</h3>
+<h3 id="isidata">9.2 Form Isi Data</h3>
 <p>Satu tempat untuk semua produk, menggantikan 3 Google Form (undangan, mahar, seserahan). Client masuk dengan akun Google, lalu hanya form produk yang ada di pesanannya yang muncul. Form ini menjadi tab "Data" di Client Page.</p>
 <h4 id="login">Login / Daftar</h4>
 <table><colgroup><col style="width:22%"><col></colgroup>
@@ -11335,7 +11289,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>Belum pesan</td><td>Tetap bisa masuk ke dashboard kosong (<a href="#st-customer">9.1</a>) dan mencoba isi undangan.</td></tr>
   <tr><td>Estimasi &amp; pesan</td><td>Estimasi harga bisa dipakai tanpa login. Untuk memesan, client harus login.</td></tr>
   <tr><td>Nomor WA</td><td>Diminta saat pemesanan (wajib), bukan saat daftar.</td></tr>
-  <tr><td>Form terbuka</td><td>Form pesanan aktif setelah pembayaran dikonfirmasi admin. Form undangan bisa dicoba sebelum pesan (tanda "Contoh", galeri maks. 5 foto).</td></tr>
+  <tr><td>Form terbuka</td><td>Form isi data aktif setelah pembayaran dikonfirmasi admin. Form undangan bisa dicoba sebelum pesan (tanda "Contoh", galeri maks. 5 foto).</td></tr>
   <tr><td>Ganti akun Google</td><td>Client menghubungi admin, admin memindahkan pesanan ke email baru.</td></tr>
   <tr><td>Akun tidak aktif</td><td>Akun tanpa pesanan yang tidak aktif 6 bulan dihapus otomatis, beserta draf undangannya.</td></tr>
 </table>
@@ -11389,7 +11343,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <li><b>Standar foto:</b> upload langsung, JPG/PNG/HEIC maks. 20 MB per foto. Sistem mengecilkan otomatis ke 2560 px sisi panjang, JPG 85% (±0,6 sampai 1,5 MB), tetap tajam di-zoom di HP. Foto di bawah 1200 px sisi pendek ditolak. Sampul potret 3:4. Video: upload MP4/MOV maks. 100 MB (dikompres ke 1080p) atau link YouTube. Dokumen love story PDF/DOC/DOCX maks. 10 MB.</li>
   <li><b>Yang mengubah harga</b> (ganti model, ukuran, tambah box, replika berbayar) tidak bisa diubah di form, harus lewat admin supaya tagihan pelunasan ikut berubah.</li>
 </ul></div>
-<h3 id="wf-isidata" class="st">Wireframe Form Pesanan</h3>
+<h3 id="wf-isidata" class="st">Wireframe Form Isi Data</h3>
 <p>10 layar (form undangan 3 versi, plus layar S&amp;K seserahan: Amethyst, Emerald, Sapphire), contoh pesanan Diamond Nadia &amp; Raka (data rekaan). Ada versi mobile dan desktop dengan isi yang sama. Pilihan dan ceklis bisa diklik untuk melihat field yang muncul atau hilang. Klik tombol Kirim di tiap form untuk melihat status berubah. Spesifikasinya di atas.</p>
 <div class="frame"><div class="bar"><span>Wireframe Isi Data Pesanan (Mobile)</span><a href="wf/isi-data.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
 <iframe srcdoc="<!DOCTYPE html>
@@ -11557,7 +11511,7 @@ html body footer{font-size:14px;line-height:1.6}
       <p class=&quot;lead&quot;>Masuk dengan akun Google yang kamu pakai saat pesan.</p>
       <div class=&quot;btn&quot; style=&quot;margin-top:12px;border:1.5px solid #333&quot;>G&amp;nbsp; Masuk dengan Google</div>
       <div class=&quot;hint&quot;>Supaya data mempelai tidak bisa dibuka orang lain.</div>
-      <div class=&quot;box&quot; style=&quot;margin-top:18px&quot;><b>Belum bisa isi?</b><br>Form pesanan aktif setelah pembayaran dikonfirmasi admin. Kalau DP sudah dibayar tapi belum bisa, hubungi admin.</div>
+      <div class=&quot;box&quot; style=&quot;margin-top:18px&quot;><b>Belum bisa isi?</b><br>Form isi data aktif setelah pembayaran dikonfirmasi admin. Kalau DP sudah dibayar tapi belum bisa, hubungi admin.</div>
     </div>
     <div class=&quot;foot&quot;>
       <div class=&quot;btn pri&quot; data-go=&quot;pesanan&quot;>Lanjut</div>
@@ -11682,7 +11636,7 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Terisi otomatis</b>Nama, nomor WA, tanggal acara, dan kota dari form pesanan Tahap 1 sudah terisi (label &quot;dari pesanan&quot;). Client tinggal melengkapi.</div>
+    <div class=&quot;note&quot;><b>Terisi otomatis</b>Nama, nomor WA, tanggal acara, dan kota dari halaman Pemesanan (Tahap 1) sudah terisi (label &quot;dari pesanan&quot;). Client tinggal melengkapi.</div>
     <div class=&quot;note&quot;><b>Orang tua</b>2 field per orang: sapaan (default &quot;Bapak&quot; / &quot;Ibu&quot;, bisa diketik ulang, misal &quot;Mr.&quot; atau &quot;Alm. Bapak&quot;) dan nama. Di undangan tampil gabungan: &quot;Bapak Hendra Wijaya&quot;.</div>
     <div class=&quot;note&quot;><b>Nama acara bebas</b>Tidak semua akad. Field teks, bukan pilihan.</div>
     <div class=&quot;note&quot;><b>Jam selesai</b>Ceklis &quot;sampai selesai&quot; menyembunyikan field jam dan menulis &quot;Selesai&quot; di undangan. Zona waktu bisa dipilih (WIB, WITA, WIT).</div>
@@ -12068,7 +12022,7 @@ cal.innerHTML=h;})();
 </body>
 </html>
 " data-wf="isi-data" style="height:1000px" loading="lazy" title="Isi Data Pesanan"></iframe></div>
-<div class="frame" id="wf-isidata-desktop"><div class="bar"><span>Wireframe Form Pesanan (Desktop)</span><a href="wf/isi-data-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-isidata-desktop"><div class="bar"><span>Wireframe Form Isi Data (Desktop)</span><a href="wf/isi-data-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -12281,7 +12235,7 @@ p.lead{font-size:16px}
       <p class=&quot;lead&quot;>Masuk dengan akun Google yang kamu pakai saat pesan.</p>
       <div class=&quot;btn&quot; style=&quot;margin-top:12px;border:1.5px solid #333&quot;>G&amp;nbsp; Masuk dengan Google</div>
       <div class=&quot;hint&quot;>Supaya data mempelai tidak bisa dibuka orang lain.</div>
-      <div class=&quot;box&quot; style=&quot;margin-top:18px&quot;><b>Belum bisa isi?</b><br>Form pesanan aktif setelah pembayaran dikonfirmasi admin. Kalau DP sudah dibayar tapi belum bisa, hubungi admin.</div>
+      <div class=&quot;box&quot; style=&quot;margin-top:18px&quot;><b>Belum bisa isi?</b><br>Form isi data aktif setelah pembayaran dikonfirmasi admin. Kalau DP sudah dibayar tapi belum bisa, hubungi admin.</div>
     </div>
     <div class=&quot;foot&quot;>
       <div class=&quot;btn pri&quot; data-go=&quot;pesanan&quot;>Lanjut</div>
@@ -12406,7 +12360,7 @@ p.lead{font-size:16px}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Terisi otomatis</b>Nama, nomor WA, tanggal acara, dan kota dari form pesanan Tahap 1 sudah terisi (label &quot;dari pesanan&quot;). Client tinggal melengkapi.</div>
+    <div class=&quot;note&quot;><b>Terisi otomatis</b>Nama, nomor WA, tanggal acara, dan kota dari halaman Pemesanan (Tahap 1) sudah terisi (label &quot;dari pesanan&quot;). Client tinggal melengkapi.</div>
     <div class=&quot;note&quot;><b>Orang tua</b>2 field per orang: sapaan (default &quot;Bapak&quot; / &quot;Ibu&quot;, bisa diketik ulang, misal &quot;Mr.&quot; atau &quot;Alm. Bapak&quot;) dan nama. Di undangan tampil gabungan: &quot;Bapak Hendra Wijaya&quot;.</div>
     <div class=&quot;note&quot;><b>Nama acara bebas</b>Tidak semua akad. Field teks, bukan pilihan.</div>
     <div class=&quot;note&quot;><b>Jam selesai</b>Ceklis &quot;sampai selesai&quot; menyembunyikan field jam dan menulis &quot;Selesai&quot; di undangan. Zona waktu bisa dipilih (WIB, WITA, WIT).</div>
@@ -12812,7 +12766,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
 </body>
 </html>
-" data-wf="isi-data-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Form Pesanan Desktop"></iframe></div>
+" data-wf="isi-data-desktop" style="height:1000px;width:100%" loading="lazy" title="Wireframe Form Isi Data Desktop"></iframe></div>
 
 </section>
 <section class="pg"><h2 id="web-undangan">10. Digital Invitation</h2>
@@ -13249,6 +13203,53 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <li>Nomor WA tamu disamarkan 1 tahun setelah ditutup, tetap berlaku di layar 2.</li>
 </ul></div>
 <!-- CASES START -->
+</section>
+<section class="pg"><h2 id="next">12. Next Idea</h2>
+<p class="muted">Hal yang sudah dipikirkan dan dibahas, tapi belum dikerjakan untuk saat ini. Bukan bagian dari rilis yang sedang dibangun, jadi developer tidak perlu membuatnya sekarang. Kalau salah satu mau dijalankan, pindahkan ke section terkait dan Release Plan.</p>
+<table>
+  <tr><th>Ide</th><th>Kenapa belum sekarang</th><th>Detail</th></tr>
+  <tr><td><b>Payment gateway</b></td><td>Pesanan masih sedikit, transfer manual cukup dan tanpa biaya. Xendit juga belum menerima usaha perorangan</td><td><a href="#ni-gateway">12.1</a></td></tr>
+  <tr><td><b>Kode promo</b></td><td>Ide marketing (early bird, bundling musiman), belum ada rencana promonya</td><td><span class="muted">Belum ada</span></td></tr>
+  <tr><td><b>Akses kedua untuk pasangan</b></td><td>Satu pesanan bisa dibuka dua akun Google (mempelai dan pasangan/keluarga). Rilis 1 cukup satu akun per pesanan</td><td><a href="#login">5.2</a></td></tr>
+  <tr><td><b>WA otomatis</b></td><td>Butuh WhatsApp resmi berbayar per pesan. Untuk sekarang WA dikirim manual pakai template</td><td><a href="#rl-tahap">3.1</a></td></tr>
+</table>
+<h3 id="ni-gateway">12.1 Payment gateway (Midtrans / Xendit)</h3>
+<div class="note">Rilis awal memakai transfer manual ke Bank Jago (<a href="#transfer">1.4</a>). Bagian ini menyimpan hasil riset gateway untuk dipakai saat pesanan makin banyak dan konfirmasi manual mulai merepotkan. Yang perlu dibuka lagi: pilih Midtrans (bisa perorangan) atau Xendit (perlu CV/PT), biaya ditanggung siapa, dan metode yang dibuka.</div>
+<p><b>Yang berubah kalau gateway dipakai:</b> client bayar lewat Virtual Account atau QRIS, status lunas masuk otomatis, tanggal langsung terkunci tanpa menunggu admin, undangan template bisa aktif saat itu juga, dan batas bayar bisa dipersingkat jadi 1 jam. Alur pesanan lainnya tetap sama.</p>
+<p><b>Hasil cek Levi (18 Des): Midtrans paling cocok untuk usaha perorangan.</b> Midtrans adalah payment gateway besar milik GoTo. Pendaftaran Bisnis Individu cukup dengan KTP untuk Virtual Account (transfer bank), QRIS, dan GoPay. NPWP baru diminta kalau mau membuka kartu kredit dan cara bayar lain. Tidak ada biaya pendaftaran atau bulanan, hanya biaya per transaksi yang berhasil.</p>
+<table>
+  <tr><th>Gateway</th><th>Usaha perorangan</th><th>Biaya (perkiraan)</th><th>Catatan</th></tr>
+  <tr><td><b>Midtrans</b> (saran)</td><td>Bisa, cukup KTP untuk VA, QRIS, GoPay</td><td>VA Rp4.000 per transaksi, QRIS 0,7%, GoPay 2%</td><td>Pemain besar, dokumentasi lengkap untuk developer</td></tr>
+  <tr><td>Xendit</td><td>Belum diterima, minimal Perseroan Perorangan/CV/PT</td><td>VA sekitar Rp4.000 sampai Rp4.500, QRIS sekitar 0,7%</td><td>Opsi kalau nanti Momento sudah berbadan usaha</td></tr>
+  <tr><td>Duitku</td><td>Disebut menerima perorangan</td><td>VA Rp1.500 sampai Rp5.000 (halaman lama)</td><td>Lebih kecil, syarat terbaru perlu dicek</td></tr>
+  <tr><td>Tripay, iPaymu</td><td>Bisa, KTP (sebagian sumber menyebut iPaymu minta NPWP)</td><td>Belum dicek</td><td>Lebih kecil, cocok untuk toko online sederhana</td></tr>
+  <tr><td>Mayar</td><td>Belum terkonfirmasi</td><td>VA Rp4.000</td><td>Lebih ke link bayar untuk kreator</td></tr>
+</table>
+<p class="muted">Sumber: situs Midtrans (syarat dokumen), dokumentasi Mayar dan Duitku, serta artikel perbandingan pihak ketiga, dicari 18 Des 2026. Biaya Midtrans dari sumber pihak ketiga; cek ulang semua angka saat mendaftar.</p>
+<p><b>Langkah yang disarankan:</b> daftar Midtrans sebagai Bisnis Individu dengan KTP pemilik, aktifkan VA dan QRIS, lalu daftarkan rekening Jago sebagai tujuan penarikan (biasanya harus atas nama yang sama dengan pendaftar, pastikan Jago ada di daftar bank). Saran lain di bawah tetap berlaku, tinggal ganti "Xendit" dengan gateway yang dipilih.</p>
+<div class="note dev"><b>Notes for developer</b>Buat pembayaran lewat satu pintu di sistem, sehingga mengganti gateway (atau pindah dari manual ke payment gateway) tidak mengubah alur pesanan.</div>
+<details class="acc" id="ni-xendit"><summary>Catatan awal tentang Xendit (disimpan sementara)</summary><div class="accb">
+<p class="muted">Ditulis sebelum hasil cek gateway di atas. Dipertahankan karena masih masuk planning, bukan bagian rilis awal.</p>
+<p><b>Kenapa payment gateway seperti Xendit cocok:</b> client bisa bayar dari bank apa pun (Virtual Account dan QRIS), status bayar masuk otomatis ke sistem, jadi tanggal langsung terkunci setelah DP tanpa admin mengecek mutasi rekening satu per satu.</p>
+<p><b>Hubungannya dengan Bank Jago:</b> Xendit bukan rekening. Uang client masuk ke saldo Xendit dulu, lalu ditarik (manual atau otomatis) ke rekening bank yang didaftarkan, yaitu Jago. Tidak perlu memilih bank tertentu untuk client. Jago belum bisa dipastikan ada di daftar bank tujuan penarikan karena daftarnya tidak bisa dibuka, tapi Jago ikut jaringan BI-FAST, jadi kemungkinan besar bisa. Pastikan saat mendaftar.</p>
+<table>
+  <tr><th>Cara bayar</th><th>Uang masuk saldo (perkiraan)</th><th>Biaya per transaksi (perkiraan, belum terkonfirmasi)</th></tr>
+  <tr><td>Virtual Account (BCA, BNI, BRI, Mandiri, BSI, dll.)</td><td>Hampir langsung; BCA 1 hari kerja</td><td>Sekitar Rp4.000 sampai Rp4.500</td></tr>
+  <tr><td>QRIS</td><td>2 hari kerja</td><td>Sekitar 0,7% (DP Rp400.000 kena sekitar Rp2.800)</td></tr>
+  <tr><td>E-wallet</td><td>1 sampai 2 hari kerja</td><td>Sekitar 1,5% sampai 2%</td></tr>
+  <tr><td>Alfamart/Indomaret, kartu kredit</td><td>Sekitar 5 hari kerja</td><td>Lebih mahal</td></tr>
+</table>
+<p class="muted">Sumber: dokumentasi Xendit (diperbarui 4 Des 2026) untuk daftar bank dan waktu dana masuk. Angka biaya dari ingatan Levi karena halaman harga Xendit tidak bisa dibuka, wajib dicek ulang saat mendaftar.</p>
+<div class="note warn"><b>Kendala utama:</b> dokumentasi Xendit menulis bahwa pendaftaran <b>perorangan dan perseroan perorangan belum diterima</b>. Artinya Momento perlu berbentuk CV atau PT untuk memakai Xendit.</div>
+<p><b>Saran Levi:</b></p>
+<ol>
+  <li><b>Cek dulu bentuk usaha Momento.</b> Kalau sudah CV/PT, lanjut daftar Xendit dan tujuan penarikan ke Jago.</li>
+  <li><b>Kalau belum, jangan menahan peluncuran web.</b> Tahap awal pakai transfer manual ke rekening Jago, lalu admin menekan "Konfirmasi bayar" (fitur bayar manual sudah ada di admin). Alur pesanan, kunci tanggal, dan Client Page tetap jalan, hanya konfirmasinya manual. Sambil jalan, bandingkan gateway lain yang menerima pendaftaran perorangan (syaratnya perlu dicek) atau urus CV.</li>
+  <li><b>Biaya transaksi ditanggung Momento</b> untuk Virtual Account dan QRIS. Nilainya kecil dibanding harga produk, dan tambahan biaya di layar bayar membuat client ragu di detik terakhir.</li>
+  <li><b>Tampilkan Virtual Account dan QRIS saja di awal.</b> Dua cara ini sudah mencakup hampir semua client, biayanya paling rendah, dan uangnya cepat masuk. E-wallet, retail, dan kartu bisa dibuka nanti kalau ada permintaan.</li>
+  <li><b>Penarikan otomatis harian ke Jago</b>, supaya saldo tidak mengendap di Xendit.</li>
+</ol>
+</div></details>
 </section>
 <div class="pnav" id="pnav"></div>
 <footer>Disusun oleh Levi untuk Momento · 15 Desember 2026. Wireframe low-fidelity: fokus ke susunan, alur, dan hitungan harga, bukan warna atau font final.</footer>
