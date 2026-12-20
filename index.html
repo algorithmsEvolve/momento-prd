@@ -322,7 +322,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </aside>
 
 <main>
-<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.81 · 21 Des 2026</span></div>
+<div class="top"><h1>Knowledge Base Momento</h1><span class="pill">Versi 1.82 · 21 Des 2026</span></div>
 
 <section class="pg" id="home-pg">
 <h2 id="home" class="sr">Home</h2>
@@ -375,6 +375,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Catatan perkembangan pembangunan. Yang terbaru di atas. Status tiap rilis ada di <a href="#rl-tahap">3.1</a>.</p>
 <table>
   <tr><th>Tanggal</th><th>Catatan</th></tr>
+  <tr><td>21 Des 2026</td><td><b>v1.82 PRD dan wireframe disamakan dengan prototype.</b> Testimoni ditulis satu layar (klik thumbnail membuka isi testimoni di layar yang sama), bukan dua layar. FAQ mobile ditulis satu layar yang di-scroll (wireframe hanya memotongnya jadi dua bingkai). Bingkai alamat browser dihapus dari wireframe Admin Page dan wireframe Harga desktop.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.81 Prototype dirapikan lagi.</b> Testimoni jadi satu layar: daftar testimoni, klik salah satu thumbnail membuka isi testimoninya. Admin Page: bingkai browser (momento.web.id/admin) dihapus dan layar dilebarkan mengikuti prototype lain.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.80 Prototype dirapikan.</b> Tombol Selengkapnya di Beranda membuka halaman produknya masing-masing (Undangan Digital, Sewa Seserahan, Frame Mahar, WCC &amp; MC). Tampilan bingkai browser di halaman Harga dihapus. Halaman Testimoni menampilkan daftar dan satu testimoni sekaligus tanpa pilihan bagian. Halaman FAQ jadi satu layar (alur pemesanan lalu daftar pertanyaan). Deretan langkah di Client Page dan Admin Page dihapus; perpindahan lewat tombol di dalam halaman.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.79 Prototype full klik.</b> Menu atas (Home, Produk, Harga, Testimoni, FAQ, Masuk, Pesan Sekarang) di halaman Harga, Testimoni, dan FAQ sekarang sama seperti Beranda dan halaman produk, bisa diklik ke semua halaman. Di Landing Page, Client Page, dan Admin Page ada deretan "Semua layar" dan "Bagian halaman" supaya bisa lompat ke layar atau bagian mana pun tanpa mengikuti urutan alur. Link di halaman Harga (Paket Gold, Pesan Seserahan Saja, Estimasi Harga, dan lainnya) kini berpindah layar dengan benar.</td></tr>
@@ -1877,7 +1878,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 
 <h3 class="st" id="wf-cerita">Wireframe Halaman Testimoni</h3>
-<p>2 layar: daftar testimoni dengan filter per produk, dan isi satu testimoni (nama client, cerita, galeri foto hasil produk, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan). Ada versi mobile dan desktop dengan isi yang sama. Nama, foto, dan kutipan hanya contoh.</p>
+<p>Satu layar: daftar testimoni dengan filter per produk. Klik satu thumbnail membuka isi testimoninya di layar yang sama (nama client, cerita, galeri foto hasil produk, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan). Ada versi mobile dan desktop dengan isi yang sama. Nama, foto, dan kutipan hanya contoh.</p>
 <div class="frame"><div class="bar"><span>Wireframe Halaman Testimoni (Mobile)</span><a href="wf/testimoni.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
@@ -1943,7 +1944,7 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}
 
 <header class=&quot;top&quot;>
   <h1>Wireframe Halaman Testimoni Momento</h1>
-  <p>Galeri foto hasil produk per client, lengkap dengan cerita di baliknya dan nama client. Dua layar: daftar testimoni (filter produk dan tahun, plus pencarian) dan isi satu testimoni. Contoh nama dan foto hanya contoh.</p>
+  <p>Galeri foto hasil produk per client, lengkap dengan cerita di baliknya dan nama client. Satu layar: daftar testimoni (filter produk dan tahun, plus pencarian). Klik satu thumbnail membuka isi testimoninya di layar yang sama, dengan tombol kembali ke daftar. Wireframe menampilkan daftar dan isi berdampingan supaya bisa dibandingkan. Contoh nama dan foto hanya contoh.</p>
 </header>
 <nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
   <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Testimoni</a>
@@ -2127,7 +2128,7 @@ p.lead{font-size:16px}
 
 <header class=&quot;top&quot;>
   <h1>Wireframe Halaman Testimoni Momento (Desktop)</h1>
-  <p>Galeri foto hasil produk per client, lengkap dengan cerita di baliknya dan nama client. Dua layar: daftar testimoni (filter produk dan tahun, plus pencarian) dan isi satu testimoni. Contoh nama dan foto hanya contoh.</p>
+  <p>Galeri foto hasil produk per client, lengkap dengan cerita di baliknya dan nama client. Satu layar: daftar testimoni (filter produk dan tahun, plus pencarian). Klik satu thumbnail membuka isi testimoninya di layar yang sama, dengan tombol kembali ke daftar. Wireframe menampilkan daftar dan isi berdampingan supaya bisa dibandingkan. Contoh nama dan foto hanya contoh.</p>
 </header>
 <nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
   <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Testimoni</a>
@@ -2394,7 +2395,7 @@ html body footer{font-size:14px;line-height:1.6}
 <body>
 <header class=&quot;top&quot;>
 <h1>Wireframe Halaman FAQ · momento.web.id/faq</h1>
-<p>Tampilan HP (paling banyak dipakai calon client). Layar 1: filter produk (dropdown) dengan kolom cari di sebelahnya, lalu alur pemesanan produk yang dipilih. Layar 2: daftar pertanyaan per kelompok yang ikut tersaring, bisa dibuka-tutup, dan tombol Tanyakan Admin via WhatsApp di bawah.</p>
+<p>Tampilan HP (paling banyak dipakai calon client). Satu layar yang di-scroll: filter produk (dropdown) dengan kolom cari di sebelahnya, lalu alur pemesanan produk yang dipilih, lalu daftar pertanyaan per kelompok yang ikut tersaring (bisa dibuka-tutup), dan tombol Tanyakan Admin via WhatsApp di bawah. Wireframe memotongnya jadi dua bingkai (bagian atas dan lanjutan) hanya agar muat di halaman.</p>
 </header>
 <div class=&quot;flow&quot;>
 
@@ -3363,7 +3364,7 @@ html body footer{font-size:14px;line-height:1.6}
 </header>
 
 <div class=&quot;wrap&quot;>
-<div class=&quot;desk&quot;><div class=&quot;win&quot;><div class=&quot;chrome&quot;><i></i><i></i><i></i><span class=&quot;addr&quot;>momento.web.id/harga</span></div><div class=&quot;scroll&quot; id=&quot;sc&quot;>
+<div class=&quot;desk&quot;><div class=&quot;win&quot;><div class=&quot;scroll&quot; id=&quot;sc&quot;>
 
   <div class=&quot;nav&quot;>
     <span class=&quot;logo&quot;>MOMENTO</span>
@@ -8117,7 +8118,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 1 BERANDA -->
 <div class=&quot;col&quot; id=&quot;beranda&quot; data-label=&quot;Beranda&quot;>
   <div class=&quot;flabel&quot;><span>1</span>Beranda · tugas hari ini</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;beranda&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Selamat sore, Vira</h2><div class=&quot;s&quot;>Senin, 5 Apr 2027 · 7 hal perlu ditindaklanjuti</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot; data-go=&quot;manual&quot;>+ Pesanan manual</a></div></div>
@@ -8161,7 +8162,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 2 DAFTAR PESANAN -->
 <div class=&quot;col&quot; id=&quot;pesanan&quot; data-label=&quot;Daftar pesanan&quot;>
   <div class=&quot;flabel&quot;><span>2</span>Daftar pesanan</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pesanan</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;pesanan&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Pesanan</h2><div class=&quot;s&quot;>Urut tanggal acara terdekat</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>Unduh Excel</a><a class=&quot;btn pri&quot; data-go=&quot;manual&quot;>+ Pesanan manual</a></div></div>
@@ -8198,7 +8199,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 3 DETAIL -->
 <div class=&quot;col&quot; id=&quot;detail&quot; data-label=&quot;Detail pesanan&quot;>
   <div class=&quot;flabel&quot;><span>3</span>Detail pesanan · contoh Paket Gold Fitri &amp;amp; Ilham</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pesanan/MMT-0212</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;pesanan&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><a class=&quot;btn ghost&quot; data-go=&quot;pesanan&quot;>← Pesanan</a><div><h2>Fitri &amp;amp; Ilham <span class=&quot;mono&quot; style=&quot;font-size:13px;color:#777&quot;>MMT-0212</span></h2><div class=&quot;s&quot;>Paket Gold · Sab, 29 Mei 2027 · Tangerang Selatan · sumber Website · WA 0812-xxxx-1234</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>Buka WA client</a><a class=&quot;btn&quot;>Lihat seperti client</a><a class=&quot;btn&quot; data-go=&quot;ubah&quot;>Ubah pesanan</a></div></div>
@@ -8258,7 +8259,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 4 UBAH -->
 <div class=&quot;col&quot; id=&quot;ubah&quot; data-label=&quot;Ubah pesanan&quot;>
   <div class=&quot;flabel&quot;><span>4</span>Ubah pesanan · ganti tanggal acara, cek 14 hari</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pesanan/MMT-0212</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;pesanan&quot;></div>
     <div class=&quot;modalwrap&quot;><div class=&quot;main&quot; style=&quot;height:100%;opacity:.5&quot;><div class=&quot;ph&quot;><h2>Fitri &amp;amp; Ilham</h2></div></div>
       <div class=&quot;dim&quot;><div class=&quot;modal&quot;>
@@ -8292,7 +8293,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 5 MANUAL -->
 <div class=&quot;col&quot; id=&quot;manual&quot; data-label=&quot;Pesanan manual&quot;>
   <div class=&quot;flabel&quot;><span>5</span>Pesanan manual · dari WA atau offline</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pesanan/baru</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;pesanan&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><a class=&quot;btn ghost&quot; data-go=&quot;pesanan&quot;>← Pesanan</a><div><h2>Pesanan manual</h2><div class=&quot;s&quot;>Supaya pesanan dari luar website ikut mengunci tanggal dan muncul di Client Page</div></div></div>
@@ -8333,7 +8334,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 6 KALENDER -->
 <div class=&quot;col&quot; id=&quot;kalender&quot; data-label=&quot;Kalender ketersediaan&quot;>
   <div class=&quot;flabel&quot;><span>6</span>Kalender ketersediaan box &amp;amp; ringbox</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/kalender</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;kalender&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Kalender ketersediaan</h2><div class=&quot;s&quot;>29 Mar sampai 4 Jul 2027 · garis merah = hari ini</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>+ Box perbaikan</a><a class=&quot;btn&quot;>+ Blok manual</a></div></div>
@@ -8355,7 +8356,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 7 PEMBAYARAN -->
 <div class=&quot;col&quot; id=&quot;bayar&quot; data-label=&quot;Pembayaran&quot;>
   <div class=&quot;flabel&quot;><span>7</span>Pembayaran · tagihan, refund, partner</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pembayaran</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;bayar&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Pembayaran</h2><div class=&quot;s&quot;>transfer Bank Jago, dikonfirmasi admin dari mutasi</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>Unduh laporan</a></div></div>
@@ -8386,7 +8387,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 8 KIRIM WA -->
 <div class=&quot;col&quot; id=&quot;wa&quot; data-label=&quot;Kirim WA&quot;>
   <div class=&quot;flabel&quot;><span>8</span>Kirim WA hari ini · cara manual</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/whatsapp</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;wa&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Kirim WA hari ini</h2><div class=&quot;s&quot;>5 pesan · klik Kirim, WhatsApp terbuka dengan pesan sudah terisi</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>Template pesan</a></div></div>
@@ -8411,7 +8412,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 9 PENGATURAN -->
 <div class=&quot;col&quot; id=&quot;atur&quot; data-label=&quot;Pengaturan&quot;>
   <div class=&quot;flabel&quot;><span>9</span>Pengaturan</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pengaturan</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;atur&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><div><h2>Pengaturan</h2><div class=&quot;s&quot;>Semua yang bisa diubah tanpa developer</div></div></div>
@@ -8472,7 +8473,7 @@ html body footer{font-size:14px;line-height:1.6}
 <!-- 10 DAFTAR TAMU -->
 <div class=&quot;col&quot; id=&quot;tamu&quot; data-label=&quot;Daftar tamu&quot;>
   <div class=&quot;flabel&quot;><span>10</span>Daftar tamu · tab di detail pesanan yang berisi undangan (contoh Putri &amp;amp; Fajar)</div>
-  <div class=&quot;desk&quot;><div class=&quot;urlbar&quot;><i></i><i></i><i></i><span>momento.web.id/admin/pesanan/MMT-0202/tamu</span></div><div class=&quot;app&quot;>
+  <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;pesanan&quot;></div>
     <div class=&quot;main&quot;>
       <div class=&quot;ph&quot;><a class=&quot;btn ghost&quot; data-go=&quot;pesanan&quot;>← Pesanan</a><div><h2>Putri &amp;amp; Fajar <span class=&quot;mono&quot; style=&quot;font-size:13px;color:#777&quot;>MMT-0202</span></h2><div class=&quot;s&quot;>Undangan Emerald + Subdomain · Min, 25 Apr 2027 · putrifajar.momento.web.id · Undangan aktif</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot;>Buka undangan</a><a class=&quot;btn&quot;>Lihat seperti client</a></div></div>
