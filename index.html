@@ -306,7 +306,8 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <h3>Kontak</h3>
 <div class="contact">
 <div><small>WhatsApp</small><a href="https://wa.me/6285117797966">+62 851-1779-7966</a></div>
-<div><small>Alamat</small>Jl. Dadap 11, Periuk Jaya, Periuk, Kota Tangerang, Banten 15112 (<a href="https://maps.app.goo.gl/uyzBHfnHuaoifDpX8">Google Maps</a>)</div>
+<div><small>Email</small><a href="mailto:hello.momentoproject@gmail.com">hello.momentoproject@gmail.com</a></div>
+<div><small>Alamat</small>Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131 (<a href="https://maps.app.goo.gl/uyzBHfnHuaoifDpX8">Google Maps</a>)</div>
 </div>
 </div>
 
@@ -906,11 +907,13 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>Logo Momento (Beranda)</td><td>Klik logo kembali ke beranda <code>momento.web.id</code>, tanpa menu "Beranda" terpisah. Isi beranda ada di <a href="#wf-beranda">wireframe Beranda</a>, foto dan tulisannya diatur dari admin.</td><td>Sudah ada di repo</td></tr>
   <tr><td>Produk</td><td>Dropdown: Undangan Digital, Sewa Seserahan, Frame Mahar, WCC &amp; MC. Masing-masing membuka halaman produk (<a href="#produk">5.2</a>).</td><td>Repo punya info produk, disesuaikan ke PRD</td></tr>
   <tr><td>Harga</td><td>Halaman Harga (<a href="#wf-pricelist">6.1</a>). Di dalamnya ada tombol Estimasi Harga.</td><td>Repo baru punya <code>/harga</code>, isinya disesuaikan ke PRD</td></tr>
-  <tr><td>FAQ</td><td>Halaman <code>momento.web.id/faq</code> (<a href="#qna">5.4</a>).</td><td>Belum ada</td></tr>
-  <tr><td>Masuk</td><td>Satu tombol "Masuk dengan Google" untuk daftar sekaligus masuk, lalu ke <code>momento.web.id/client</code>. Setelah login, tombol berubah jadi "Akun saya". Halaman akun repo (<code>/masuk</code>, <code>/daftar</code>, <code>/akun</code>) digabung ke <code>/client</code>. Estimasi harga tetap bisa dipakai tanpa login, tapi untuk pesan harus login. Rincian di <a href="#login">7.2</a>.</td><td>Login Google sudah ada di repo</td></tr>
+  <tr><td>Testimoni</td><td>Halaman <code>momento.web.id/testimoni</code> (<a href="#cerita">5.3</a>). Portofolio dan blog di website lama digabung ke sini.</td><td>Baru, menggantikan Portofolio dan Blog</td></tr>
+  <tr><td>FAQ</td><td>Halaman <code>momento.web.id/faq</code> (<a href="#qna">5.4</a>). Isi menu Panduan di website lama digabung ke sini.</td><td>Belum ada, menggantikan Panduan</td></tr>
+  <tr><td>Masuk</td><td>Tombol "Masuk" (tombol biasa) yang membuka login Google, untuk daftar sekaligus masuk, lalu ke <code>momento.web.id/client</code>. Setelah login, tombol berubah jadi "Akun saya". Halaman akun repo (<code>/masuk</code>, <code>/daftar</code>, <code>/akun</code>) digabung ke <code>/client</code>. Estimasi harga tetap bisa dipakai tanpa login, tapi untuk pesan harus login. Rincian di <a href="#login">7.2</a>.</td><td>Login Google sudah ada di repo</td></tr>
+  <tr><td>Pesan Sekarang</td><td>Tombol utama (warna menonjol) di ujung kanan navbar, menggantikan tombol Estimasi Harga di website lama. Membuka halaman Pemesanan (<a href="#alur">7.1</a>); kalau belum login, diarahkan masuk dengan Google dulu. Estimasi Harga tetap bisa dibuka tanpa login dari halaman Harga, hero, dan bagian Hitung Budgetmu di beranda.</td><td>Baru, nama tombol usulan Levi</td></tr>
 </table>
 <div class="note"><ul>
-  <li><b>Halaman tanpa menu navbar:</b> Pemesanan (dibuka dari tombol Pesan, <a href="#alur">7.1</a>) dan Testimoni (dari beranda dan footer, <a href="#cerita">5.3</a>).</li>
+  <li><b>Halaman tanpa menu navbar:</b> Pemesanan (dibuka dari tombol Pesan Sekarang, <a href="#alur">7.1</a>).</li>
   <li><b>Nama yang dicadangkan</b> (tidak boleh jadi nama link undangan): semua nama halaman di atas dan di repo (harga, pesan, estimasi, info-produk, portofolio, blog, panduan, faq, qna, testimoni, masuk, daftar, akun, api, admin, client, login, dan lainnya), nama halaman produk dan Testimoni (<a href="#produk">5.2</a>, <a href="#cerita">5.3</a>), ditambah subdomain sistem (admin, client, www, api, mail). Di repo, <code>panduan</code> belum masuk daftar ini, jadi perlu ditambahkan saat update kode.</li>
 </ul></div>
 
@@ -965,7 +968,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p>Halaman pertama <code>momento.web.id</code>. Gambaran besarnya mengikuti website yang sekarang, disesuaikan ke PRD (menu, istilah, dan produk). Ada versi mobile (beranda dan menu terbuka) dan desktop. Foto, angka, dan kutipan hanya contoh.</p>
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Bagian beranda</th><th>Isi</th></tr>
-  <tr><td>1 · Navigation Bar</td><td>Logo, menu sesuai <a href="#st-utama">5.1</a>, tombol Estimasi Harga. Di HP jadi menu hamburger.</td></tr>
+  <tr><td>1 · Navigation Bar</td><td>Logo, menu sesuai <a href="#st-utama">5.1</a> (Produk, Harga, Testimoni, FAQ), tombol Masuk dan Pesan Sekarang. Di HP jadi menu hamburger.</td></tr>
   <tr><td>2 · Hero</td><td>"Everything For Your Special Moments", kata produk yang berganti otomatis, tombol Pesan Sekarang dan Hitung Estimasi Harga.</td></tr>
   <tr><td>3 · Apa Kata Mereka</td><td>Angka bukti (diatur admin) dan kutipan testimoni yang bergeser, tombol Lihat semua testimoni ke <a href="#cerita">5.3</a>.</td></tr>
   <tr><td>4 · Produk</td><td>Empat kartu: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp; MC. Tombol Selengkapnya ke halaman produk (<a href="#produk">5.2</a>).</td></tr>
@@ -1012,8 +1015,8 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 <div class=&quot;col&quot; id=&quot;b&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
 <div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;m&quot;>&amp;#9776;</span></div>
 <div class=&quot;scroll&quot;>
-<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, Event Content Creator.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
-<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2023.</p>
+<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
+<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
 <div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
 <div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
 <div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div>
@@ -1026,15 +1029,15 @@ footer{padding:0 28px 28px;font-size:12px;color:#777}</style>
 <div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
 </div></div>
 <div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
-<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2023. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11, Periuk Jaya, Kota Tangerang<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div><div class=&quot;wa&quot;>WhatsApp</div></div>
+<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div><div class=&quot;wa&quot;>WhatsApp</div></div>
 <div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
 <div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
 <div class=&quot;note&quot;><b>Tombol WhatsApp</b>Tombol mengambang tanya admin tampil di semua halaman, nomor dari pengaturan admin.</div></div></div>
 <div class=&quot;col&quot; id=&quot;m&quot;><div class=&quot;flabel&quot;><span>2</span>Menu terbuka</div>
 <div class=&quot;phone&quot;><div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><span style=&quot;margin-left:auto;font-size:22px;cursor:pointer;padding:6px 10px&quot; data-go=&quot;b&quot;>&amp;#10005;</span></div>
-<div class=&quot;menu&quot;><div class=&quot;mi sel&quot;>Produk</div><div class=&quot;mi sub&quot;>Undangan Digital</div><div class=&quot;mi sub&quot;>Sewa Seserahan</div><div class=&quot;mi sub&quot;>Frame Mahar</div><div class=&quot;mi sub&quot;>WCC &amp;amp; MC</div><div class=&quot;mi&quot;>Harga</div><div class=&quot;mi&quot;>FAQ</div><div class=&quot;mi&quot;>Masuk dengan Google</div></div>
-<div style=&quot;padding:16px&quot;><div class=&quot;btn pri&quot;>Estimasi Harga</div></div></div>
-<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Menu</b>Sesuai Navigation Bar (5.1): Produk (dropdown), Harga, FAQ, Masuk. Setelah login, &quot;Masuk dengan Google&quot; berubah jadi &quot;Akun saya&quot;. Logo membawa kembali ke beranda.</div></div></div>
+<div class=&quot;menu&quot;><div class=&quot;mi sel&quot;>Produk</div><div class=&quot;mi sub&quot;>Undangan Digital</div><div class=&quot;mi sub&quot;>Sewa Seserahan</div><div class=&quot;mi sub&quot;>Frame Mahar</div><div class=&quot;mi sub&quot;>WCC &amp;amp; MC</div><div class=&quot;mi&quot;>Harga</div><div class=&quot;mi&quot;>Testimoni</div><div class=&quot;mi&quot;>FAQ</div><div class=&quot;mi&quot;>Masuk</div></div>
+<div style=&quot;padding:16px&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div></div></div>
+<div class=&quot;notes&quot;><div class=&quot;note&quot;><b>Menu</b>Sesuai Navigation Bar (5.1): Produk (dropdown), Harga, Testimoni, FAQ, Masuk, dan tombol Pesan Sekarang. Setelah login, &quot;Masuk&quot; berubah jadi &quot;Akun saya&quot;. Logo membawa kembali ke beranda.</div></div></div>
 </div>
 <footer>Wireframe low-fidelity · Momento · isi hanya contoh.</footer>
 <script>
@@ -1091,11 +1094,11 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 </head><body>
 <header class=&quot;top&quot;><h1>Wireframe Beranda Momento (Desktop)</h1><p>Halaman pertama momento.web.id, isi sama dengan versi mobile. Menu Produk berupa dropdown berisi empat halaman produk. Nama, foto, angka, dan kutipan hanya contoh.</p></header>
 <div class=&quot;flow&quot;><div class=&quot;col&quot;><div class=&quot;flabel&quot;><span>1</span>Beranda</div>
-<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;font-weight:700;margin-left:20px&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk dengan Google</div><div class=&quot;btn pri sm&quot;>Estimasi Harga</div></div>
+<div class=&quot;phone&quot;><div class=&quot;dnav&quot;><div class=&quot;logo&quot;>MOMENTO<small>PROJECT</small></div><div class=&quot;lk&quot; style=&quot;font-weight:700;margin-left:20px&quot;>Produk &amp;#9662;</div><div class=&quot;lk&quot;>Harga</div><div class=&quot;lk&quot;>Testimoni</div><div class=&quot;lk&quot;>FAQ</div><div class=&quot;sp&quot;><div class=&quot;btn sm&quot;>Masuk</div><div class=&quot;btn pri sm&quot;>Pesan Sekarang</div></div>
 </div>
 <div class=&quot;scroll&quot;>
-<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, Event Content Creator.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
-<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2023.</p>
+<div class=&quot;hero&quot; data-name=&quot;hero&quot;><h1>Everything For<br>Your Special Moments</h1><div class=&quot;rot&quot;>Sewa Seserahan</div><p style=&quot;color:#666;font-size:14px;margin:0 0 14px&quot;>Kata di kotak berganti otomatis: Sewa Seserahan, Undangan Digital, Frame Mahar, WCC &amp;amp; MC.</p><div class=&quot;row&quot;><div class=&quot;btn pri&quot;>Pesan Sekarang</div><div class=&quot;btn&quot;>Hitung Estimasi Harga</div></div></div>
+<div class=&quot;sec&quot; data-name=&quot;testimoni&quot;><h3>Apa Kata Mereka?</h3><p>Dari mereka yang sudah memakai jasa Momento sejak 2021.</p>
 <div class=&quot;stats&quot;><div class=&quot;stat&quot;><b>200+</b><span>Box seserahan disewakan</span></div><div class=&quot;stat&quot;><b>25+</b><span>Frame mahar dirangkai</span></div><div class=&quot;stat&quot;><b>1500+</b><span>Undangan disebarkan</span></div><div class=&quot;stat&quot;><b>50+</b><span>Pengantin mempercayakan</span></div></div>
 <div class=&quot;two&quot;><div class=&quot;quote&quot;><b>Itsna &amp;amp; Rizky, Desember 2025</b>&quot;Hasilnya rapi, detailnya terasa premium, dan sesuai dengan tema pernikahan kami.&quot; (kutipan contoh)</div>
 <div class=&quot;quote&quot;><b>Shana &amp;amp; Danang, Oktober 2025</b>&quot;Adminnya komunikatif, kalau ada revisi cepat ditanggapi.&quot; (kutipan contoh)</div></div>
@@ -1108,7 +1111,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <div class=&quot;pc&quot;><div class=&quot;ph&quot;>foto WCC &amp;amp; MC</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>WCC &amp;amp; MC</div><div class=&quot;sub&quot;>Dokumentasi konten acara dan MC lamaran (layanan partner).</div><a>Selengkapnya</a></div></div>
 </div></div>
 <div class=&quot;sec cta&quot; data-name=&quot;estimasi&quot;><h3>Hitung Budgetmu</h3><p>Hitung produk yang kamu butuhkan tanpa tanya admin dulu. Ada potongan dan free produk kalau memilih beberapa produk. Tanpa login.</p><div class=&quot;btn pri&quot; style=&quot;width:fit-content;margin:auto&quot;>Hitung Estimasi Harga</div></div>
-<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2023. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11, Periuk Jaya, Kota Tangerang<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div></div>
+<div class=&quot;fo&quot; data-name=&quot;footer&quot;><b>Momento Project</b><br>Berdiri sejak 2021. Undangan Digital, Seserahan, Mahar, WCC, dan MC.<br><br>Instagram: @momentoprjct<br>WhatsApp: +62 851-1779-7966<br>Email: hello.momentoproject@gmail.com<br>Alamat: Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><br><a>Harga</a> &amp;middot; <a>FAQ</a> &amp;middot; <a>Testimoni</a> &amp;middot; <a>Contact Us (WhatsApp)</a><br><span style=&quot;color:#aaa&quot;>&amp;copy; 2026 Momento Project</span></div></div></div>
 <div class=&quot;wa&quot; style=&quot;margin:10px 0 0;width:fit-content&quot;>Tombol WhatsApp mengambang (kanan bawah layar, tampil di semua halaman)</div>
 <div class=&quot;notes&quot; style=&quot;margin-top:12px&quot;><div class=&quot;note&quot;><b>Isi dari admin</b>Foto hero, kutipan testimoni, angka bukti, dan foto kartu produk diatur dari admin (Konten landing page). Angka dan kutipan di sini hanya contoh dari momento.web.id.</div>
 <div class=&quot;note&quot;><b>Urutan bagian</b>Mengikuti momento.web.id: hero, testimoni dan angka, produk, hitung budget, footer. Tombol Pesan Sekarang ke halaman Pemesanan (<a>7.1</a>), kartu produk ke halaman produk (5.2), Lihat semua testimoni ke 5.3.</div>
@@ -10042,7 +10045,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Barang seserahan sampai di Momento</label>
       <div class=&quot;chips radio&quot; data-group=&quot;antar&quot;><div class=&quot;chip on&quot; data-key=&quot;sendiri&quot;>Diantar sendiri</div><div class=&quot;chip&quot; data-key=&quot;kurir&quot;>Dikirim kurir</div></div>
       <div data-of=&quot;antar&quot; data-key=&quot;kurir&quot; hidden><div class=&quot;hint&quot;>Kurir dipesan dan dibayar sendiri. Kirim ke alamat di bawah.</div></div>
-      <div class=&quot;box&quot;><b>Momento Project</b><br>Jl. Dadap 11, Periuk Jaya, Periuk, Kota Tangerang, Banten 15112<br><a href=&quot;https://maps.app.goo.gl/uyzBHfnHuaoifDpX8&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Buka di Google Maps</a></div>
+      <div class=&quot;box&quot;><b>Momento Project</b><br>Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><a href=&quot;https://maps.app.goo.gl/uyzBHfnHuaoifDpX8&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Buka di Google Maps</a></div>
       <label class=&quot;f&quot;>Tanggal barang sampai</label>
       <div class=&quot;in val&quot;>Sabtu, 5 Juni 2027</div>
       <div class=&quot;cal&quot; id=&quot;cal&quot;></div>
@@ -10757,7 +10760,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Barang seserahan sampai di Momento</label>
       <div class=&quot;chips radio&quot; data-group=&quot;antar&quot;><div class=&quot;chip on&quot; data-key=&quot;sendiri&quot;>Diantar sendiri</div><div class=&quot;chip&quot; data-key=&quot;kurir&quot;>Dikirim kurir</div></div>
       <div data-of=&quot;antar&quot; data-key=&quot;kurir&quot; hidden><div class=&quot;hint&quot;>Kurir dipesan dan dibayar sendiri. Kirim ke alamat di bawah.</div></div>
-      <div class=&quot;box&quot;><b>Momento Project</b><br>Jl. Dadap 11, Periuk Jaya, Periuk, Kota Tangerang, Banten 15112<br><a href=&quot;https://maps.app.goo.gl/uyzBHfnHuaoifDpX8&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Buka di Google Maps</a></div>
+      <div class=&quot;box&quot;><b>Momento Project</b><br>Jl. Dadap 11 No.145, RT.004/RW.008, Periuk Jaya Permai, Kota Tangerang, Banten 15131<br><a href=&quot;https://maps.app.goo.gl/uyzBHfnHuaoifDpX8&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Buka di Google Maps</a></div>
       <label class=&quot;f&quot;>Tanggal barang sampai</label>
       <div class=&quot;in val&quot;>Sabtu, 5 Juni 2027</div>
       <div class=&quot;cal&quot; id=&quot;cal&quot;></div>
