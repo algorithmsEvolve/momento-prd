@@ -765,7 +765,9 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </table>
 <p class="muted">Sumber: situs Midtrans (syarat dokumen), dokumentasi Mayar dan Duitku, serta artikel perbandingan pihak ketiga, dicari 18 Des 2026. Biaya Midtrans dari sumber pihak ketiga; cek ulang semua angka saat mendaftar.</p>
 <p><b>Langkah yang disarankan:</b> daftar Midtrans sebagai Bisnis Individu dengan KTP pemilik, aktifkan VA dan QRIS, lalu daftarkan rekening Jago sebagai tujuan penarikan (biasanya harus atas nama yang sama dengan pendaftar, pastikan Jago ada di daftar bank). Saran lain di bawah tetap berlaku, tinggal ganti "Xendit" dengan gateway yang dipilih.</p>
-<p class="muted">Catatan awal tentang Xendit (sebelum hasil cek di atas):</p>
+<div class="note dev"><b>Notes for developer</b>Buat pembayaran lewat satu pintu di sistem, sehingga mengganti gateway (atau pindah dari manual ke payment gateway) tidak mengubah alur pesanan.</div>
+<details class="acc" id="ni-xendit"><summary>Catatan awal tentang Xendit (disimpan sementara)</summary><div class="accb">
+<p class="muted">Ditulis sebelum hasil cek gateway di atas. Dipertahankan karena masih masuk planning, bukan bagian rilis awal.</p>
 <p><b>Kenapa payment gateway seperti Xendit cocok:</b> client bisa bayar dari bank apa pun (Virtual Account dan QRIS), status bayar masuk otomatis ke sistem, jadi tanggal langsung terkunci setelah DP tanpa admin mengecek mutasi rekening satu per satu.</p>
 <p><b>Hubungannya dengan Bank Jago:</b> Xendit bukan rekening. Uang client masuk ke saldo Xendit dulu, lalu ditarik (manual atau otomatis) ke rekening bank yang didaftarkan, yaitu Jago. Tidak perlu memilih bank tertentu untuk client. Jago belum bisa dipastikan ada di daftar bank tujuan penarikan karena daftarnya tidak bisa dibuka, tapi Jago ikut jaringan BI-FAST, jadi kemungkinan besar bisa. Pastikan saat mendaftar.</p>
 <table>
@@ -785,7 +787,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <li><b>Tampilkan Virtual Account dan QRIS saja di awal.</b> Dua cara ini sudah mencakup hampir semua client, biayanya paling rendah, dan uangnya cepat masuk. E-wallet, retail, dan kartu bisa dibuka nanti kalau ada permintaan.</li>
   <li><b>Penarikan otomatis harian ke Jago</b>, supaya saldo tidak mengendap di Xendit.</li>
 </ol>
-<div class="note dev"><b>Notes for developer</b>Buat pembayaran lewat satu pintu di sistem, sehingga mengganti gateway (atau pindah dari manual ke payment gateway) tidak mengubah alur pesanan.</div>
+</div></details>
 
 
 
