@@ -215,7 +215,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <aside>
   <a class="logo" href="#home" style="display:block;text-decoration:none">MOMENTO</a>
   <div class="sub">Knowledge Base Momento</div>
-  <button class="thm" id="thm" type="button" onclick="(function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('force-dk',n)}catch(e){}document.querySelectorAll('iframe').forEach(function(f){try{f.contentWindow.postMessage({prdTheme:'dark'},'*')}catch(e){}});function _x(f){try{f.contentWindow.postMessage({prdTheme:n},'*')}catch(e){}});document.getElementById('thm').textContent=n==='dark'?'☀ Mode terang':'☾ Mode gelap';})()">☾ Mode gelap</button>
+  <button class="thm" id="thm" type="button" onclick="(function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('prd-theme',n)}catch(e){}document.querySelectorAll('iframe').forEach(function(f){try{f.contentWindow.postMessage({prdTheme:n},'*')}catch(e){}});document.getElementById('thm').textContent=n==='dark'?'☀ Mode terang':'☾ Mode gelap';})()">☾ Mode gelap</button>
   <script>document.getElementById('thm').textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☀ Mode terang':'☾ Mode gelap';</script>
   <div class="ctl"><button type="button" id="gOpen">Buka semua</button><button type="button" id="gClose">Tutup semua</button></div>
   <a href="#home">⌂ Home</a>
@@ -1026,7 +1026,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   .stickybar div b { display: block; font-size: 14px; color: #333; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark'||v==='force')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -1486,7 +1486,7 @@ html body footer{font-size:14px;line-height:1.6}
   }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
 </head>
 <body>
 
@@ -1978,7 +1978,7 @@ details[open] summary::after { content: &quot;–&quot;; }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -2494,7 +2494,7 @@ details[open] summary::after { content: &quot;–&quot;; }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -3270,7 +3270,7 @@ footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 #fm .hide { display: none !important; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -4431,7 +4431,7 @@ footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 #fm .hide { display: none !important; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -6025,7 +6025,7 @@ details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #44
 }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
 <style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
@@ -6227,7 +6227,7 @@ details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #44
 }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
 <style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
@@ -6649,7 +6649,7 @@ label.f { display: block; font-size: 12px; font-weight: 600; margin: 10px 0 4px;
 .mono { font-family: Consolas, monospace; font-size: 12px; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
 <style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
@@ -7297,7 +7297,7 @@ details.bg[open] summary .cv { transform: rotate(180deg); }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style>
 .live { display: flex; align-items: center; gap: 8px; font-size: 12px; background: #333; color: #fff; border-radius: 10px; padding: 8px 10px; margin-bottom: 12px; }
 .live i { width: 9px; height: 9px; border-radius: 50%; background: #fff; flex: 0 0 auto; animation: bl 1.2s infinite; }
 @keyframes bl { 50% { opacity: .25; } }
@@ -7817,7 +7817,7 @@ details.bg[open] summary .cv { transform: rotate(180deg); }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -8579,7 +8579,7 @@ details.bg[open] summary .cv { transform: rotate(180deg); }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -9486,7 +9486,7 @@ label.f small { font-weight: 400; color: #888; }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
@@ -10154,7 +10154,7 @@ label.f small { font-weight: 400; color: #888; }
 footer { padding: 0 28px 28px; font-size: 12px; color: #777; }
 </style>
 <style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('force-dk')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='force-dk')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script><style id=&quot;v126-teks&quot;>
 /* v1.26: teks penjelasan di luar layar HP dibesarkan */
 html body header.top h1{font-size:24px}
 html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
