@@ -248,8 +248,6 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <div class="lbl">PRD</div>
   <div class="grp"><div class="gh"><a href="#web-utama">5. Landing Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-utama">Navigation Bar</a>
-    <a class="l2" href="#wf-pricelist">Halaman Harga</a>
-    <a class="l2" href="#alur">Alur Pemesanan</a>
     <a class="l2" href="#produk">Produk</a>
     <a class="l3" href="#produk-und">Undangan Digital</a>
     <a class="l3" href="#produk-ses">Sewa Seserahan</a>
@@ -258,15 +256,23 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#cerita">Client</a>
     <a class="l2" href="#qna">Halaman FAQ</a>
   </div></div>
-  <div class="grp"><div class="gh"><a href="#web-admin">6. Admin Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+  <div class="grp"><div class="gh"><a href="#web-harga">6. Harga &amp; Estimasi</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#wf-pricelist">Halaman Harga</a>
+    <a class="l2" href="#estimasi">Estimasi Harga</a>
+  </div></div>
+  <div class="grp"><div class="gh"><a href="#web-pesan">7. Pemesanan</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#alur">Alur Pemesanan</a>
+    <a class="l2" href="#wf-pemesanan">Wireframe Pemesanan</a>
+  </div></div>
+  <div class="grp"><div class="gh"><a href="#web-admin">8. Admin Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-admin">Pembagian Fitur</a>
     <a class="l2" href="#wf-admin">Wireframe Admin</a>
   </div></div>
-  <div class="grp"><div class="gh"><a href="#web-client">7. Client Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+  <div class="grp"><div class="gh"><a href="#web-client">9. Client Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-customer">Pembagian Fitur</a>
     <a class="l2" href="#isidata">Form Pesanan</a>
   </div></div>
-  <div class="grp"><div class="gh"><a href="#web-undangan">8. Digital Invitation</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+  <div class="grp"><div class="gh"><a href="#web-undangan">10. Digital Invitation</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-undangan">Tipe Undangan</a>
     <a class="l2" href="#st-tamu">Link Tamu</a>
   </div></div>
@@ -313,10 +319,12 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 
 <div class="gh2">Product Requirement Document (PRD)</div>
 <div class="gate">
-<a href="#web-utama"><span class="no">5</span><b>Landing Page</b><span class="d">momento.web.id: harga, alur pemesanan, produk, client, FAQ.</span><span class="go">Buka →</span></a>
-<a href="#web-admin"><span class="no">6</span><b>Admin Page</b><span class="d">Pembagian fitur dan wireframe admin.</span><span class="go">Buka →</span></a>
-<a href="#web-client"><span class="no">7</span><b>Client Page</b><span class="d">Dashboard client, isi data pesanan, progres, tagihan.</span><span class="go">Buka →</span></a>
-<a href="#web-undangan"><span class="no">8</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
+<a href="#web-utama"><span class="no">5</span><b>Landing Page</b><span class="d">momento.web.id: navigasi, produk, cerita client, FAQ.</span><span class="go">Buka →</span></a>
+<a href="#web-harga"><span class="no">6</span><b>Harga &amp; Estimasi</b><span class="d">Halaman harga, paket bundling, dan estimasi biaya.</span><span class="go">Buka →</span></a>
+<a href="#web-pesan"><span class="no">7</span><b>Pemesanan</b><span class="d">Alur pemesanan dari pilih paket sampai bayar DP.</span><span class="go">Buka →</span></a>
+<a href="#web-admin"><span class="no">8</span><b>Admin Page</b><span class="d">Pembagian fitur dan wireframe admin.</span><span class="go">Buka →</span></a>
+<a href="#web-client"><span class="no">9</span><b>Client Page</b><span class="d">Dashboard client, isi data pesanan, progres, tagihan.</span><span class="go">Buka →</span></a>
+<a href="#web-undangan"><span class="no">10</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2" id="rl-log">Catatan Update</div>
@@ -698,7 +706,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><th>Bagian</th><th>Ketentuan</th></tr>
   <tr><td>Backup database</td><td>Backup database otomatis setiap hari ke tempat terpisah dari server utama, disimpan minimal 30 hari . Usulan tambahan: coba pulihkan dari backup sebulan sekali, supaya yakin backup-nya benar-benar bisa dipakai.</td></tr>
   <tr><td>Foto unggahan</td><td>Foto (barang seserahan, undangan) dikompres saat diunggah, dengan batas ukuran per file (usulan 5 MB).</td></tr>
-  <tr><td>Data tamu &amp; arsip foto</td><td>Nomor WA tamu disamarkan 1 tahun setelah undangan ditutup, foto undangan lama dipindah ke arsip (<a href="#st-undangan">8.1</a>).</td></tr>
+  <tr><td>Data tamu &amp; arsip foto</td><td>Nomor WA tamu disamarkan 1 tahun setelah undangan ditutup, foto undangan lama dipindah ke arsip (<a href="#st-undangan">10.1</a>).</td></tr>
   <tr><td>HTTPS</td><td>Semua alamat memakai HTTPS, termasuk <code>nama.momento.web.id</code> (sertifikat untuk semua subdomain).</td></tr>
   <tr><td>Visibilitas di Google</td><td>Client Page, admin, dan halaman tamu tidak ditampilkan di hasil pencarian Google.</td></tr>
   <tr><td>Penggunaan &amp; retensi data</td><td>Data client hanya dipakai untuk pesanan. Akun tanpa pesanan yang tidak aktif 6 bulan dihapus otomatis, draf coba undangan dihapus 30 hari setelah terakhir diubah.</td></tr>
@@ -886,24 +894,1022 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <!-- CASES END -->
 </section>
 <section class="pg"><h2 id="web-utama">5. Landing Page <span class="muted">(momento.web.id)</span></h2>
-<p class="muted"><b>Tujuan.</b> Calon client bisa melihat semua harga dan paket, menghitung estimasi, membaca FAQ, lalu memesan dan membayar DP online tanpa harus tanya-jawab dulu lewat WhatsApp. Paket bundling ditonjolkan dengan hitungan hemat yang transparan.</p>
-<p class="muted">Halaman publik untuk calon client: navigasi, harga &amp; estimasi, pemesanan, halaman produk, cerita client, dan FAQ.</p>
+<p class="muted"><b>Tujuan.</b> Etalase publik Momento: calon client mengenal produk, membaca cerita client, dan menemukan jawaban di FAQ. Halaman ini mengarahkan ke Harga &amp; Estimasi dan Pemesanan, supaya client tidak perlu tanya-jawab dulu lewat WhatsApp.</p>
+<p class="muted">Isi dokumen ini: navigasi, halaman produk, cerita client, dan FAQ. Harga dan estimasi ada di <a href="#web-harga">Harga &amp; Estimasi</a>, pemesanan di <a href="#web-pesan">Pemesanan</a>.</p>
 
 <h3 id="st-utama">5.1 Navigation Bar</h3>
 <table>
   <tr><th>Menu</th><th>Isi</th><th>Status</th></tr>
   <tr><td>Logo Momento (Beranda)</td><td>Klik logo kembali ke beranda <code>momento.web.id</code>, tanpa menu "Beranda" terpisah. Isi beranda mengikuti repo sekarang, foto dan tulisannya diatur dari admin.</td><td>Sudah ada di repo</td></tr>
-  <tr><td>Produk</td><td>Dropdown: Undangan Digital, Sewa Seserahan, Frame Mahar, WCC &amp; MC. Masing-masing membuka halaman produk (<a href="#produk">5.4</a>).</td><td>Repo punya info produk, disesuaikan ke PRD</td></tr>
-  <tr><td>Harga</td><td>Halaman Harga (<a href="#wf-pricelist">5.2</a>). Di dalamnya ada tombol Estimasi Harga.</td><td>Repo baru punya <code>/harga</code>, isinya disesuaikan ke PRD</td></tr>
-  <tr><td>FAQ</td><td>Halaman <code>momento.web.id/faq</code> (<a href="#qna">5.6</a>).</td><td>Belum ada</td></tr>
+  <tr><td>Produk</td><td>Dropdown: Undangan Digital, Sewa Seserahan, Frame Mahar, WCC &amp; MC. Masing-masing membuka halaman produk (<a href="#produk">5.2</a>).</td><td>Repo punya info produk, disesuaikan ke PRD</td></tr>
+  <tr><td>Harga</td><td>Halaman Harga (<a href="#wf-pricelist">6.1</a>). Di dalamnya ada tombol Estimasi Harga.</td><td>Repo baru punya <code>/harga</code>, isinya disesuaikan ke PRD</td></tr>
+  <tr><td>FAQ</td><td>Halaman <code>momento.web.id/faq</code> (<a href="#qna">5.4</a>).</td><td>Belum ada</td></tr>
   <tr><td>Masuk</td><td>Satu tombol "Masuk dengan Google" untuk daftar sekaligus masuk, lalu ke <code>momento.web.id/client</code>. Setelah login, tombol berubah jadi "Akun saya". Halaman akun repo (<code>/masuk</code>, <code>/daftar</code>, <code>/akun</code>) digabung ke <code>/client</code>. Estimasi harga tetap bisa dipakai tanpa login, tapi untuk pesan harus login. Rincian di <a href="#login">7.2</a>.</td><td>Login Google sudah ada di repo</td></tr>
 </table>
 <div class="note"><ul>
-  <li><b>Halaman tanpa menu navbar:</b> Pemesanan (dibuka dari tombol Pesan, <a href="#alur">5.3</a>) dan cerita client (dari beranda dan footer, <a href="#cerita">5.5</a>).</li>
-  <li><b>Nama yang dicadangkan</b> (tidak boleh jadi nama link undangan): semua nama halaman di atas dan di repo (harga, pesan, estimasi, info-produk, portofolio, blog, panduan, faq, qna, masuk, daftar, akun, api, admin, client, login, dan lainnya), nama halaman produk dan cerita client (<a href="#produk">5.4</a>, <a href="#cerita">5.5</a>), ditambah subdomain sistem (admin, client, www, api, mail). Di repo, <code>panduan</code> belum masuk daftar ini, jadi perlu ditambahkan saat update kode.</li>
+  <li><b>Halaman tanpa menu navbar:</b> Pemesanan (dibuka dari tombol Pesan, <a href="#alur">7.1</a>) dan cerita client (dari beranda dan footer, <a href="#cerita">5.3</a>).</li>
+  <li><b>Nama yang dicadangkan</b> (tidak boleh jadi nama link undangan): semua nama halaman di atas dan di repo (harga, pesan, estimasi, info-produk, portofolio, blog, panduan, faq, qna, masuk, daftar, akun, api, admin, client, login, dan lainnya), nama halaman produk dan cerita client (<a href="#produk">5.2</a>, <a href="#cerita">5.3</a>), ditambah subdomain sistem (admin, client, www, api, mail). Di repo, <code>panduan</code> belum masuk daftar ini, jadi perlu ditambahkan saat update kode.</li>
 </ul></div>
 
-<h3 id="wf-pricelist">5.2 Halaman Harga</h3>
+
+<h3 id="produk">5.2 Produk</h3>
+<p>Satu halaman untuk tiap produk. Tombol "Selengkapnya" di kartu produk beranda dan menu Produk di navbar membuka halaman ini. Harga lengkap tetap di halaman Harga; di sini cukup harga mulai dan tautan ke Harga.</p>
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi (sama untuk semua produk)</th></tr>
+  <tr><td>1 · Hero</td><td>Nama produk, satu kalimat penjelasan, foto utama, tombol Pesan.</td></tr>
+  <tr><td>2 · Info produk</td><td>Apa yang didapat, sudah termasuk apa, dan langkah singkat dari pesan sampai selesai (sama dengan <a href="#qna-alur">FAQ</a>).</td></tr>
+  <tr><td>3 · Pilihan</td><td>Tipe (seserahan dan mahar) atau tema (undangan), kartu dengan foto dan harga mulai.</td></tr>
+  <tr><td>4 · Portofolio / galeri</td><td>Foto hasil, bisa difilter per tipe atau tema. Diatur dari admin.</td></tr>
+  <tr><td>5 · Info pesan</td><td>Batas minimal pesan (<a href="#waktu">1.5</a>), tautan ke S&amp;K produk (<a href="#snk">1.6</a>) dan halaman Harga.</td></tr>
+  <tr><td>6 · CTA bawah</td><td>Pesan, Estimasi Harga, Tanya via WhatsApp.</td></tr>
+</table>
+<details class="acc" id="produk-und"><summary>5.2.1 Undangan Digital</summary><div class="accb">
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi khusus</th></tr>
+  <tr><td>Alamat</td><td><code>momento.web.id/undangan-digital</code></td></tr>
+  <tr><td>Pilihan</td><td>Galeri tema (Essence, Pulse, Prelude, dan tema lain di Sapphire) dengan tombol Lihat demo. Tabel 3 tipe: Amethyst, Emerald, Sapphire (tema, masa aktif, galeri, bentuk link).</td></tr>
+  <tr><td>Info</td><td>Fitur yang sudah termasuk semua tipe, add-on beserta lama pengerjaannya, daftar tamu dan RSVP di Client Page.</td></tr>
+  <tr><td>Tombol khusus</td><td><b>Coba gratis</b>: login Google lalu isi undangan dengan tanda Contoh (<a href="#coba">aturan</a>).</td></tr>
+</table></div></details>
+<details class="acc" id="produk-ses"><summary>5.2.2 Sewa Seserahan</summary><div class="accb">
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi khusus</th></tr>
+  <tr><td>Alamat</td><td><code>momento.web.id/sewa-seserahan</code></td></tr>
+  <tr><td>Pilihan</td><td>6 tipe box: Kurogane, Shirayuki, Mokuyo, Himitsu, Suisho (premium), Kagayaki (premium). 6 model ringbox: Sorā, Hāku, Hinōki, Yorū, Shirō, Kurō.</td></tr>
+  <tr><td>Info</td><td>Cara sewa: antar barang H-30 sampai H-14, dihias, ambil H-2 atau H-1, kembali paling lambat H+2. Add-on (ringbox, hias bedcover, kotak mahar asli). Ketersediaan tipe dicek saat pesan, setelah tanggal acara diisi.</td></tr>
+  <tr><td>Galeri</td><td>Per tipe box, supaya client bisa membandingkan.</td></tr>
+</table></div></details>
+<details class="acc" id="produk-mah"><summary>5.2.3 Frame Mahar</summary><div class="accb">
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi khusus</th></tr>
+  <tr><td>Alamat</td><td><code>momento.web.id/frame-mahar</code></td></tr>
+  <tr><td>Pilihan</td><td>Model Arisa, Fumiko, Honoka, Kaori, Shizuka, Keiko (bahan premium), dan Custom Mahar (by request).</td></tr>
+  <tr><td>Info</td><td>Sudah termasuk replika rupiah kertas maks. 10 lembar dan packaging. Add-on replika. Desain fix paling lambat H-30, dikerjakan 14 sampai 20 hari, kirim Pulau Jawa.</td></tr>
+  <tr><td>Galeri</td><td>Per model dan ukuran.</td></tr>
+</table></div></details>
+<details class="acc" id="produk-wcc"><summary>5.2.4 WCC &amp; MC</summary><div class="accb">
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi khusus</th></tr>
+  <tr><td>Alamat</td><td><code>momento.web.id/wcc-mc</code></td></tr>
+  <tr><td>Label</td><td>"Layanan partner by @ay.guideyou. Pesan dan bayar lewat Momento, dikerjakan oleh tim partner."</td></tr>
+  <tr><td>Pilihan</td><td>WCC Pre-Event, Intimate, Wedding. MC Lamaran.</td></tr>
+  <tr><td>Info</td><td>Cakupan, durasi, dan output tiap layanan, add-on WCC, gratis transport area Tangerang.</td></tr>
+  <tr><td>Galeri</td><td>Contoh hasil konten (story, highlight, video trend) dari partner.</td></tr>
+</table></div></details>
+<div class="note">Alamat keempat halaman produk masih usulan dan ikut masuk daftar nama yang dicadangkan.</div>
+
+
+<h3 id="cerita">5.3 Client</h3>
+<p>Halaman cerita client: blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi.</p>
+<table><colgroup><col style="width:22%"><col></colgroup>
+  <tr><th>Bagian</th><th>Isi</th></tr>
+  <tr><td>Alamat</td><td>Daftar cerita di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</td></tr>
+  <tr><td>Daftar cerita</td><td>Kartu per client: foto sampul, nama panggilan pasangan, bulan dan tahun acara, produk yang dipakai. Filter per produk.</td></tr>
+  <tr><td>Isi satu cerita</td><td>Judul, cerita singkat (konsep, tema warna, kesan client), galeri foto, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan.</td></tr>
+  <tr><td>Kelola</td><td>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</td></tr>
+</table>
+<div class="note warn">Cerita dan foto client hanya tayang kalau client sudah setuju. Admin mencentang "Client sudah setuju" sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
+
+
+<h3 class="st" id="wf-cerita">Wireframe Halaman Cerita Client</h3>
+<p>2 layar: daftar cerita dengan filter per produk, dan isi satu cerita (judul, cerita singkat, galeri foto, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan). Ada versi mobile dan desktop dengan isi yang sama. Nama, foto, dan kutipan hanya contoh.</p>
+<div class="frame"><div class="bar"><span>Wireframe Halaman Cerita Client (Mobile)</span><a href="wf/cerita.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<iframe srcdoc="<!DOCTYPE html>
+<html lang=&quot;id&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<title>Momento · Wireframe Halaman Cerita Client</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
+header.top{padding:20px 28px 6px}
+header.top h1{margin:0 0 4px;font-size:20px}
+header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
+.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
+.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
+.stepper a b{margin-right:4px}
+.stepper a.on{background:#333;color:#fff;border-color:#333}
+.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
+.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}
+.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
+.flabel{font-weight:700;font-size:14px}
+.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
+.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.notes{width:300px}
+.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}
+.note b{display:block;margin-bottom:2px}
+.nav{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
+.logo{font-weight:700;letter-spacing:2px;font-size:15px}
+.scroll{flex:1;overflow-y:auto;padding:16px}
+.foot{border-top:1px solid #e3e3e3;padding:12px 16px 16px;display:flex;flex-direction:column;gap:8px}
+h2{font-size:26px;margin:6px 0 6px}
+p.lead{font-size:15px;color:#666;margin:0 0 16px;line-height:1.5}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:10px;font:600 15px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
+.btn.pri{background:#333;color:#fff}
+.btn.ghost{border:none;background:none;color:#555;min-height:44px;font-weight:400;text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.chip{border:1.5px solid #aaa;border-radius:18px;padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer;background:#fff}
+.chip.on{background:#333;color:#fff;border-color:#333}
+.card{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px;cursor:pointer}
+.card .cover{height:150px;background:#e6e6e6;display:flex;align-items:flex-end;padding:10px;color:#777;font-size:12px}
+.card .bd{padding:12px 14px}
+.card .nm{font-weight:700;font-size:16px}
+.card .sub{font-size:13px;color:#666;margin-top:4px;line-height:1.45}
+.prodlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ptag{font-size:11px;border:1px solid #999;border-radius:12px;padding:4px 10px;color:#555}
+.hero{height:210px;background:#e6e6e6;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:#777;font-size:12px;margin-bottom:14px}
+.story{font-size:14px;line-height:1.65;color:#444}
+.story p{margin:0 0 12px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.gal div{aspect-ratio:4/3;background:#e6e6e6;border-radius:10px;display:flex;align-items:flex-end;padding:8px;color:#888;font-size:11px}
+.used{border:1.5px solid #ccc;border-radius:14px;padding:12px 14px;margin:10px 0;display:flex;gap:10px;align-items:center}
+.used .tx{flex:1}
+.used .nm{font-weight:700;font-size:15px}
+.used .sub{font-size:13px;color:#666;margin-top:2px}
+.used a{font-size:13px;text-decoration:underline;color:#333;white-space:nowrap}
+footer{padding:0 28px 28px;font-size:12px;color:#777}
+</style>
+</head>
+<body>
+
+<header class=&quot;top&quot;>
+  <h1>Wireframe Halaman Cerita Client Momento</h1>
+  <p>Blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi. Dua layar: daftar cerita (filter per produk) dan isi satu cerita. Contoh nama dan foto hanya contoh.</p>
+</header>
+<nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
+  <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Cerita</a>
+  <a href=&quot;#isi&quot; data-goto=&quot;isi&quot;><b>2</b>Satu Cerita</a>
+</nav>
+<div class=&quot;flow&quot; id=&quot;flow&quot;>
+
+<div class=&quot;col&quot; id=&quot;daftar&quot;>
+  <div class=&quot;flabel&quot;><span>1</span>Daftar cerita</div>
+  <div class=&quot;phone&quot;>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
+    <div class=&quot;scroll&quot;>
+      <h2>Cerita client</h2>
+      <p class=&quot;lead&quot;>Hasil kerja Momento dari pasangan-pasangan yang sudah memakai produk kami.</p>
+      <div class=&quot;chips&quot; id=&quot;filters&quot;>
+        <div class=&quot;chip on&quot; data-f=&quot;all&quot;>Semua</div><div class=&quot;chip&quot; data-f=&quot;ses&quot;>Seserahan</div><div class=&quot;chip&quot; data-f=&quot;mahar&quot;>Mahar</div><div class=&quot;chip&quot; data-f=&quot;und&quot;>Undangan</div><div class=&quot;chip&quot; data-f=&quot;paket&quot;>Paket</div>
+      </div>
+      <div id=&quot;cards&quot;>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;paket ses mahar und&quot;><div class=&quot;cover&quot;>foto sampul · Nadia &amp;amp; Raka</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Nadia &amp;amp; Raka</div><div class=&quot;sub&quot;>Juni 2027 · Paket Diamond</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Suisho 10 box</span><span class=&quot;ptag&quot;>Mahar Honoka 40x30</span><span class=&quot;ptag&quot;>Undangan Sapphire</span><span class=&quot;ptag&quot;>WCC + MC</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;ses&quot;><div class=&quot;cover&quot;>foto sampul · Putri &amp;amp; Fajar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Putri &amp;amp; Fajar</div><div class=&quot;sub&quot;>April 2027 · Sewa Seserahan</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Kagayaki 8 box</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;mahar&quot;><div class=&quot;cover&quot;>foto sampul · Sinta &amp;amp; Dimas</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sinta &amp;amp; Dimas</div><div class=&quot;sub&quot;>Mei 2027 · Frame Mahar</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Mahar Arisa 30x40</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;und&quot;><div class=&quot;cover&quot;>foto sampul · Laras &amp;amp; Bimo</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Laras &amp;amp; Bimo</div><div class=&quot;sub&quot;>Maret 2027 · Undangan Digital</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Undangan Emerald</span></div></div></div>
+      </div>
+    </div>
+    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;isi&quot;>Lihat satu cerita</div></div>
+  </div>
+  
+  <div class=&quot;notes&quot;>
+    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
+    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
+    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
+  </div>
+</div>
+
+<div class=&quot;col&quot; id=&quot;isi&quot;>
+  <div class=&quot;flabel&quot;><span>2</span>Satu cerita</div>
+  <div class=&quot;phone&quot;>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><span style=&quot;margin-left:auto;font-size:13px;color:#777&quot;>Cerita client</span></div>
+    <div class=&quot;scroll&quot;>
+      <div class=&quot;hero&quot;>foto sampul · Nadia &amp;amp; Raka, Juni 2027 (contoh)</div>
+      <h2>Nadia &amp;amp; Raka</h2>
+      <p class=&quot;lead&quot;>Juni 2027 · Paket Diamond</p>
+      <div class=&quot;story&quot;>
+        <p>Konsepnya sage dan putih, mengikuti tema seserahan Suisho 10 box yang dihias Momento. Undangan Sapphire memakai tema Essence dengan galeri foto prewedding.</p>
+        <p>Kesan client: &quot;Seserahannya rapi semua, undangan gampang dibagikan ke tamu. Terima kasih Momento.&quot; Nama lengkap dan alamat tidak ditampilkan.</p>
+      </div>
+      <div class=&quot;gal&quot;><div>galeri 1</div><div>galeri 2</div><div>galeri 3</div><div>galeri 4</div></div>
+      <h3 style=&quot;font-size:17px;margin:20px 0 4px&quot;>Produk yang dipakai</h3>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Seserahan Suisho 10 box</div><div class=&quot;sub&quot;>Sewa seserahan</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Frame Mahar Honoka 40x30</div><div class=&quot;sub&quot;>Frame mahar</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Undangan Digital Sapphire</div><div class=&quot;sub&quot;>Undangan digital</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>WCC Intimate + MC</div><div class=&quot;sub&quot;>Partner @ay.guideyou</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+    </div>
+    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;daftar&quot;>Pesan seperti mereka</div><a class=&quot;btn ghost&quot; href=&quot;#&quot; data-go=&quot;daftar&quot;>Kembali ke daftar cerita</a></div>
+  </div>
+  
+  <div class=&quot;notes&quot;>
+    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
+    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
+    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
+  </div>
+</div>
+
+</div>
+<footer>Wireframe low-fidelity · Momento · nama, foto, dan kutipan client hanya contoh. Cerita hanya tayang setelah client setuju.</footer>
+
+<script>
+const cols=[...document.querySelectorAll('.col')];
+const stp=document.getElementById('stepper');
+function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('#filters .chip');
+  if(f){[...document.querySelectorAll('#filters .chip')].forEach(x=>x.classList.toggle('on',x===f));const v=f.dataset.f;[...document.querySelectorAll('#cards .card')].forEach(c=>c.hidden=!(v==='all'||c.dataset.p.split(' ').includes(v)));return;}
+  const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}
+});
+</script>
+</body>
+</html>
+" style="height:1000px" loading="lazy" title="Wireframe Halaman Cerita Client Mobile"></iframe></div>
+<div class="frame" id="wf-cerita-desktop"><div class="bar"><span>Wireframe Halaman Cerita Client (Desktop)</span><a href="wf/cerita-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<iframe srcdoc="<!DOCTYPE html>
+<html lang=&quot;id&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<title>Momento · Wireframe Halaman Cerita Client | Desktop</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
+header.top{padding:20px 28px 6px}
+header.top h1{margin:0 0 4px;font-size:20px}
+header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
+.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
+.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
+.stepper a b{margin-right:4px}
+.stepper a.on{background:#333;color:#fff;border-color:#333}
+.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
+.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}
+.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
+.flabel{font-weight:700;font-size:14px}
+.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
+.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.notes{width:300px}
+.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}
+.note b{display:block;margin-bottom:2px}
+.nav{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
+.logo{font-weight:700;letter-spacing:2px;font-size:15px}
+.scroll{flex:1;overflow-y:auto;padding:16px}
+.foot{border-top:1px solid #e3e3e3;padding:12px 16px 16px;display:flex;flex-direction:column;gap:8px}
+h2{font-size:26px;margin:6px 0 6px}
+p.lead{font-size:15px;color:#666;margin:0 0 16px;line-height:1.5}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:10px;font:600 15px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
+.btn.pri{background:#333;color:#fff}
+.btn.ghost{border:none;background:none;color:#555;min-height:44px;font-weight:400;text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.chip{border:1.5px solid #aaa;border-radius:18px;padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer;background:#fff}
+.chip.on{background:#333;color:#fff;border-color:#333}
+.card{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px;cursor:pointer}
+.card .cover{height:150px;background:#e6e6e6;display:flex;align-items:flex-end;padding:10px;color:#777;font-size:12px}
+.card .bd{padding:12px 14px}
+.card .nm{font-weight:700;font-size:16px}
+.card .sub{font-size:13px;color:#666;margin-top:4px;line-height:1.45}
+.prodlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ptag{font-size:11px;border:1px solid #999;border-radius:12px;padding:4px 10px;color:#555}
+.hero{height:210px;background:#e6e6e6;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:#777;font-size:12px;margin-bottom:14px}
+.story{font-size:14px;line-height:1.65;color:#444}
+.story p{margin:0 0 12px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.gal div{aspect-ratio:4/3;background:#e6e6e6;border-radius:10px;display:flex;align-items:flex-end;padding:8px;color:#888;font-size:11px}
+.used{border:1.5px solid #ccc;border-radius:14px;padding:12px 14px;margin:10px 0;display:flex;gap:10px;align-items:center}
+.used .tx{flex:1}
+.used .nm{font-weight:700;font-size:15px}
+.used .sub{font-size:13px;color:#666;margin-top:2px}
+.used a{font-size:13px;text-decoration:underline;color:#333;white-space:nowrap}
+footer{padding:0 28px 28px;font-size:12px;color:#777}
+</style>
+<style>
+body{max-width:1440px;margin:auto}
+header.top{padding:24px 24px 8px}
+header.top h1{font-size:32px}
+header.top p{font-size:15.5px;max-width:1080px}
+.stepper{position:sticky;top:0;z-index:20;padding:12px 24px;gap:8px;flex-wrap:nowrap;overflow-x:auto;background:#f2f2f0}
+.stepper a{min-height:44px;display:inline-flex;align-items:center;font-size:13.5px;white-space:nowrap}
+.flow{display:block;padding:18px 24px 40px;overflow:visible}
+.col{width:100%;scroll-margin-top:112px}
+.col,.phone,.scroll{min-width:0}
+.phone{width:100%;height:auto;border-radius:14px}
+#daftar .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;align-items:start}
+#daftar .scroll>h2,#daftar .scroll>.lead,#daftar .scroll>.chips{grid-column:1/-1}
+#daftar #cards{display:contents}
+#daftar .card{margin:0}
+#isi .scroll{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:6px 28px;align-items:start}
+#isi .scroll>.hero{grid-column:1/-1;height:280px}
+#isi .scroll>h2,#isi .scroll>.lead{grid-column:1/-1}
+#isi .scroll>.story{grid-column:1}
+#isi .scroll>.gal{grid-column:1}
+#isi .scroll>h3,#isi .scroll>.used{grid-column:2}
+.notes{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.note{margin:0;font-size:13px}
+.scroll{overflow:visible;padding:24px 28px}
+.foot .btn{width:fit-content;max-width:100%;text-align:center}
+.foot{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px}
+.chip{min-height:44px;font-size:14px}
+h2{font-size:34px}
+p.lead{font-size:16px}
+.phone :is(.btn,.chip,.used a){min-height:44px}
+@media(max-width:760px){
+  #daftar .scroll,#isi .scroll{grid-template-columns:minmax(0,1fr)}
+  #isi .scroll>.story,#isi .scroll>.gal,#isi .scroll>h3,#isi .scroll>.used{grid-column:1}
+}
+</style>
+</head>
+<body>
+
+<header class=&quot;top&quot;>
+  <h1>Wireframe Halaman Cerita Client Momento (Desktop)</h1>
+  <p>Blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi. Dua layar: daftar cerita (filter per produk) dan isi satu cerita. Contoh nama dan foto hanya contoh.</p>
+</header>
+<nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
+  <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Cerita</a>
+  <a href=&quot;#isi&quot; data-goto=&quot;isi&quot;><b>2</b>Satu Cerita</a>
+</nav>
+<div class=&quot;flow&quot; id=&quot;flow&quot;>
+
+<div class=&quot;col&quot; id=&quot;daftar&quot;>
+  <div class=&quot;flabel&quot;><span>1</span>Daftar cerita</div>
+  <div class=&quot;phone&quot;>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
+    <div class=&quot;scroll&quot;>
+      <h2>Cerita client</h2>
+      <p class=&quot;lead&quot;>Hasil kerja Momento dari pasangan-pasangan yang sudah memakai produk kami.</p>
+      <div class=&quot;chips&quot; id=&quot;filters&quot;>
+        <div class=&quot;chip on&quot; data-f=&quot;all&quot;>Semua</div><div class=&quot;chip&quot; data-f=&quot;ses&quot;>Seserahan</div><div class=&quot;chip&quot; data-f=&quot;mahar&quot;>Mahar</div><div class=&quot;chip&quot; data-f=&quot;und&quot;>Undangan</div><div class=&quot;chip&quot; data-f=&quot;paket&quot;>Paket</div>
+      </div>
+      <div id=&quot;cards&quot;>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;paket ses mahar und&quot;><div class=&quot;cover&quot;>foto sampul · Nadia &amp;amp; Raka</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Nadia &amp;amp; Raka</div><div class=&quot;sub&quot;>Juni 2027 · Paket Diamond</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Suisho 10 box</span><span class=&quot;ptag&quot;>Mahar Honoka 40x30</span><span class=&quot;ptag&quot;>Undangan Sapphire</span><span class=&quot;ptag&quot;>WCC + MC</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;ses&quot;><div class=&quot;cover&quot;>foto sampul · Putri &amp;amp; Fajar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Putri &amp;amp; Fajar</div><div class=&quot;sub&quot;>April 2027 · Sewa Seserahan</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Kagayaki 8 box</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;mahar&quot;><div class=&quot;cover&quot;>foto sampul · Sinta &amp;amp; Dimas</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sinta &amp;amp; Dimas</div><div class=&quot;sub&quot;>Mei 2027 · Frame Mahar</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Mahar Arisa 30x40</span></div></div></div>
+        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;und&quot;><div class=&quot;cover&quot;>foto sampul · Laras &amp;amp; Bimo</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Laras &amp;amp; Bimo</div><div class=&quot;sub&quot;>Maret 2027 · Undangan Digital</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Undangan Emerald</span></div></div></div>
+      </div>
+    </div>
+    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;isi&quot;>Lihat satu cerita</div></div>
+  </div>
+  
+  <div class=&quot;notes&quot;>
+    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
+    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
+    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
+  </div>
+</div>
+
+<div class=&quot;col&quot; id=&quot;isi&quot;>
+  <div class=&quot;flabel&quot;><span>2</span>Satu cerita</div>
+  <div class=&quot;phone&quot;>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><span style=&quot;margin-left:auto;font-size:13px;color:#777&quot;>Cerita client</span></div>
+    <div class=&quot;scroll&quot;>
+      <div class=&quot;hero&quot;>foto sampul · Nadia &amp;amp; Raka, Juni 2027 (contoh)</div>
+      <h2>Nadia &amp;amp; Raka</h2>
+      <p class=&quot;lead&quot;>Juni 2027 · Paket Diamond</p>
+      <div class=&quot;story&quot;>
+        <p>Konsepnya sage dan putih, mengikuti tema seserahan Suisho 10 box yang dihias Momento. Undangan Sapphire memakai tema Essence dengan galeri foto prewedding.</p>
+        <p>Kesan client: &quot;Seserahannya rapi semua, undangan gampang dibagikan ke tamu. Terima kasih Momento.&quot; Nama lengkap dan alamat tidak ditampilkan.</p>
+      </div>
+      <div class=&quot;gal&quot;><div>galeri 1</div><div>galeri 2</div><div>galeri 3</div><div>galeri 4</div></div>
+      <h3 style=&quot;font-size:17px;margin:20px 0 4px&quot;>Produk yang dipakai</h3>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Seserahan Suisho 10 box</div><div class=&quot;sub&quot;>Sewa seserahan</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Frame Mahar Honoka 40x30</div><div class=&quot;sub&quot;>Frame mahar</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Undangan Digital Sapphire</div><div class=&quot;sub&quot;>Undangan digital</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>WCC Intimate + MC</div><div class=&quot;sub&quot;>Partner @ay.guideyou</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
+    </div>
+    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;daftar&quot;>Pesan seperti mereka</div><a class=&quot;btn ghost&quot; href=&quot;#&quot; data-go=&quot;daftar&quot;>Kembali ke daftar cerita</a></div>
+  </div>
+  
+  <div class=&quot;notes&quot;>
+    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
+    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
+    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
+  </div>
+</div>
+
+</div>
+<footer>Wireframe low-fidelity · Momento · nama, foto, dan kutipan client hanya contoh. Cerita hanya tayang setelah client setuju.</footer>
+
+<script>
+(() => {
+  const screens=[...document.querySelectorAll('.col')];
+  const picker=document.querySelector('#stepper');
+  function go(id,focus=true){const s=screens.find(x=>x.id===id);if(!s)return;for(const x of screens)x.hidden=x!==s;for(const a of picker.children){const on=a.dataset.goto===id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','step');}if(focus){const l=s.querySelector('.flabel');if(l){l.tabIndex=-1;l.focus({preventScroll:true});}window.scrollTo(0,0);if(location.hash!=='#'+id)history.pushState(null,'','#'+id);}}
+  window.goTo=go;
+  addEventListener('popstate',()=>go(location.hash.slice(1)||'daftar',false));
+  go(screens.some(x=>'#'+x.id===location.hash)?location.hash.slice(1):'daftar',false);
+})();
+</script>
+<style id=&quot;nt-compact&quot;>
+details.nt{margin:10px 0 4px;width:100%}
+details.nt>summary{cursor:pointer;display:inline-block;font:600 12px/1.2 system-ui,sans-serif;padding:6px 12px;border:1px solid #bbb;border-radius:999px;background:transparent;color:inherit;opacity:.85;list-style:none}
+details.nt>summary::-webkit-details-marker{display:none}
+details.nt>summary::after{content:none!important;display:none!important}
+html body details.nt>summary{display:inline-block!important;width:auto!important;margin:0 0 0!important;border-radius:999px!important}
+html body details.nt{border:0!important;background:none!important;padding:0!important}
+details.nt>summary::before{content:&quot;\25B8  &quot;}
+details.nt[open]>summary::before{content:&quot;\25BE  &quot;}
+details.nt[open]>summary{margin-bottom:8px}
+html body details.nt .notes{font-size:12.5px;line-height:1.45;margin-top:0}
+html body details.nt .note{font-size:12.5px;line-height:1.45;padding:7px 10px;margin-bottom:6px}
+html body details.nt .note b{margin-bottom:1px}
+html body details.nt .notes ol,html body details.nt .notes ul{margin:0;padding-left:18px}
+html body details.nt .notes li{margin-bottom:3px}
+</style>
+<script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
+</body>
+</html>
+" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Cerita Client Desktop"></iframe></div>
+
+
+<!-- QNA -->
+<h3 id="qna">5.4 Halaman FAQ</h3>
+<p>Halaman <code>momento.web.id/faq</code>. Bahasa ditulis untuk calon client (sapaan "kamu"), singkat, dan aturan lengkap tetap ditautkan ke S&amp;K supaya tidak ada dua versi aturan. Tanda <b>menunggu poin</b> berarti jawabannya menunggu keputusan di <a href="#rl-dec">8.2 Keputusan &amp; pertanyaan</a>.</p>
+
+<h3 class="st faq-sub" id="qna-susun">Susunan halaman</h3>
+<ol>
+  <li><b>Alur pemesanan per produk</b> (paling atas): tab Undangan, Frame Mahar, Seserahan, WCC/MC, Paket. Tiap tab menampilkan langkah dari pesan sampai selesai beserta perkiraan waktu prosesnya.</li>
+  <li><b>Kolom cari</b> dan filter kategori.</li>
+  <li><b>Daftar pertanyaan</b> per kelompok, bisa dibuka-tutup.</li>
+  <li><b>Tombol "Tanya admin via WhatsApp"</b> di bawah, plus link ke S&amp;K sewa seserahan (<a href="#snk">1.6</a>).</li>
+</ol>
+<p class="muted">Wireframe di <a href="#wf-qna">5.6</a>.</p>
+
+<h3 class="st faq-sub" id="qna-alur">Alur pemesanan &amp; perkiraan waktu</h3>
+<table>
+  <tr><th>Produk</th><th>Langkah</th><th>Perkiraan waktu</th></tr>
+  <tr><td>Undangan Digital</td><td>Template: (1) Pesan &amp; lunasi. (2) Isi data undangan, undangan langsung jadi. (3) Isi tamu &amp; sebar dari Client Page. Custom: (1) Pesan &amp; DP 50%. (2) Isi data. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Pelunasan, akses dibuka. (6) Isi tamu &amp; sebar. Di paket, akses setelah DP. Acara, undangan tetap aktif sesuai tipe.</td><td>Template <b>langsung jadi</b> setelah data dikirim. Custom <b>7 sampai 10 hari</b> setelah desain fix (fix paling lambat H-30). Add-on ilustrasi menyusul: AI 3 hari, Creator 7 hari. Masa aktif setelah acara: Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya.</td></tr>
+  <tr><td>Frame Mahar</td><td>(1) Pesan &amp; DP 50%. (2) Lengkapi data mahar. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Selesai, foto dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim (Pulau Jawa).</td><td>Isi data paling lambat H-45, desain fix paling lambat H-30. Pengerjaan <b>14 sampai 20 hari</b> setelah desain fix, menyesuaikan antrian. Pelunasan H-1 sebelum diambil/dikirim.</td></tr>
+  <tr><td>Sewa Seserahan</td><td>(1) Pesan &amp; DP 30%. (2) Lengkapi data &amp; daftar barang. (3) Antar barang ke workshop. (4) Cek barang bersama admin, client centang konfirmasi. (5) Dihias, foto hasil dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim. (8) Acara. (9) Box dikembalikan.</td><td>Data paling lambat H-3 sebelum barang diantar. Barang masuk <b>H-30 sampai H-14</b>, dihias 10 sampai 14 hari. Ambil H-2 atau H-1, kembali paling lambat H+2.</td></tr>
+  <tr><td>WCC / MC</td><td>(1) Pesan &amp; DP 50% di Momento. (2) Tim @ay.guideyou menghubungi client (brief, rundown, transport). (3) Pelunasan. (4) Hari acara.</td><td>Pelunasan H-7 acara.</td></tr>
+  <tr><td>Paket</td><td>(1) Pesan paket &amp; DP 50%. (2) Lengkapi data tiap produk. (3) Link undangan aktif setelah DP. (4) Mahar &amp; seserahan mengikuti alur masing-masing. (5) Pelunasan paket. (6) Acara.</td><td>Pelunasan H-1 sebelum barang paling awal diambil/dikirim.</td></tr>
+</table>
+<p class="muted">Ditampilkan juga "Kapan paling lambat pesan?": undangan template kapan saja (pakai ilustrasi H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 dari tanggal acara. Paket ikut produk paling lama di dalamnya.</p>
+
+<h3 class="st faq-sub" id="qna-daftar">Daftar pertanyaan &amp; jawaban</h3>
+<details class="acc"><summary>Pemesanan &amp; pembayaran</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Bagaimana cara pesan?</td><td>Pilih produk atau paket di halaman Pemesanan, isi data singkat, lalu bayar DP. Setelah DP masuk, tanggalmu terkunci dan kamu mendapat akses Client Page untuk memantau pesanan.</td></tr>
+  <tr><td>Bagaimana cek tanggalku masih tersedia?</td><td>Pilih tanggal acara di halaman Pemesanan atau Estimasi Harga. Tipe box seserahan dan ringbox yang sudah penuh di tanggal itu otomatis tidak bisa dipilih.</td></tr>
+  <tr><td>Berapa DP-nya?</td><td>Sewa seserahan 30%. Undangan custom, frame mahar, WCC/MC, dan paket 50%. Undangan template dibayar lunas langsung. Nominal DP dibulatkan ke kelipatan Rp50.000.</td></tr>
+  <tr><td>Kapan harus pelunasan?</td><td>Seserahan dan mahar paling lambat H-1 sebelum diambil atau dikirim. Undangan sebelum link undangan diberikan. WCC/MC H-7 acara. Paket H-1 sebelum barang yang paling awal diambil atau dikirim.</td></tr>
+  <tr><td>Bayarnya lewat apa?</td><td>Transfer ke rekening Bank Jago Momento sesuai nominal yang tertera (sudah termasuk kode unik 3 digit), lalu upload bukti transfer. Pembayaran dikonfirmasi admin paling lambat 1x24 jam, lalu link pesananmu dikirim lewat WhatsApp. Kalau dalam 6 jam belum transfer, pesanan batal otomatis dan tanggalnya dibuka lagi.</td></tr>
+  <tr><td>Bisa gabung paket dengan produk satuan?</td><td>Bisa dalam satu pesanan. Produk tambahan memakai harga satuan normal.</td></tr>
+  <tr><td>Kalau batal, uangnya kembali?</td><td>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</td></tr>
+  <tr><td>Bisa ganti tanggal acara?</td><td><b>Diundur:</b> undangan dan seserahan gratis (seserahan selama tipe box pilihanmu masih tersedia; kalau penuh, kamu bisa pilih tipe lain). <b>Dimajukan:</b> gratis selama waktunya masih cukup. Kalau harus dikebut, ada biaya kilat: undangan custom Rp50.000 (sisa kurang dari 45 hari), frame mahar Rp150.000 (sisa 30 sampai 59 hari). <b>Frame mahar</b> juga kena biaya ganti tulisan tanggal: gratis sebelum desain fix, Rp50.000 setelah fix, dan menyesuaikan kalau sudah diproduksi. <b>WCC/MC:</b> mengikuti kebijakan @ay.guideyou. Rincian di <a href="#ganti">1.6</a>.</td></tr>
+</table></div></details>
+<details class="acc"><summary>Paket bundling</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Apa bedanya Engagement, Gold, Platinum, Diamond?</td><td>Tabel ringkas isi tiap paket (diambil otomatis dari data harga <a href="#paket">1.2</a>) + tombol ke Harga.</td></tr>
+  <tr><td>Isi paket bisa di-upgrade?</td><td>Bisa, misalnya ganti tipe box seserahan atau ukuran frame mahar. Kamu cukup membayar selisihnya.</td></tr>
+  <tr><td>Kalau tipe box standar penuh di tanggalku?</td><td>Kamu tetap bisa ambil paket, dengan naik ke tipe box premium yang tersedia. Selisih harganya dipotong 50%.</td></tr>
+</table></div></details>
+<details class="acc"><summary>Sewa seserahan</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Kapan box seserahan diambil dan dikembalikan?</td><td>Box bisa diambil atau dikirim paling cepat 2 hari sebelum acara, dan dikembalikan paling lambat 2 hari setelah acara. Contoh acara Sabtu 20 Juni: ambil paling cepat Kamis 18 Juni, kembalikan paling lambat Senin 22 Juni. Lewat dari itu kena Rp50.000 per hari.</td></tr>
+  <tr><td>Kapan barang seserahan harus sampai ke Momento?</td><td>Antara 30 sampai 14 hari sebelum acara (H-30 sampai H-14), diantar sendiri atau lewat kurir yang kamu pesan. Alamat workshop dan Google Maps ada di Client Page.</td></tr>
+  <tr><td>Kalau ada barang susulan?</td><td>Paling lambat 3 hari sebelum box diambil. Lewat dari itu dikenakan Rp50.000 per sekali pengantaran.</td></tr>
+  <tr><td>Kalau telat mengembalikan box?</td><td>Denda Rp50.000 per hari keterlambatan.</td></tr>
+  <tr><td>Kalau barangku rusak saat dihias?</td><td>Momento mengganti 100% sesuai harga barang saat ini. Barang yang tidak tercatat di daftar tidak ditanggung, jadi pastikan semua barang masuk daftar.</td></tr>
+  <tr><td>Seserahan bisa dikirim?</td><td>Bisa. Pengiriman bisa diatur admin lewat Lalamove/GoSend (ongkir ditambahkan ke tagihan pelunasan), atau kamu pesan kurir sendiri, sesuai kesepakatan dengan admin.</td></tr>
+  <tr><td>Minimal berapa box?</td><td>Sewa satuan minimal 3 box.</td></tr>
+</table></div></details>
+<details class="acc"><summary>Frame mahar</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Berapa lama pengerjaannya?</td><td>14 sampai 20 hari setelah desain fix, menyesuaikan antrian. Desain perlu fix paling lambat 30 hari sebelum acara.</td></tr>
+  <tr><td>Bisa lihat desain dulu? Revisinya berapa kali?</td><td>Bisa. Desain dikirim dulu untuk kamu cek, dan revisi bebas tanpa batas selama desain belum fix. Perubahan setelah desain fix dikenakan biaya sesuai yang diinfokan admin sebelumnya.</td></tr>
+  <tr><td>Mahar bisa dikirim ke luar kota?</td><td>Bisa ke seluruh Pulau Jawa lewat Paxel/GoSend/GrabSend sesuai pilihanmu. Pengiriman ke luar Pulau Jawa belum tersedia. Mahar juga bisa diambil di workshop.</td></tr>
+</table></div></details>
+<details class="acc"><summary>Undangan digital</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Apa bedanya Amethyst, Emerald, Sapphire?</td><td>Tabel fitur dan bentuk link (diambil otomatis dari data harga <a href="#satuan">1.1</a>).</td></tr>
+  <tr><td>Undanganku aktif sampai kapan?</td><td>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara selesai. Amethyst dan Emerald bisa ditambah add-on Masa aktif selamanya.</td></tr>
+  <tr><td>Berapa lama sampai undangan jadi? Revisinya berapa kali?</td><td>Undangan template langsung jadi begitu kamu mengirim data undangan (setelah pembayaran dikonfirmasi admin). Undangan custom 7 sampai 10 hari setelah desain fix, dan desain perlu fix paling lambat 30 hari sebelum acara. Ilustrasi menyusul 3 hari (AI) atau 7 hari (Creator) setelah foto lengkap, undanganmu tetap bisa dipakai sambil menunggu. Revisi tulisan atau perbaikan error dari pihak Momento gratis kapan saja sampai acara. Perubahan desain (elemen, warna, susunan bagian undangan) setelah desain fix dikenakan biaya.</td></tr>
+  <tr><td>Link per tamu itu apa? Bagaimana cara kirimnya?</td><td>Tiap tamu punya link sendiri yang menampilkan namanya. Kamu bisa kirim langsung dari Client Page lewat WhatsApp atau salin linknya. Jumlah tamu tidak dibatasi.</td></tr>
+  <tr><td>Kenapa link Sapphire berubah setelah 1 tahun?</td><td>Link <code>nama.momento.web.id</code> aktif 1 tahun sejak tanggal acara, lalu pindah ke <code>momento.web.id/nama</code>. Link lama otomatis diarahkan ke alamat baru, jadi tetap bisa dibuka.</td></tr>
+</table></div></details>
+<details class="acc"><summary>Client Page &amp; lainnya</summary><div class="accb">
+<table>
+  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
+  <tr><td>Bagaimana cara cek progres pesanan?</td><td>Masuk di <code>momento.web.id/client</code> pakai akun Google yang kamu pakai saat pesan. Link di WhatsApp dari Momento juga langsung membawamu ke sana. Ganti akun Google? Kabari admin, nanti kami pindahkan pesananmu.</td></tr>
+  <tr><td>Boleh coba undangan dulu sebelum pesan?</td><td>Boleh. Masuk dengan akun Google, lalu isi data undangan untuk melihat temanya. Hasil coba bertanda "Contoh" dan belum bisa dibagikan. Kalau jadi pesan, datanya ikut terbawa.</td></tr>
+  <tr><td>WCC/MC itu dari Momento?</td><td>Dari partner kami @ay.guideyou. Kamu pesan dan bayar lewat Momento, lalu setelah DP tim partner menghubungimu langsung.</td></tr>
+</table></div></details>
+
+<h3 class="st faq-sub" id="qna-dev">Notes for developer</h3>
+<div class="note dev"><b>Notes for developer</b><ul>
+  <li>Angka di jawaban (persen DP, denda, masa aktif, harga paket) diambil dari pengaturan harga di admin, bukan ditulis manual, supaya tidak beda dengan Harga.</li>
+  <li>Pertanyaan dan jawaban bisa ditambah, diubah, diurutkan, dan disembunyikan dari admin, tab Konten landing page → FAQ.</li>
+  <li>Isi alur pemesanan (<a href="#qna-alur">Alur pemesanan</a>) juga bisa diubah dari admin, terutama perkiraan waktu proses.</li>
+  <li>Tombol WA membuka chat admin dengan pesan awal "Halo Momento, saya mau tanya soal ...".</li>
+  <li>FAQ ditandai sebagai FAQ untuk mesin pencari supaya pertanyaan bisa muncul langsung di hasil Google.</li>
+</ul></div>
+
+<h3 id="wf-qna" class="st">Wireframe FAQ</h3>
+<p>Tampilan HP halaman FAQ: alur pemesanan per produk di paling atas (tab produk bisa diklik), lalu daftar pertanyaan yang bisa dibuka-tutup. Isi lengkap di <a href="#qna">bagian 3.6</a>.</p>
+<div class="frame"><div class="bar"><span>Wireframe FAQ (Mobile)</span><a href="wf/qna.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<iframe srcdoc="<!DOCTYPE html>
+<html lang=&quot;id&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<title>Momento · Wireframe FAQ</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: &quot;Segoe UI&quot;, Arial, sans-serif; background: #f2f2f0; color: #333; }
+header.top { padding: 20px 28px 6px; }
+header.top h1 { margin: 0 0 4px; font-size: 20px; }
+header.top p { margin: 0; color: #666; font-size: 13px; max-width: 1000px; line-height: 1.5; }
+.flow { display: flex; gap: 28px; padding: 20px 28px 40px; overflow-x: auto; align-items: flex-start; }
+.col { flex: 0 0 380px; }
+.col.wide { flex: 0 0 360px; }
+.flabel { font-weight: 700; font-size: 14px; margin-bottom: 8px; }
+.flabel span { display: inline-block; background: #333; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 12px; margin-right: 6px; }
+.phone { background: #fff; border: 2px solid #444; border-radius: 26px; padding: 14px 14px 18px; min-height: 720px; }
+.phone .bar { height: 6px; width: 80px; background: #ccc; border-radius: 4px; margin: 0 auto 12px; }
+.nav { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #777; border-bottom: 1px solid #e3e3e3; padding-bottom: 8px; margin-bottom: 10px; }
+.logo { font-weight: 700; color: #333; letter-spacing: 1px; }
+h3 { font-size: 18px; margin: 6px 0 4px; }
+h4 { font-size: 14px; margin: 14px 0 6px; }
+.muted { color: #888; font-size: 12px; }
+.search { border: 1px solid #bbb; border-radius: 18px; padding: 8px 12px; font-size: 13px; color: #999; margin: 10px 0; }
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.tabs button { flex: 0 0 auto; font: inherit; font-size: 12px; border: 1px solid #aaa; background: #fff; border-radius: 14px; padding: 5px 11px; cursor: pointer; color: #333; }
+.tabs button.on { background: #333; color: #fff; border-color: #333; }
+.steps { list-style: none; margin: 10px 0 0; padding: 0; border-left: 2px solid #ccc; }
+.steps li { position: relative; padding: 0 0 10px 16px; font-size: 13px; line-height: 1.4; }
+.steps li::before { content: &quot;&quot;; position: absolute; left: -7px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #333; }
+.steps li b { display: block; }
+.steps .t { display: inline-block; font-size: 11px; background: #eee; border-radius: 8px; padding: 1px 7px; margin-top: 2px; }
+.hint { font-size: 12px; background: #f6f6f3; border: 1px dashed #bbb; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
+.cat { font-size: 12px; font-weight: 700; color: #555; margin: 14px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
+details { border: 1px solid #ccc; border-radius: 8px; margin: 6px 0; background: #fff; }
+summary { cursor: pointer; padding: 9px 10px; font-size: 13px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 8px; }
+summary::after { content: &quot;+&quot;; color: #777; }
+details[open] summary::after { content: &quot;−&quot;; }
+details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #444; }
+.tbd { display: inline-block; font-size: 10px; border: 1px dashed #999; border-radius: 6px; padding: 0 5px; color: #777; margin-left: 4px; font-weight: 400; }
+.cta { display: block; text-align: center; background: #333; color: #fff; border-radius: 10px; padding: 11px; font-size: 13px; margin-top: 14px; text-decoration: none; }
+.note { background: #fff; border: 1px solid #ccc; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.5; }
+.note ul { margin: 6px 0 0; padding-left: 18px; }
+.note li { margin-bottom: 6px; }
+@media (max-width: 1240px) {
+  .flow { flex-wrap: wrap; gap: 16px; padding: 20px 16px 40px; }
+  .col { flex: 1 1 340px; min-width: 0; }
+  .col.wide { flex: 1 1 240px; }
+}
+</style>
+<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
+<style id=&quot;v126-teks&quot;>
+/* v1.26: teks penjelasan di luar layar HP dibesarkan */
+html body header.top h1{font-size:24px}
+html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
+html body .stepper a{font-size:14px;padding:7px 14px}
+html body .flabel{font-size:16.5px}
+html body .flabel span{font-size:13px;min-width:24px;height:24px;line-height:24px}
+html body .notes{font-size:15px;line-height:1.6}
+html body .note{font-size:15px;line-height:1.6;padding:12px 14px}
+html body .note b{font-size:15.5px}
+html body .pair>.notes{width:360px}
+html body #pl .note,html body #fm .notes{font-size:15px;line-height:1.6}
+html body #pl .note{padding:12px 14px}
+html body #fm .notes{padding:12px 14px}
+html body #fm .label,html body .label{font-size:16.5px}
+html body footer{font-size:14px;line-height:1.6}
+</style></head>
+<body>
+<header class=&quot;top&quot;>
+<h1>Wireframe Halaman FAQ · momento.web.id/faq</h1>
+<p>Tampilan HP (paling banyak dipakai calon client). Layar 1: alur pemesanan per produk di paling atas, tab produk bisa diklik. Layar 2: daftar pertanyaan per kelompok, bisa dibuka-tutup.</p>
+</header>
+<div class=&quot;flow&quot;>
+
+<div class=&quot;col&quot;>
+<div class=&quot;flabel&quot;><span>1</span>Alur pemesanan per produk</div>
+<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
+<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>Pricelist · Pesan · FAQ ☰</span></div>
+<h3>FAQ Momento</h3>
+<div class=&quot;muted&quot;>Mulai dari pesan sampai selesai, plus jawaban pertanyaan yang paling sering ditanyakan.</div>
+<div class=&quot;search&quot;>🔍 Cari pertanyaan, misal &quot;DP&quot; atau &quot;ganti tanggal&quot;</div>
+<h4>Alur pemesanan</h4>
+<div class=&quot;tabs&quot; id=&quot;tabs&quot;>
+<button type=&quot;button&quot; class=&quot;on&quot; data-p=&quot;und&quot;>Undangan</button><button type=&quot;button&quot; data-p=&quot;mah&quot;>Frame Mahar</button><button type=&quot;button&quot; data-p=&quot;ses&quot;>Seserahan</button><button type=&quot;button&quot; data-p=&quot;wcc&quot;>WCC/MC</button><button type=&quot;button&quot; data-p=&quot;pak&quot;>Paket</button>
+</div>
+
+<div data-pane=&quot;und&quot;>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
+<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
+<li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
+<li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
+<li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
+<li><b>Acara</b>Undangan tetap aktif 3 bulan (Amethyst), 1 tahun (Emerald), atau selamanya (Sapphire) setelah acara.</li>
+</ol>
+</div>
+<div data-pane=&quot;mah&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data mahar</b>Nama, tanggal, isi mahar, pilihan frame.</li>
+<li><b>Desain dikirim untuk dicek</b>Revisi tanpa batas sampai desain fix.</li>
+<li><b>Frame dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>14 sampai 20 hari setelah desain fix</span></li>
+<li><b>Mahar selesai, foto dikirim</b></li>
+<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
+<li><b>Diambil di workshop atau dikirim</b>Pengiriman se-Pulau Jawa.</li>
+</ol>
+</div>
+<div data-pane=&quot;ses&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 30%</b>Tipe box yang penuh di tanggalmu tidak bisa dipilih.<span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data &amp;amp; daftar barang</b>Tulis semua barang per box.<span class=&quot;t&quot;>H-3 sebelum barang diantar</span></li>
+<li><b>Antar barang ke workshop</b><span class=&quot;t&quot;>H-30 sampai H-14</span></li>
+<li><b>Cek barang bersama admin</b>Kamu centang &quot;Daftar ini sesuai&quot; di Client Page.</li>
+<li><b>Seserahan dihias, foto hasil dikirim</b><span class=&quot;t&quot;>10 sampai 14 hari, selesai paling lambat H-3</span></li>
+<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
+<li><b>Ambil atau dikirim</b><span class=&quot;t&quot;>H-2 atau H-1</span></li>
+<li><b>Acara, lalu box dikembalikan</b><span class=&quot;t&quot;>paling lambat H+2</span></li>
+</ol>
+<div class=&quot;hint&quot;>Contoh acara Sabtu 20 Jun: ambil paling cepat Kamis 18 Jun, kembalikan paling lambat Senin 22 Jun.</div>
+</div>
+<div data-pane=&quot;wcc&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 50% di Momento</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Tim @ay.guideyou menghubungimu</b>Brief, rundown, dan transport dibahas langsung.</li>
+<li><b>Pelunasan</b><span class=&quot;t&quot;>H-7 acara</span></li>
+<li><b>Hari acara</b>Hasil dan progres langsung dari tim partner.</li>
+</ol>
+</div>
+<div data-pane=&quot;pak&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan paket &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data tiap produk di paket</b></li>
+<li><b>Link undangan aktif setelah DP</b>Tidak perlu menunggu lunas.</li>
+<li><b>Mahar &amp;amp; seserahan berjalan seperti alur masing-masing</b></li>
+<li><b>Pelunasan paket</b><span class=&quot;t&quot;>H-1 sebelum barang paling awal diambil/dikirim</span></li>
+<li><b>Acara</b></li>
+</ol>
+</div>
+<div class=&quot;hint&quot;>Kapan paling lambat pesan? Undangan template kapan saja (kalau pakai add-on ilustrasi, Add Yours Instagram, atau Custom domain: H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 sebelum acara.</div>
+</div>
+</div>
+
+<div class=&quot;col&quot;>
+<div class=&quot;flabel&quot;><span>2</span>Daftar pertanyaan</div>
+<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
+<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>FAQ ☰</span></div>
+<div class=&quot;tabs&quot;><button type=&quot;button&quot; class=&quot;on&quot;>Semua</button><button type=&quot;button&quot;>Bayar</button><button type=&quot;button&quot;>Paket</button><button type=&quot;button&quot;>Seserahan</button><button type=&quot;button&quot;>Mahar</button><button type=&quot;button&quot;>Undangan</button></div>
+
+<div class=&quot;cat&quot;>Pemesanan &amp;amp; pembayaran</div>
+<details open><summary>Berapa DP-nya?</summary><div class=&quot;a&quot;>Sewa seserahan 30%. Undangan digital, frame mahar, WCC/MC, dan paket 50%. Nominal DP dibulatkan ke kelipatan Rp50.000.</div></details>
+<details><summary>Bayarnya lewat apa?</summary><div class=&quot;a&quot;>Transfer ke rekening Bank Jago Momento sesuai nominal (sudah termasuk kode unik 3 digit), lalu upload bukti. Dikonfirmasi admin maks. 1x24 jam.</div></details>
+<details><summary>Bisa ganti tanggal acara?</summary><div class=&quot;a&quot;>Diundur: undangan &amp;amp; seserahan gratis. Dimajukan: gratis selama waktunya cukup, kalau harus dikebut ada biaya kilat (undangan custom Rp50.000, mahar Rp150.000). Mahar juga kena biaya ganti tulisan tanggal setelah desain fix. WCC/MC: mengikuti kebijakan @ay.guideyou.</div></details>
+<details><summary>Kalau batal, uangnya kembali?</summary><div class=&quot;a&quot;>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</div></details>
+
+<div class=&quot;cat&quot;>Sewa seserahan</div>
+<details><summary>Kapan box diambil dan dikembalikan?</summary><div class=&quot;a&quot;>Paling cepat diambil 2 hari sebelum acara, paling lambat dikembalikan 2 hari setelah acara. Lewat dari itu kena Rp50.000 per hari.</div></details>
+<details><summary>Kalau barangku rusak saat dihias?</summary><div class=&quot;a&quot;>Diganti 100% sesuai harga barang saat ini. Barang di luar daftar tidak ditanggung.</div></details>
+
+<div class=&quot;cat&quot;>Frame mahar</div>
+<details><summary>Berapa lama pengerjaannya?</summary><div class=&quot;a&quot;>14 sampai 20 hari setelah desain fix, menyesuaikan antrian.</div></details>
+
+<div class=&quot;cat&quot;>Undangan digital</div>
+<details><summary>Undanganku aktif sampai kapan?</summary><div class=&quot;a&quot;>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara.</div></details>
+
+<div class=&quot;cat&quot;>Client Page</div>
+<details><summary>Bagaimana cek progres pesanan?</summary><div class=&quot;a&quot;>Masuk di momento.web.id/client pakai akun Google yang kamu pakai saat pesan. Link di WA dari Momento juga membawamu ke sana.</div></details>
+
+<a class=&quot;cta&quot; href=&quot;#&quot;>Masih bingung? Tanya admin via WhatsApp</a>
+<div class=&quot;muted&quot; style=&quot;text-align:center;margin-top:8px&quot;>Aturan lengkap: S&amp;amp;K sewa seserahan</div>
+</div>
+</div>
+
+<div class=&quot;col wide&quot;>
+<div class=&quot;flabel&quot;><span>i</span>Catatan</div>
+<div class=&quot;note&quot;>
+<ul>
+<li><b>Urutan:</b> alur pemesanan di paling atas, baru daftar pertanyaan (permintaan Vira 18 Des).</li>
+<li><b>Tab produk</b> mengganti isi alur tanpa pindah halaman. Waktu proses tampil sebagai label abu.</li>
+<li><b>Pertanyaan</b> dikelompokkan, bisa dicari, dan filter kategori di atas. Wireframe hanya menampilkan sebagian; daftar lengkap ada di bagian 3.6.</li>
+<li><b>Angka</b> seperti DP, denda, dan masa aktif diambil dari pengaturan harga di admin, supaya tidak beda dengan Pricelist.</li>
+<li><b>Isi teks</b> diubah lewat admin, tab Konten landing page → FAQ.</li>
+<li><b>Tombol WA</b> membuka chat admin dengan pesan &quot;Halo Momento, saya mau tanya soal ...&quot;.</li>
+</ul>
+</div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('#tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttribute('data-pane')!==b.getAttribute('data-p')});
+});});
+</script>
+
+</body>
+</html>
+" style="height:900px" loading="lazy" title="FAQ"></iframe></div>
+<div class="frame" id="wf-faq-desktop"><div class="bar"><span>Wireframe FAQ (Desktop)</span><a href="wf/qna-desktop.html?v=160d" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<iframe srcdoc="<!DOCTYPE html>
+<html lang=&quot;id&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
+<title>Momento · Wireframe FAQ | Desktop</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: &quot;Segoe UI&quot;, Arial, sans-serif; background: #f2f2f0; color: #333; }
+header.top { padding: 20px 28px 6px; }
+header.top h1 { margin: 0 0 4px; font-size: 20px; }
+header.top p { margin: 0; color: #666; font-size: 13px; max-width: 1000px; line-height: 1.5; }
+.flow { display: flex; gap: 28px; padding: 20px 28px 40px; overflow-x: auto; align-items: flex-start; }
+.col { flex: 0 0 380px; }
+.col.wide { flex: 0 0 360px; }
+.flabel { font-weight: 700; font-size: 14px; margin-bottom: 8px; }
+.flabel span { display: inline-block; background: #333; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 12px; margin-right: 6px; }
+.phone { background: #fff; border: 2px solid #444; border-radius: 26px; padding: 14px 14px 18px; min-height: 720px; }
+.phone .bar { height: 6px; width: 80px; background: #ccc; border-radius: 4px; margin: 0 auto 12px; }
+.nav { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #777; border-bottom: 1px solid #e3e3e3; padding-bottom: 8px; margin-bottom: 10px; }
+.logo { font-weight: 700; color: #333; letter-spacing: 1px; }
+h3 { font-size: 18px; margin: 6px 0 4px; }
+h4 { font-size: 14px; margin: 14px 0 6px; }
+.muted { color: #888; font-size: 12px; }
+.search { border: 1px solid #bbb; border-radius: 18px; padding: 8px 12px; font-size: 13px; color: #999; margin: 10px 0; }
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.tabs button { flex: 0 0 auto; font: inherit; font-size: 12px; border: 1px solid #aaa; background: #fff; border-radius: 14px; padding: 5px 11px; cursor: pointer; color: #333; }
+.tabs button.on { background: #333; color: #fff; border-color: #333; }
+.steps { list-style: none; margin: 10px 0 0; padding: 0; border-left: 2px solid #ccc; }
+.steps li { position: relative; padding: 0 0 10px 16px; font-size: 13px; line-height: 1.4; }
+.steps li::before { content: &quot;&quot;; position: absolute; left: -7px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #333; }
+.steps li b { display: block; }
+.steps .t { display: inline-block; font-size: 11px; background: #eee; border-radius: 8px; padding: 1px 7px; margin-top: 2px; }
+.hint { font-size: 12px; background: #f6f6f3; border: 1px dashed #bbb; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
+.cat { font-size: 12px; font-weight: 700; color: #555; margin: 14px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
+details { border: 1px solid #ccc; border-radius: 8px; margin: 6px 0; background: #fff; }
+summary { cursor: pointer; padding: 9px 10px; font-size: 13px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 8px; }
+summary::after { content: &quot;+&quot;; color: #777; }
+details[open] summary::after { content: &quot;−&quot;; }
+details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #444; }
+.tbd { display: inline-block; font-size: 10px; border: 1px dashed #999; border-radius: 6px; padding: 0 5px; color: #777; margin-left: 4px; font-weight: 400; }
+.cta { display: block; text-align: center; background: #333; color: #fff; border-radius: 10px; padding: 11px; font-size: 13px; margin-top: 14px; text-decoration: none; }
+.note { background: #fff; border: 1px solid #ccc; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.5; }
+.note ul { margin: 6px 0 0; padding-left: 18px; }
+.note li { margin-bottom: 6px; }
+@media (max-width: 1240px) {
+  .flow { flex-wrap: wrap; gap: 16px; padding: 20px 16px 40px; }
+  .col { flex: 1 1 340px; min-width: 0; }
+  .col.wide { flex: 1 1 240px; }
+}
+</style>
+<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
+<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
+<style id=&quot;v126-teks&quot;>
+/* v1.26: teks penjelasan di luar layar HP dibesarkan */
+html body header.top h1{font-size:24px}
+html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
+html body .stepper a{font-size:14px;padding:7px 14px}
+html body .flabel{font-size:16.5px}
+html body .flabel span{font-size:13px;min-width:24px;height:24px;line-height:24px}
+html body .notes{font-size:15px;line-height:1.6}
+html body .note{font-size:15px;line-height:1.6;padding:12px 14px}
+html body .note b{font-size:15.5px}
+html body .pair>.notes{width:360px}
+html body #pl .note,html body #fm .notes{font-size:15px;line-height:1.6}
+html body #pl .note{padding:12px 14px}
+html body #fm .notes{padding:12px 14px}
+html body #fm .label,html body .label{font-size:16.5px}
+html body footer{font-size:14px;line-height:1.6}
+</style><style>/* ponytail: this prototype reuses the mobile FAQ copy, not production data. */
+body{max-width:1440px;margin:auto}
+body .flow{display:grid;gap:24px;padding:18px clamp(12px,3vw,40px) 32px;overflow:visible}
+.flow>.col{min-width:0}
+.phone{border-radius:14px;min-height:0;padding:clamp(12px,3vw,32px)}
+.phone>.bar{display:none}
+.phone>.nav{min-height:48px;font-size:14px}
+.phone h3{font-size:32px;margin:12px 0 4px}
+.phone h4{font-size:22px;margin:18px 0 8px}
+.phone .muted{font-size:15px;color:#555;line-height:1.55}
+.phone .tabs{gap:8px;flex-wrap:wrap;overflow:visible}
+.phone .tabs button,.search input,.cta,.phone summary{min-height:44px;font-size:15px}
+.phone .tabs button{padding:8px 14px}
+.steps{list-style:decimal inside;border:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}
+.steps li{border:1px solid #ccc;border-radius:10px;background:#fafaf9;padding:12px;font-size:15px;overflow-wrap:anywhere}
+.steps li::before{display:none}
+.steps li::marker{font-weight:700}
+.steps li b{display:inline;margin-left:4px}.steps li b::after{content:' '}
+.steps .t{display:table;font-size:12px;margin-top:6px}
+.phone>.hint,[data-pane] .hint{margin-top:14px;font-size:14px;line-height:1.5}
+.faq-layout{display:grid;grid-template-columns:192px minmax(0,1fr);gap:24px;margin-top:16px;align-items:start}
+.faq-sidebar{display:grid;gap:8px}
+.faq-sidebar .tabs{display:grid}
+.faq-sidebar button{text-align:left;border-radius:8px}
+.search{border:0;padding:0!important;margin:12px 0;color:#333;display:grid;gap:5px;font-weight:600}
+.search input{width:100%;padding:8px 12px;border:1px solid #777;border-radius:8px;font:inherit;font-size:15px}
+.phone summary{padding:10px 12px;align-items:center}
+.phone details .a{font-size:15px;padding:0 12px 12px}
+.faq-group .cat{color:#555}
+.cta{width:fit-content;max-width:100%;margin:14px auto 0;padding-inline:18px;display:flex;align-items:center;justify-content:center}
+.faq-help .muted{text-align:left!important}
+:focus-visible{outline:2px solid #333;outline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:680px){.faq-layout{grid-template-columns:1fr;gap:10px}.faq-sidebar .tabs{display:flex}.phone h3{font-size:28px}}
+</style></head>
+<body>
+<header class=&quot;top&quot;>
+<h1>Wireframe Halaman FAQ · momento.web.id/faq | Desktop</h1>
+<p>Versi desktop. Alur pemesanan per produk tetap di atas, dilanjutkan daftar pertanyaan dengan filter kategori dan pencarian.</p>
+</header>
+<div class=&quot;flow&quot;>
+
+<div class=&quot;col&quot;>
+<div class=&quot;flabel&quot;><span>1</span>Alur pemesanan per produk</div>
+<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
+<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>Pricelist · Pesan · FAQ ☰</span></div>
+<h3>FAQ Momento</h3>
+<div class=&quot;muted&quot;>Mulai dari pesan sampai selesai, plus jawaban pertanyaan yang paling sering ditanyakan.</div>
+<div class=&quot;search&quot;>🔍 Cari pertanyaan, misal &quot;DP&quot; atau &quot;ganti tanggal&quot;</div>
+<h4>Alur pemesanan</h4>
+<div class=&quot;tabs&quot; id=&quot;tabs&quot;>
+<button type=&quot;button&quot; class=&quot;on&quot; data-p=&quot;und&quot;>Undangan</button><button type=&quot;button&quot; data-p=&quot;mah&quot;>Frame Mahar</button><button type=&quot;button&quot; data-p=&quot;ses&quot;>Seserahan</button><button type=&quot;button&quot; data-p=&quot;wcc&quot;>WCC/MC</button><button type=&quot;button&quot; data-p=&quot;pak&quot;>Paket</button>
+</div>
+
+<div data-pane=&quot;und&quot;>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
+<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
+<li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
+<li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
+<li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
+<li><b>Acara</b>Undangan tetap aktif 3 bulan (Amethyst), 1 tahun (Emerald), atau selamanya (Sapphire) setelah acara.</li>
+</ol>
+</div>
+<div data-pane=&quot;mah&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data mahar</b>Nama, tanggal, isi mahar, pilihan frame.</li>
+<li><b>Desain dikirim untuk dicek</b>Revisi tanpa batas sampai desain fix.</li>
+<li><b>Frame dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>14 sampai 20 hari setelah desain fix</span></li>
+<li><b>Mahar selesai, foto dikirim</b></li>
+<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
+<li><b>Diambil di workshop atau dikirim</b>Pengiriman se-Pulau Jawa.</li>
+</ol>
+</div>
+<div data-pane=&quot;ses&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 30%</b>Tipe box yang penuh di tanggalmu tidak bisa dipilih.<span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data &amp;amp; daftar barang</b>Tulis semua barang per box.<span class=&quot;t&quot;>H-3 sebelum barang diantar</span></li>
+<li><b>Antar barang ke workshop</b><span class=&quot;t&quot;>H-30 sampai H-14</span></li>
+<li><b>Cek barang bersama admin</b>Kamu centang &quot;Daftar ini sesuai&quot; di Client Page.</li>
+<li><b>Seserahan dihias, foto hasil dikirim</b><span class=&quot;t&quot;>10 sampai 14 hari, selesai paling lambat H-3</span></li>
+<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
+<li><b>Ambil atau dikirim</b><span class=&quot;t&quot;>H-2 atau H-1</span></li>
+<li><b>Acara, lalu box dikembalikan</b><span class=&quot;t&quot;>paling lambat H+2</span></li>
+</ol>
+<div class=&quot;hint&quot;>Contoh acara Sabtu 20 Jun: ambil paling cepat Kamis 18 Jun, kembalikan paling lambat Senin 22 Jun.</div>
+</div>
+<div data-pane=&quot;wcc&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan &amp;amp; bayar DP 50% di Momento</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Tim @ay.guideyou menghubungimu</b>Brief, rundown, dan transport dibahas langsung.</li>
+<li><b>Pelunasan</b><span class=&quot;t&quot;>H-7 acara</span></li>
+<li><b>Hari acara</b>Hasil dan progres langsung dari tim partner.</li>
+</ol>
+</div>
+<div data-pane=&quot;pak&quot; hidden>
+<ol class=&quot;steps&quot;>
+<li><b>Pesan paket &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
+<li><b>Lengkapi data tiap produk di paket</b></li>
+<li><b>Link undangan aktif setelah DP</b>Tidak perlu menunggu lunas.</li>
+<li><b>Mahar &amp;amp; seserahan berjalan seperti alur masing-masing</b></li>
+<li><b>Pelunasan paket</b><span class=&quot;t&quot;>H-1 sebelum barang paling awal diambil/dikirim</span></li>
+<li><b>Acara</b></li>
+</ol>
+</div>
+<div class=&quot;hint&quot;>Kapan paling lambat pesan? Undangan template kapan saja (kalau pakai add-on ilustrasi, Add Yours Instagram, atau Custom domain: H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 sebelum acara.</div>
+</div>
+</div>
+
+<div class=&quot;col&quot;>
+<div class=&quot;flabel&quot;><span>2</span>Daftar pertanyaan</div>
+<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
+<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>FAQ ☰</span></div>
+<div class=&quot;tabs&quot;><button type=&quot;button&quot; class=&quot;on&quot;>Semua</button><button type=&quot;button&quot;>Bayar</button><button type=&quot;button&quot;>Paket</button><button type=&quot;button&quot;>Seserahan</button><button type=&quot;button&quot;>Mahar</button><button type=&quot;button&quot;>Undangan</button></div>
+
+<div class=&quot;cat&quot;>Pemesanan &amp;amp; pembayaran</div>
+<details open><summary>Berapa DP-nya?</summary><div class=&quot;a&quot;>Sewa seserahan 30%. Undangan digital, frame mahar, WCC/MC, dan paket 50%. Nominal DP dibulatkan ke kelipatan Rp50.000.</div></details>
+<details><summary>Bayarnya lewat apa?</summary><div class=&quot;a&quot;>Transfer ke rekening Bank Jago Momento sesuai nominal (sudah termasuk kode unik 3 digit), lalu upload bukti. Dikonfirmasi admin maks. 1x24 jam.</div></details>
+<details><summary>Bisa ganti tanggal acara?</summary><div class=&quot;a&quot;>Diundur: undangan &amp;amp; seserahan gratis. Dimajukan: gratis selama waktunya cukup, kalau harus dikebut ada biaya kilat (undangan custom Rp50.000, mahar Rp150.000). Mahar juga kena biaya ganti tulisan tanggal setelah desain fix. WCC/MC: mengikuti kebijakan @ay.guideyou.</div></details>
+<details><summary>Kalau batal, uangnya kembali?</summary><div class=&quot;a&quot;>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</div></details>
+
+<div class=&quot;cat&quot;>Sewa seserahan</div>
+<details><summary>Kapan box diambil dan dikembalikan?</summary><div class=&quot;a&quot;>Paling cepat diambil 2 hari sebelum acara, paling lambat dikembalikan 2 hari setelah acara. Lewat dari itu kena Rp50.000 per hari.</div></details>
+<details><summary>Kalau barangku rusak saat dihias?</summary><div class=&quot;a&quot;>Diganti 100% sesuai harga barang saat ini. Barang di luar daftar tidak ditanggung.</div></details>
+
+<div class=&quot;cat&quot;>Frame mahar</div>
+<details><summary>Berapa lama pengerjaannya?</summary><div class=&quot;a&quot;>14 sampai 20 hari setelah desain fix, menyesuaikan antrian.</div></details>
+
+<div class=&quot;cat&quot;>Undangan digital</div>
+<details><summary>Undanganku aktif sampai kapan?</summary><div class=&quot;a&quot;>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara.</div></details>
+
+<div class=&quot;cat&quot;>Client Page</div>
+<details><summary>Bagaimana cek progres pesanan?</summary><div class=&quot;a&quot;>Masuk di momento.web.id/client pakai akun Google yang kamu pakai saat pesan. Link di WA dari Momento juga membawamu ke sana.</div></details>
+
+<a class=&quot;cta&quot; href=&quot;#&quot;>Masih bingung? Tanya admin via WhatsApp</a>
+<div class=&quot;muted&quot; style=&quot;text-align:center;margin-top:8px&quot;>Aturan lengkap: S&amp;amp;K sewa seserahan</div>
+</div>
+</div>
+
+<div class=&quot;col wide&quot;>
+<div class=&quot;flabel&quot;><span>i</span>Catatan</div>
+<div class=&quot;note&quot;>
+<ul>
+<li><b>Urutan:</b> alur pemesanan di paling atas, baru daftar pertanyaan (permintaan Vira 18 Des).</li>
+<li><b>Tab produk</b> mengganti isi alur tanpa pindah halaman. Waktu proses tampil sebagai label abu.</li>
+<li><b>Pertanyaan</b> dikelompokkan, bisa dicari, dan filter kategori di atas. Wireframe hanya menampilkan sebagian; daftar lengkap ada di bagian 3.6.</li>
+<li><b>Angka</b> seperti DP, denda, dan masa aktif diambil dari pengaturan harga di admin, supaya tidak beda dengan Pricelist.</li>
+<li><b>Isi teks</b> diubah lewat admin, tab Konten landing page → FAQ.</li>
+<li><b>Tombol WA</b> membuka chat admin dengan pesan &quot;Halo Momento, saya mau tanya soal ...&quot;.</li>
+</ul>
+</div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('#tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttribute('data-pane')!==b.getAttribute('data-p')});
+});});
+</script>
+
+<script>// Desktop layout for the FAQ wireframe: alur produk tetap di atas, FAQ pindah ke sidebar + daftar.
+(() => {
+  const [overview, faq] = document.querySelectorAll('.phone');
+  overview.querySelector('.nav span:last-child').textContent = 'Pricelist · Pesan · FAQ';
+  overview.querySelector('.search').remove();
+  faq.querySelector('.nav').remove();
+  const tabs = faq.querySelector('.tabs');
+  tabs.setAttribute('role','group');
+  tabs.setAttribute('aria-label','Kategori FAQ');
+  const layout = document.createElement('div');
+  layout.className = 'faq-layout';
+  layout.innerHTML = `<aside class=&quot;faq-sidebar&quot;></aside><div><label class=&quot;search&quot;>Cari pertanyaan<input type=&quot;search&quot; placeholder=&quot;Misal: DP atau ganti tanggal&quot;></label><p class=&quot;muted&quot; role=&quot;status&quot;></p><div class=&quot;faq-main&quot;></div></div>`;
+  tabs.before(layout);
+  layout.firstElementChild.append(tabs);
+  const clientBtn = document.createElement('button');
+  clientBtn.type = 'button';
+  clientBtn.textContent = 'Client Page';
+  tabs.append(clientBtn);
+  const main = layout.querySelector('.faq-main');
+  const input = layout.querySelector('input');
+  const status = layout.querySelector('[role=status]');
+  const map = {'Semua':null,'Bayar':'Pemesanan &amp; pembayaran','Paket':'Pemesanan &amp; pembayaran','Seserahan':'Sewa seserahan','Mahar':'Frame mahar','Undangan':'Undangan digital','Client Page':'Client Page'};
+  const groups = [...faq.querySelectorAll('.cat')].map(cat => {
+    const group = document.createElement('section');
+    group.className = 'faq-group';
+    group.dataset.cat = cat.textContent.trim();
+    cat.before(group);
+    while (group.nextElementSibling?.matches('.cat, details') &amp;&amp; (group.nextElementSibling === cat || group.nextElementSibling.matches('details'))) group.append(group.nextElementSibling);
+    main.append(group);
+    return {group, items: [...group.querySelectorAll('details')]};
+  });
+  const buttons = [...tabs.querySelectorAll('button')];
+  let active = buttons[0];
+  function render(){
+    const term = input.value.trim().toLocaleLowerCase('id');
+    const cat = map[active.textContent];
+    let count = 0;
+    buttons.forEach(b => {b.classList.toggle('on',b===active);b.setAttribute('aria-pressed',String(b===active));});
+    for (const {group,items} of groups) {
+      for (const item of items) {
+        const copy = item.textContent.toLocaleLowerCase('id');
+        item.hidden = (cat !== null &amp;&amp; (active.textContent === 'Paket' ? !copy.includes('paket') : group.dataset.cat !== cat)) || (!!(term) &amp;&amp; !copy.includes(term));
+        count += Number(!item.hidden);
+      }
+      group.hidden = items.every(item => item.hidden);
+    }
+    status.textContent = count ? `${count} pertanyaan ditampilkan` : 'Tidak ada hasil. Coba kata lain atau pilih Semua.';
+  }
+  buttons.forEach(b => b.addEventListener('click',() => {active=b;render();}));
+  input.addEventListener('input',render);
+  document.querySelectorAll('#tabs button').forEach(b => {
+    const sync=()=>document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x.classList.contains('on'))));
+    b.addEventListener('click',sync);sync();
+  });
+  const cta=faq.querySelector('.cta');
+  const demo=document.createElement('p');
+  demo.className='muted';demo.hidden=true;demo.textContent='Simulasi: tombol ini akan membuka chat admin di WhatsApp. Tidak ada pesan yang dikirim.';
+  cta.after(demo);
+  const button=document.createElement('button');button.type='button';button.className='cta';button.textContent=cta.textContent;button.setAttribute('aria-expanded','false');
+  cta.replaceWith(button);button.addEventListener('click',()=>{demo.hidden=!demo.hidden;button.setAttribute('aria-expanded',String(!demo.hidden));});
+  render();
+})();
+</script></body>
+</html>
+" style="height:900px;width:100%" loading="lazy" title="Wireframe FAQ Desktop"></iframe></div>
+
+
+</section>
+<section class="pg"><h2 id="web-harga">6. Harga &amp; Estimasi <span class="muted">(momento.web.id/harga)</span></h2>
+<p class="muted"><b>Tujuan.</b> Calon client bisa melihat semua harga dan paket, lalu menghitung estimasi biaya tanpa login. Paket bundling ditonjolkan dengan hitungan hemat yang transparan.</p>
+
+<h3 id="wf-pricelist">6.1 Halaman Harga</h3>
 <p>Satu halaman scroll di <code>momento.web.id/harga</code>, tersedia dalam wireframe mobile dan desktop. Keduanya bisa diklik langsung di bawah.</p>
 <div class="frame"><div class="bar"><span>Wireframe Halaman Harga (Mobile)</span><a href="wf/pricelist.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
 <iframe srcdoc="<!DOCTYPE html>
@@ -3028,7 +4034,11 @@ html body details.nt .notes li{margin-bottom:3px}
 </html>
 " style="height:1000px;width:100%" loading="lazy" title="Wireframe Estimasi Harga Desktop"></iframe></div>
 
-<h3 id="alur">5.3 Alur Pemesanan</h3>
+</section>
+<section class="pg"><h2 id="web-pesan">7. Pemesanan <span class="muted">(momento.web.id/pesan)</span></h2>
+<p class="muted"><b>Tujuan.</b> Calon client bisa memesan dan membayar DP online tanpa harus tanya-jawab dulu lewat WhatsApp. Pemesanan wajib login dengan akun Google.</p>
+
+<h3 id="alur">7.1 Alur Pemesanan</h3>
 <div class="flow" aria-label="Alur pemesanan 11 langkah">
   <div class="fs"><div class="fb"><b><i>1</i>Lihat harga</b>Klik "Pesan" di kartu paket atau produk</div></div>
   <div class="fs"><div class="fb"><b><i>2</i>Pilih paket / satuan</b>Ada seserahan: isi tanggal acara, tipe box dicek</div></div>
@@ -5483,1004 +6493,13 @@ html body details.nt .notes li{margin-bottom:3px}
 </html>
 " style="height:1000px;width:100%" loading="lazy" title="Wireframe Alur Pemesanan Desktop"></iframe></div>
 
-<h3 id="produk">5.4 Produk</h3>
-<p>Satu halaman untuk tiap produk. Tombol "Selengkapnya" di kartu produk beranda dan menu Produk di navbar membuka halaman ini. Harga lengkap tetap di halaman Harga; di sini cukup harga mulai dan tautan ke Harga.</p>
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi (sama untuk semua produk)</th></tr>
-  <tr><td>1 · Hero</td><td>Nama produk, satu kalimat penjelasan, foto utama, tombol Pesan.</td></tr>
-  <tr><td>2 · Info produk</td><td>Apa yang didapat, sudah termasuk apa, dan langkah singkat dari pesan sampai selesai (sama dengan <a href="#qna-alur">FAQ</a>).</td></tr>
-  <tr><td>3 · Pilihan</td><td>Tipe (seserahan dan mahar) atau tema (undangan), kartu dengan foto dan harga mulai.</td></tr>
-  <tr><td>4 · Portofolio / galeri</td><td>Foto hasil, bisa difilter per tipe atau tema. Diatur dari admin.</td></tr>
-  <tr><td>5 · Info pesan</td><td>Batas minimal pesan (<a href="#waktu">1.5</a>), tautan ke S&amp;K produk (<a href="#snk">1.6</a>) dan halaman Harga.</td></tr>
-  <tr><td>6 · CTA bawah</td><td>Pesan, Estimasi Harga, Tanya via WhatsApp.</td></tr>
-</table>
-<details class="acc" id="produk-und"><summary>5.4.1 Undangan Digital</summary><div class="accb">
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi khusus</th></tr>
-  <tr><td>Alamat</td><td><code>momento.web.id/undangan-digital</code></td></tr>
-  <tr><td>Pilihan</td><td>Galeri tema (Essence, Pulse, Prelude, dan tema lain di Sapphire) dengan tombol Lihat demo. Tabel 3 tipe: Amethyst, Emerald, Sapphire (tema, masa aktif, galeri, bentuk link).</td></tr>
-  <tr><td>Info</td><td>Fitur yang sudah termasuk semua tipe, add-on beserta lama pengerjaannya, daftar tamu dan RSVP di Client Page.</td></tr>
-  <tr><td>Tombol khusus</td><td><b>Coba gratis</b>: login Google lalu isi undangan dengan tanda Contoh (<a href="#coba">aturan</a>).</td></tr>
-</table></div></details>
-<details class="acc" id="produk-ses"><summary>5.4.2 Sewa Seserahan</summary><div class="accb">
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi khusus</th></tr>
-  <tr><td>Alamat</td><td><code>momento.web.id/sewa-seserahan</code></td></tr>
-  <tr><td>Pilihan</td><td>6 tipe box: Kurogane, Shirayuki, Mokuyo, Himitsu, Suisho (premium), Kagayaki (premium). 6 model ringbox: Sorā, Hāku, Hinōki, Yorū, Shirō, Kurō.</td></tr>
-  <tr><td>Info</td><td>Cara sewa: antar barang H-30 sampai H-14, dihias, ambil H-2 atau H-1, kembali paling lambat H+2. Add-on (ringbox, hias bedcover, kotak mahar asli). Ketersediaan tipe dicek saat pesan, setelah tanggal acara diisi.</td></tr>
-  <tr><td>Galeri</td><td>Per tipe box, supaya client bisa membandingkan.</td></tr>
-</table></div></details>
-<details class="acc" id="produk-mah"><summary>5.4.3 Frame Mahar</summary><div class="accb">
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi khusus</th></tr>
-  <tr><td>Alamat</td><td><code>momento.web.id/frame-mahar</code></td></tr>
-  <tr><td>Pilihan</td><td>Model Arisa, Fumiko, Honoka, Kaori, Shizuka, Keiko (bahan premium), dan Custom Mahar (by request).</td></tr>
-  <tr><td>Info</td><td>Sudah termasuk replika rupiah kertas maks. 10 lembar dan packaging. Add-on replika. Desain fix paling lambat H-30, dikerjakan 14 sampai 20 hari, kirim Pulau Jawa.</td></tr>
-  <tr><td>Galeri</td><td>Per model dan ukuran.</td></tr>
-</table></div></details>
-<details class="acc" id="produk-wcc"><summary>5.4.4 WCC &amp; MC</summary><div class="accb">
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi khusus</th></tr>
-  <tr><td>Alamat</td><td><code>momento.web.id/wcc-mc</code></td></tr>
-  <tr><td>Label</td><td>"Layanan partner by @ay.guideyou. Pesan dan bayar lewat Momento, dikerjakan oleh tim partner."</td></tr>
-  <tr><td>Pilihan</td><td>WCC Pre-Event, Intimate, Wedding. MC Lamaran.</td></tr>
-  <tr><td>Info</td><td>Cakupan, durasi, dan output tiap layanan, add-on WCC, gratis transport area Tangerang.</td></tr>
-  <tr><td>Galeri</td><td>Contoh hasil konten (story, highlight, video trend) dari partner.</td></tr>
-</table></div></details>
-<div class="note">Alamat keempat halaman produk masih usulan dan ikut masuk daftar nama yang dicadangkan.</div>
-
-<h3 id="cerita">5.5 Client</h3>
-<p>Halaman cerita client: blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi.</p>
-<table><colgroup><col style="width:22%"><col></colgroup>
-  <tr><th>Bagian</th><th>Isi</th></tr>
-  <tr><td>Alamat</td><td>Daftar cerita di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</td></tr>
-  <tr><td>Daftar cerita</td><td>Kartu per client: foto sampul, nama panggilan pasangan, bulan dan tahun acara, produk yang dipakai. Filter per produk.</td></tr>
-  <tr><td>Isi satu cerita</td><td>Judul, cerita singkat (konsep, tema warna, kesan client), galeri foto, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan.</td></tr>
-  <tr><td>Kelola</td><td>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</td></tr>
-</table>
-<div class="note warn">Cerita dan foto client hanya tayang kalau client sudah setuju. Admin mencentang "Client sudah setuju" sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
-
-
-<h3 class="st" id="wf-cerita">Wireframe Halaman Cerita Client</h3>
-<p>2 layar: daftar cerita dengan filter per produk, dan isi satu cerita (judul, cerita singkat, galeri foto, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan). Ada versi mobile dan desktop dengan isi yang sama. Nama, foto, dan kutipan hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Halaman Cerita Client (Mobile)</span><a href="wf/cerita.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
-<iframe srcdoc="<!DOCTYPE html>
-<html lang=&quot;id&quot;>
-<head>
-<meta charset=&quot;UTF-8&quot;>
-<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
-<title>Momento · Wireframe Halaman Cerita Client</title>
-<style>
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
-header.top{padding:20px 28px 6px}
-header.top h1{margin:0 0 4px;font-size:20px}
-header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
-.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
-.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
-.stepper a b{margin-right:4px}
-.stepper a.on{background:#333;color:#fff;border-color:#333}
-.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
-.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}
-.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
-.flabel{font-weight:700;font-size:14px}
-.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
-.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
-.notes{width:300px}
-.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}
-.note b{display:block;margin-bottom:2px}
-.nav{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
-.logo{font-weight:700;letter-spacing:2px;font-size:15px}
-.scroll{flex:1;overflow-y:auto;padding:16px}
-.foot{border-top:1px solid #e3e3e3;padding:12px 16px 16px;display:flex;flex-direction:column;gap:8px}
-h2{font-size:26px;margin:6px 0 6px}
-p.lead{font-size:15px;color:#666;margin:0 0 16px;line-height:1.5}
-.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:10px;font:600 15px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
-.btn.pri{background:#333;color:#fff}
-.btn.ghost{border:none;background:none;color:#555;min-height:44px;font-weight:400;text-decoration:underline}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-.chip{border:1.5px solid #aaa;border-radius:18px;padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer;background:#fff}
-.chip.on{background:#333;color:#fff;border-color:#333}
-.card{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px;cursor:pointer}
-.card .cover{height:150px;background:#e6e6e6;display:flex;align-items:flex-end;padding:10px;color:#777;font-size:12px}
-.card .bd{padding:12px 14px}
-.card .nm{font-weight:700;font-size:16px}
-.card .sub{font-size:13px;color:#666;margin-top:4px;line-height:1.45}
-.prodlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.ptag{font-size:11px;border:1px solid #999;border-radius:12px;padding:4px 10px;color:#555}
-.hero{height:210px;background:#e6e6e6;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:#777;font-size:12px;margin-bottom:14px}
-.story{font-size:14px;line-height:1.65;color:#444}
-.story p{margin:0 0 12px}
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
-.gal div{aspect-ratio:4/3;background:#e6e6e6;border-radius:10px;display:flex;align-items:flex-end;padding:8px;color:#888;font-size:11px}
-.used{border:1.5px solid #ccc;border-radius:14px;padding:12px 14px;margin:10px 0;display:flex;gap:10px;align-items:center}
-.used .tx{flex:1}
-.used .nm{font-weight:700;font-size:15px}
-.used .sub{font-size:13px;color:#666;margin-top:2px}
-.used a{font-size:13px;text-decoration:underline;color:#333;white-space:nowrap}
-footer{padding:0 28px 28px;font-size:12px;color:#777}
-</style>
-</head>
-<body>
-
-<header class=&quot;top&quot;>
-  <h1>Wireframe Halaman Cerita Client Momento</h1>
-  <p>Blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi. Dua layar: daftar cerita (filter per produk) dan isi satu cerita. Contoh nama dan foto hanya contoh.</p>
-</header>
-<nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
-  <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Cerita</a>
-  <a href=&quot;#isi&quot; data-goto=&quot;isi&quot;><b>2</b>Satu Cerita</a>
-</nav>
-<div class=&quot;flow&quot; id=&quot;flow&quot;>
-
-<div class=&quot;col&quot; id=&quot;daftar&quot;>
-  <div class=&quot;flabel&quot;><span>1</span>Daftar cerita</div>
-  <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
-    <div class=&quot;scroll&quot;>
-      <h2>Cerita client</h2>
-      <p class=&quot;lead&quot;>Hasil kerja Momento dari pasangan-pasangan yang sudah memakai produk kami.</p>
-      <div class=&quot;chips&quot; id=&quot;filters&quot;>
-        <div class=&quot;chip on&quot; data-f=&quot;all&quot;>Semua</div><div class=&quot;chip&quot; data-f=&quot;ses&quot;>Seserahan</div><div class=&quot;chip&quot; data-f=&quot;mahar&quot;>Mahar</div><div class=&quot;chip&quot; data-f=&quot;und&quot;>Undangan</div><div class=&quot;chip&quot; data-f=&quot;paket&quot;>Paket</div>
-      </div>
-      <div id=&quot;cards&quot;>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;paket ses mahar und&quot;><div class=&quot;cover&quot;>foto sampul · Nadia &amp;amp; Raka</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Nadia &amp;amp; Raka</div><div class=&quot;sub&quot;>Juni 2027 · Paket Diamond</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Suisho 10 box</span><span class=&quot;ptag&quot;>Mahar Honoka 40x30</span><span class=&quot;ptag&quot;>Undangan Sapphire</span><span class=&quot;ptag&quot;>WCC + MC</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;ses&quot;><div class=&quot;cover&quot;>foto sampul · Putri &amp;amp; Fajar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Putri &amp;amp; Fajar</div><div class=&quot;sub&quot;>April 2027 · Sewa Seserahan</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Kagayaki 8 box</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;mahar&quot;><div class=&quot;cover&quot;>foto sampul · Sinta &amp;amp; Dimas</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sinta &amp;amp; Dimas</div><div class=&quot;sub&quot;>Mei 2027 · Frame Mahar</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Mahar Arisa 30x40</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;und&quot;><div class=&quot;cover&quot;>foto sampul · Laras &amp;amp; Bimo</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Laras &amp;amp; Bimo</div><div class=&quot;sub&quot;>Maret 2027 · Undangan Digital</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Undangan Emerald</span></div></div></div>
-      </div>
-    </div>
-    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;isi&quot;>Lihat satu cerita</div></div>
-  </div>
-  
-  <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
-    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
-    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
-  </div>
-</div>
-
-<div class=&quot;col&quot; id=&quot;isi&quot;>
-  <div class=&quot;flabel&quot;><span>2</span>Satu cerita</div>
-  <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><span style=&quot;margin-left:auto;font-size:13px;color:#777&quot;>Cerita client</span></div>
-    <div class=&quot;scroll&quot;>
-      <div class=&quot;hero&quot;>foto sampul · Nadia &amp;amp; Raka, Juni 2027 (contoh)</div>
-      <h2>Nadia &amp;amp; Raka</h2>
-      <p class=&quot;lead&quot;>Juni 2027 · Paket Diamond</p>
-      <div class=&quot;story&quot;>
-        <p>Konsepnya sage dan putih, mengikuti tema seserahan Suisho 10 box yang dihias Momento. Undangan Sapphire memakai tema Essence dengan galeri foto prewedding.</p>
-        <p>Kesan client: &quot;Seserahannya rapi semua, undangan gampang dibagikan ke tamu. Terima kasih Momento.&quot; Nama lengkap dan alamat tidak ditampilkan.</p>
-      </div>
-      <div class=&quot;gal&quot;><div>galeri 1</div><div>galeri 2</div><div>galeri 3</div><div>galeri 4</div></div>
-      <h3 style=&quot;font-size:17px;margin:20px 0 4px&quot;>Produk yang dipakai</h3>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Seserahan Suisho 10 box</div><div class=&quot;sub&quot;>Sewa seserahan</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Frame Mahar Honoka 40x30</div><div class=&quot;sub&quot;>Frame mahar</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Undangan Digital Sapphire</div><div class=&quot;sub&quot;>Undangan digital</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>WCC Intimate + MC</div><div class=&quot;sub&quot;>Partner @ay.guideyou</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-    </div>
-    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;daftar&quot;>Pesan seperti mereka</div><a class=&quot;btn ghost&quot; href=&quot;#&quot; data-go=&quot;daftar&quot;>Kembali ke daftar cerita</a></div>
-  </div>
-  
-  <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
-    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
-    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
-  </div>
-</div>
-
-</div>
-<footer>Wireframe low-fidelity · Momento · nama, foto, dan kutipan client hanya contoh. Cerita hanya tayang setelah client setuju.</footer>
-
-<script>
-const cols=[...document.querySelectorAll('.col')];
-const stp=document.getElementById('stepper');
-function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
-document.addEventListener('click',e=>{
-  const f=e.target.closest('#filters .chip');
-  if(f){[...document.querySelectorAll('#filters .chip')].forEach(x=>x.classList.toggle('on',x===f));const v=f.dataset.f;[...document.querySelectorAll('#cards .card')].forEach(c=>c.hidden=!(v==='all'||c.dataset.p.split(' ').includes(v)));return;}
-  const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}
-});
-</script>
-</body>
-</html>
-" style="height:1000px" loading="lazy" title="Wireframe Halaman Cerita Client Mobile"></iframe></div>
-<div class="frame" id="wf-cerita-desktop"><div class="bar"><span>Wireframe Halaman Cerita Client (Desktop)</span><a href="wf/cerita-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
-<iframe srcdoc="<!DOCTYPE html>
-<html lang=&quot;id&quot;>
-<head>
-<meta charset=&quot;UTF-8&quot;>
-<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
-<title>Momento · Wireframe Halaman Cerita Client | Desktop</title>
-<style>
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
-header.top{padding:20px 28px 6px}
-header.top h1{margin:0 0 4px;font-size:20px}
-header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
-.stepper{position:sticky;top:0;z-index:20;background:#f2f2f0;display:flex;gap:6px;padding:10px 28px;border-bottom:1px solid #ddd;overflow-x:auto}
-.stepper a{flex:0 0 auto;font-size:12px;text-decoration:none;color:#333;border:1px solid #aaa;border-radius:16px;padding:6px 12px;background:#fff}
-.stepper a b{margin-right:4px}
-.stepper a.on{background:#333;color:#fff;border-color:#333}
-.flow{display:flex;gap:28px;padding:20px 28px 40px;overflow-x:auto;align-items:flex-start;scroll-behavior:smooth}
-.col{flex:0 0 auto;display:flex;flex-direction:column;gap:10px}
-.col.flash .phone{box-shadow:0 0 0 4px #333;transition:box-shadow .2s}
-.flabel{font-weight:700;font-size:14px}
-.flabel span{display:inline-block;background:#333;color:#fff;border-radius:12px;min-width:22px;padding:0 6px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:6px}
-.phone{width:390px;height:820px;background:#fff;border:2px solid #444;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
-.notes{width:300px}
-.note{background:#fff7cc;border:1px solid #e6d27a;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:10px}
-.note b{display:block;margin-bottom:2px}
-.nav{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e3e3e3;min-height:56px}
-.logo{font-weight:700;letter-spacing:2px;font-size:15px}
-.scroll{flex:1;overflow-y:auto;padding:16px}
-.foot{border-top:1px solid #e3e3e3;padding:12px 16px 16px;display:flex;flex-direction:column;gap:8px}
-h2{font-size:26px;margin:6px 0 6px}
-p.lead{font-size:15px;color:#666;margin:0 0 16px;line-height:1.5}
-.btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:10px;font:600 15px &quot;Segoe UI&quot;,Arial,sans-serif;cursor:pointer;border:1.5px solid #333;text-decoration:none;color:#333;background:#fff}
-.btn.pri{background:#333;color:#fff}
-.btn.ghost{border:none;background:none;color:#555;min-height:44px;font-weight:400;text-decoration:underline}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-.chip{border:1.5px solid #aaa;border-radius:18px;padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:14px;cursor:pointer;background:#fff}
-.chip.on{background:#333;color:#fff;border-color:#333}
-.card{border:1.5px solid #ccc;border-radius:14px;overflow:hidden;margin-bottom:12px;cursor:pointer}
-.card .cover{height:150px;background:#e6e6e6;display:flex;align-items:flex-end;padding:10px;color:#777;font-size:12px}
-.card .bd{padding:12px 14px}
-.card .nm{font-weight:700;font-size:16px}
-.card .sub{font-size:13px;color:#666;margin-top:4px;line-height:1.45}
-.prodlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.ptag{font-size:11px;border:1px solid #999;border-radius:12px;padding:4px 10px;color:#555}
-.hero{height:210px;background:#e6e6e6;border-radius:14px;display:flex;align-items:flex-end;padding:12px;color:#777;font-size:12px;margin-bottom:14px}
-.story{font-size:14px;line-height:1.65;color:#444}
-.story p{margin:0 0 12px}
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
-.gal div{aspect-ratio:4/3;background:#e6e6e6;border-radius:10px;display:flex;align-items:flex-end;padding:8px;color:#888;font-size:11px}
-.used{border:1.5px solid #ccc;border-radius:14px;padding:12px 14px;margin:10px 0;display:flex;gap:10px;align-items:center}
-.used .tx{flex:1}
-.used .nm{font-weight:700;font-size:15px}
-.used .sub{font-size:13px;color:#666;margin-top:2px}
-.used a{font-size:13px;text-decoration:underline;color:#333;white-space:nowrap}
-footer{padding:0 28px 28px;font-size:12px;color:#777}
-</style>
-<style>
-body{max-width:1440px;margin:auto}
-header.top{padding:24px 24px 8px}
-header.top h1{font-size:32px}
-header.top p{font-size:15.5px;max-width:1080px}
-.stepper{position:sticky;top:0;z-index:20;padding:12px 24px;gap:8px;flex-wrap:nowrap;overflow-x:auto;background:#f2f2f0}
-.stepper a{min-height:44px;display:inline-flex;align-items:center;font-size:13.5px;white-space:nowrap}
-.flow{display:block;padding:18px 24px 40px;overflow:visible}
-.col{width:100%;scroll-margin-top:112px}
-.col,.phone,.scroll{min-width:0}
-.phone{width:100%;height:auto;border-radius:14px}
-#daftar .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;align-items:start}
-#daftar .scroll>h2,#daftar .scroll>.lead,#daftar .scroll>.chips{grid-column:1/-1}
-#daftar #cards{display:contents}
-#daftar .card{margin:0}
-#isi .scroll{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:6px 28px;align-items:start}
-#isi .scroll>.hero{grid-column:1/-1;height:280px}
-#isi .scroll>h2,#isi .scroll>.lead{grid-column:1/-1}
-#isi .scroll>.story{grid-column:1}
-#isi .scroll>.gal{grid-column:1}
-#isi .scroll>h3,#isi .scroll>.used{grid-column:2}
-.notes{width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
-.note{margin:0;font-size:13px}
-.scroll{overflow:visible;padding:24px 28px}
-.foot .btn{width:fit-content;max-width:100%;text-align:center}
-.foot{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px}
-.chip{min-height:44px;font-size:14px}
-h2{font-size:34px}
-p.lead{font-size:16px}
-.phone :is(.btn,.chip,.used a){min-height:44px}
-@media(max-width:760px){
-  #daftar .scroll,#isi .scroll{grid-template-columns:minmax(0,1fr)}
-  #isi .scroll>.story,#isi .scroll>.gal,#isi .scroll>h3,#isi .scroll>.used{grid-column:1}
-}
-</style>
-</head>
-<body>
-
-<header class=&quot;top&quot;>
-  <h1>Wireframe Halaman Cerita Client Momento (Desktop)</h1>
-  <p>Blog/story tiap pasangan beserta foto-fotonya, sebagai bukti hasil kerja dan bahan promosi. Dua layar: daftar cerita (filter per produk) dan isi satu cerita. Contoh nama dan foto hanya contoh.</p>
-</header>
-<nav class=&quot;stepper&quot; id=&quot;stepper&quot;>
-  <a href=&quot;#daftar&quot; data-goto=&quot;daftar&quot; class=&quot;on&quot;><b>1</b>Daftar Cerita</a>
-  <a href=&quot;#isi&quot; data-goto=&quot;isi&quot;><b>2</b>Satu Cerita</a>
-</nav>
-<div class=&quot;flow&quot; id=&quot;flow&quot;>
-
-<div class=&quot;col&quot; id=&quot;daftar&quot;>
-  <div class=&quot;flabel&quot;><span>1</span>Daftar cerita</div>
-  <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div></div>
-    <div class=&quot;scroll&quot;>
-      <h2>Cerita client</h2>
-      <p class=&quot;lead&quot;>Hasil kerja Momento dari pasangan-pasangan yang sudah memakai produk kami.</p>
-      <div class=&quot;chips&quot; id=&quot;filters&quot;>
-        <div class=&quot;chip on&quot; data-f=&quot;all&quot;>Semua</div><div class=&quot;chip&quot; data-f=&quot;ses&quot;>Seserahan</div><div class=&quot;chip&quot; data-f=&quot;mahar&quot;>Mahar</div><div class=&quot;chip&quot; data-f=&quot;und&quot;>Undangan</div><div class=&quot;chip&quot; data-f=&quot;paket&quot;>Paket</div>
-      </div>
-      <div id=&quot;cards&quot;>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;paket ses mahar und&quot;><div class=&quot;cover&quot;>foto sampul · Nadia &amp;amp; Raka</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Nadia &amp;amp; Raka</div><div class=&quot;sub&quot;>Juni 2027 · Paket Diamond</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Suisho 10 box</span><span class=&quot;ptag&quot;>Mahar Honoka 40x30</span><span class=&quot;ptag&quot;>Undangan Sapphire</span><span class=&quot;ptag&quot;>WCC + MC</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;ses&quot;><div class=&quot;cover&quot;>foto sampul · Putri &amp;amp; Fajar</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Putri &amp;amp; Fajar</div><div class=&quot;sub&quot;>April 2027 · Sewa Seserahan</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Seserahan Kagayaki 8 box</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;mahar&quot;><div class=&quot;cover&quot;>foto sampul · Sinta &amp;amp; Dimas</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Sinta &amp;amp; Dimas</div><div class=&quot;sub&quot;>Mei 2027 · Frame Mahar</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Mahar Arisa 30x40</span></div></div></div>
-        <div class=&quot;card&quot; data-go=&quot;isi&quot; data-p=&quot;und&quot;><div class=&quot;cover&quot;>foto sampul · Laras &amp;amp; Bimo</div><div class=&quot;bd&quot;><div class=&quot;nm&quot;>Laras &amp;amp; Bimo</div><div class=&quot;sub&quot;>Maret 2027 · Undangan Digital</div><div class=&quot;prodlist&quot;><span class=&quot;ptag&quot;>Undangan Emerald</span></div></div></div>
-      </div>
-    </div>
-    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;isi&quot;>Lihat satu cerita</div></div>
-  </div>
-  
-  <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
-    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
-    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
-  </div>
-</div>
-
-<div class=&quot;col&quot; id=&quot;isi&quot;>
-  <div class=&quot;flabel&quot;><span>2</span>Satu cerita</div>
-  <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><span style=&quot;margin-left:auto;font-size:13px;color:#777&quot;>Cerita client</span></div>
-    <div class=&quot;scroll&quot;>
-      <div class=&quot;hero&quot;>foto sampul · Nadia &amp;amp; Raka, Juni 2027 (contoh)</div>
-      <h2>Nadia &amp;amp; Raka</h2>
-      <p class=&quot;lead&quot;>Juni 2027 · Paket Diamond</p>
-      <div class=&quot;story&quot;>
-        <p>Konsepnya sage dan putih, mengikuti tema seserahan Suisho 10 box yang dihias Momento. Undangan Sapphire memakai tema Essence dengan galeri foto prewedding.</p>
-        <p>Kesan client: &quot;Seserahannya rapi semua, undangan gampang dibagikan ke tamu. Terima kasih Momento.&quot; Nama lengkap dan alamat tidak ditampilkan.</p>
-      </div>
-      <div class=&quot;gal&quot;><div>galeri 1</div><div>galeri 2</div><div>galeri 3</div><div>galeri 4</div></div>
-      <h3 style=&quot;font-size:17px;margin:20px 0 4px&quot;>Produk yang dipakai</h3>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Seserahan Suisho 10 box</div><div class=&quot;sub&quot;>Sewa seserahan</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Frame Mahar Honoka 40x30</div><div class=&quot;sub&quot;>Frame mahar</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>Undangan Digital Sapphire</div><div class=&quot;sub&quot;>Undangan digital</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-      <div class=&quot;used&quot;><div class=&quot;tx&quot;><div class=&quot;nm&quot;>WCC Intimate + MC</div><div class=&quot;sub&quot;>Partner @ay.guideyou</div></div><a href=&quot;#&quot;>Lihat produk</a></div>
-    </div>
-    <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;daftar&quot;>Pesan seperti mereka</div><a class=&quot;btn ghost&quot; href=&quot;#&quot; data-go=&quot;daftar&quot;>Kembali ke daftar cerita</a></div>
-  </div>
-  
-  <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Syarat tayang</b>Cerita dan foto hanya tayang kalau client sudah setuju. Admin mencentang &quot;Client sudah setuju&quot; sebelum publish. Nama lengkap, nomor WA, dan alamat tidak ditampilkan.</div>
-    <div class=&quot;note&quot;><b>Dikelola admin</b>Ditulis dan diatur dari admin (Konten landing page): tambah, ubah, sembunyikan, urutkan. Repo sudah punya blog yang bisa dipakai sebagai dasarnya.</div>
-    <div class=&quot;note&quot;><b>Alamat</b>Daftar di <code>momento.web.id/cerita</code>, satu cerita di <code>momento.web.id/cerita/nama-pasangan</code>. Tidak memakai <code>/client</code> karena alamat itu sudah dipakai Client Page.</div>
-  </div>
-</div>
-
-</div>
-<footer>Wireframe low-fidelity · Momento · nama, foto, dan kutipan client hanya contoh. Cerita hanya tayang setelah client setuju.</footer>
-
-<script>
-(() => {
-  const screens=[...document.querySelectorAll('.col')];
-  const picker=document.querySelector('#stepper');
-  function go(id,focus=true){const s=screens.find(x=>x.id===id);if(!s)return;for(const x of screens)x.hidden=x!==s;for(const a of picker.children){const on=a.dataset.goto===id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','step');}if(focus){const l=s.querySelector('.flabel');if(l){l.tabIndex=-1;l.focus({preventScroll:true});}window.scrollTo(0,0);if(location.hash!=='#'+id)history.pushState(null,'','#'+id);}}
-  window.goTo=go;
-  addEventListener('popstate',()=>go(location.hash.slice(1)||'daftar',false));
-  go(screens.some(x=>'#'+x.id===location.hash)?location.hash.slice(1):'daftar',false);
-})();
-</script>
-<style id=&quot;nt-compact&quot;>
-details.nt{margin:10px 0 4px;width:100%}
-details.nt>summary{cursor:pointer;display:inline-block;font:600 12px/1.2 system-ui,sans-serif;padding:6px 12px;border:1px solid #bbb;border-radius:999px;background:transparent;color:inherit;opacity:.85;list-style:none}
-details.nt>summary::-webkit-details-marker{display:none}
-details.nt>summary::after{content:none!important;display:none!important}
-html body details.nt>summary{display:inline-block!important;width:auto!important;margin:0 0 0!important;border-radius:999px!important}
-html body details.nt{border:0!important;background:none!important;padding:0!important}
-details.nt>summary::before{content:&quot;\25B8  &quot;}
-details.nt[open]>summary::before{content:&quot;\25BE  &quot;}
-details.nt[open]>summary{margin-bottom:8px}
-html body details.nt .notes{font-size:12.5px;line-height:1.45;margin-top:0}
-html body details.nt .note{font-size:12.5px;line-height:1.45;padding:7px 10px;margin-bottom:6px}
-html body details.nt .note b{margin-bottom:1px}
-html body details.nt .notes ol,html body details.nt .notes ul{margin:0;padding-left:18px}
-html body details.nt .notes li{margin-bottom:3px}
-</style>
-<script id=&quot;nt-compact-js&quot;>(function(){document.querySelectorAll('.notes').forEach(function(n){if(n.parentNode.classList&amp;&amp;n.parentNode.classList.contains('nt'))return;var c=n.querySelectorAll('.note').length||n.querySelectorAll('li').length||1;var d=document.createElement('details');d.className='nt';var s=document.createElement('summary');s.textContent='Catatan ('+c+')';d.appendChild(s);n.parentNode.insertBefore(d,n);d.appendChild(n);});})();</script>
-</body>
-</html>
-" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Cerita Client Desktop"></iframe></div>
-
-<!-- QNA -->
-<h3 id="qna">5.6 Halaman FAQ</h3>
-<p>Halaman <code>momento.web.id/faq</code>. Bahasa ditulis untuk calon client (sapaan "kamu"), singkat, dan aturan lengkap tetap ditautkan ke S&amp;K supaya tidak ada dua versi aturan. Tanda <b>menunggu poin</b> berarti jawabannya menunggu keputusan di <a href="#rl-dec">8.2 Keputusan &amp; pertanyaan</a>.</p>
-
-<h3 class="st faq-sub" id="qna-susun">Susunan halaman</h3>
-<ol>
-  <li><b>Alur pemesanan per produk</b> (paling atas): tab Undangan, Frame Mahar, Seserahan, WCC/MC, Paket. Tiap tab menampilkan langkah dari pesan sampai selesai beserta perkiraan waktu prosesnya.</li>
-  <li><b>Kolom cari</b> dan filter kategori.</li>
-  <li><b>Daftar pertanyaan</b> per kelompok, bisa dibuka-tutup.</li>
-  <li><b>Tombol "Tanya admin via WhatsApp"</b> di bawah, plus link ke S&amp;K sewa seserahan (<a href="#snk">1.6</a>).</li>
-</ol>
-<p class="muted">Wireframe di <a href="#wf-qna">5.6</a>.</p>
-
-<h3 class="st faq-sub" id="qna-alur">Alur pemesanan &amp; perkiraan waktu</h3>
-<table>
-  <tr><th>Produk</th><th>Langkah</th><th>Perkiraan waktu</th></tr>
-  <tr><td>Undangan Digital</td><td>Template: (1) Pesan &amp; lunasi. (2) Isi data undangan, undangan langsung jadi. (3) Isi tamu &amp; sebar dari Client Page. Custom: (1) Pesan &amp; DP 50%. (2) Isi data. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Pelunasan, akses dibuka. (6) Isi tamu &amp; sebar. Di paket, akses setelah DP. Acara, undangan tetap aktif sesuai tipe.</td><td>Template <b>langsung jadi</b> setelah data dikirim. Custom <b>7 sampai 10 hari</b> setelah desain fix (fix paling lambat H-30). Add-on ilustrasi menyusul: AI 3 hari, Creator 7 hari. Masa aktif setelah acara: Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya.</td></tr>
-  <tr><td>Frame Mahar</td><td>(1) Pesan &amp; DP 50%. (2) Lengkapi data mahar. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Selesai, foto dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim (Pulau Jawa).</td><td>Isi data paling lambat H-45, desain fix paling lambat H-30. Pengerjaan <b>14 sampai 20 hari</b> setelah desain fix, menyesuaikan antrian. Pelunasan H-1 sebelum diambil/dikirim.</td></tr>
-  <tr><td>Sewa Seserahan</td><td>(1) Pesan &amp; DP 30%. (2) Lengkapi data &amp; daftar barang. (3) Antar barang ke workshop. (4) Cek barang bersama admin, client centang konfirmasi. (5) Dihias, foto hasil dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim. (8) Acara. (9) Box dikembalikan.</td><td>Data paling lambat H-3 sebelum barang diantar. Barang masuk <b>H-30 sampai H-14</b>, dihias 10 sampai 14 hari. Ambil H-2 atau H-1, kembali paling lambat H+2.</td></tr>
-  <tr><td>WCC / MC</td><td>(1) Pesan &amp; DP 50% di Momento. (2) Tim @ay.guideyou menghubungi client (brief, rundown, transport). (3) Pelunasan. (4) Hari acara.</td><td>Pelunasan H-7 acara.</td></tr>
-  <tr><td>Paket</td><td>(1) Pesan paket &amp; DP 50%. (2) Lengkapi data tiap produk. (3) Link undangan aktif setelah DP. (4) Mahar &amp; seserahan mengikuti alur masing-masing. (5) Pelunasan paket. (6) Acara.</td><td>Pelunasan H-1 sebelum barang paling awal diambil/dikirim.</td></tr>
-</table>
-<p class="muted">Ditampilkan juga "Kapan paling lambat pesan?": undangan template kapan saja (pakai ilustrasi H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 dari tanggal acara. Paket ikut produk paling lama di dalamnya.</p>
-
-<h3 class="st faq-sub" id="qna-daftar">Daftar pertanyaan &amp; jawaban</h3>
-<details class="acc"><summary>Pemesanan &amp; pembayaran</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Bagaimana cara pesan?</td><td>Pilih produk atau paket di halaman Pemesanan, isi data singkat, lalu bayar DP. Setelah DP masuk, tanggalmu terkunci dan kamu mendapat akses Client Page untuk memantau pesanan.</td></tr>
-  <tr><td>Bagaimana cek tanggalku masih tersedia?</td><td>Pilih tanggal acara di halaman Pemesanan atau Estimasi Harga. Tipe box seserahan dan ringbox yang sudah penuh di tanggal itu otomatis tidak bisa dipilih.</td></tr>
-  <tr><td>Berapa DP-nya?</td><td>Sewa seserahan 30%. Undangan custom, frame mahar, WCC/MC, dan paket 50%. Undangan template dibayar lunas langsung. Nominal DP dibulatkan ke kelipatan Rp50.000.</td></tr>
-  <tr><td>Kapan harus pelunasan?</td><td>Seserahan dan mahar paling lambat H-1 sebelum diambil atau dikirim. Undangan sebelum link undangan diberikan. WCC/MC H-7 acara. Paket H-1 sebelum barang yang paling awal diambil atau dikirim.</td></tr>
-  <tr><td>Bayarnya lewat apa?</td><td>Transfer ke rekening Bank Jago Momento sesuai nominal yang tertera (sudah termasuk kode unik 3 digit), lalu upload bukti transfer. Pembayaran dikonfirmasi admin paling lambat 1x24 jam, lalu link pesananmu dikirim lewat WhatsApp. Kalau dalam 6 jam belum transfer, pesanan batal otomatis dan tanggalnya dibuka lagi.</td></tr>
-  <tr><td>Bisa gabung paket dengan produk satuan?</td><td>Bisa dalam satu pesanan. Produk tambahan memakai harga satuan normal.</td></tr>
-  <tr><td>Kalau batal, uangnya kembali?</td><td>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</td></tr>
-  <tr><td>Bisa ganti tanggal acara?</td><td><b>Diundur:</b> undangan dan seserahan gratis (seserahan selama tipe box pilihanmu masih tersedia; kalau penuh, kamu bisa pilih tipe lain). <b>Dimajukan:</b> gratis selama waktunya masih cukup. Kalau harus dikebut, ada biaya kilat: undangan custom Rp50.000 (sisa kurang dari 45 hari), frame mahar Rp150.000 (sisa 30 sampai 59 hari). <b>Frame mahar</b> juga kena biaya ganti tulisan tanggal: gratis sebelum desain fix, Rp50.000 setelah fix, dan menyesuaikan kalau sudah diproduksi. <b>WCC/MC:</b> mengikuti kebijakan @ay.guideyou. Rincian di <a href="#ganti">1.6</a>.</td></tr>
-</table></div></details>
-<details class="acc"><summary>Paket bundling</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Apa bedanya Engagement, Gold, Platinum, Diamond?</td><td>Tabel ringkas isi tiap paket (diambil otomatis dari data harga <a href="#paket">1.2</a>) + tombol ke Harga.</td></tr>
-  <tr><td>Isi paket bisa di-upgrade?</td><td>Bisa, misalnya ganti tipe box seserahan atau ukuran frame mahar. Kamu cukup membayar selisihnya.</td></tr>
-  <tr><td>Kalau tipe box standar penuh di tanggalku?</td><td>Kamu tetap bisa ambil paket, dengan naik ke tipe box premium yang tersedia. Selisih harganya dipotong 50%.</td></tr>
-</table></div></details>
-<details class="acc"><summary>Sewa seserahan</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Kapan box seserahan diambil dan dikembalikan?</td><td>Box bisa diambil atau dikirim paling cepat 2 hari sebelum acara, dan dikembalikan paling lambat 2 hari setelah acara. Contoh acara Sabtu 20 Juni: ambil paling cepat Kamis 18 Juni, kembalikan paling lambat Senin 22 Juni. Lewat dari itu kena Rp50.000 per hari.</td></tr>
-  <tr><td>Kapan barang seserahan harus sampai ke Momento?</td><td>Antara 30 sampai 14 hari sebelum acara (H-30 sampai H-14), diantar sendiri atau lewat kurir yang kamu pesan. Alamat workshop dan Google Maps ada di Client Page.</td></tr>
-  <tr><td>Kalau ada barang susulan?</td><td>Paling lambat 3 hari sebelum box diambil. Lewat dari itu dikenakan Rp50.000 per sekali pengantaran.</td></tr>
-  <tr><td>Kalau telat mengembalikan box?</td><td>Denda Rp50.000 per hari keterlambatan.</td></tr>
-  <tr><td>Kalau barangku rusak saat dihias?</td><td>Momento mengganti 100% sesuai harga barang saat ini. Barang yang tidak tercatat di daftar tidak ditanggung, jadi pastikan semua barang masuk daftar.</td></tr>
-  <tr><td>Seserahan bisa dikirim?</td><td>Bisa. Pengiriman bisa diatur admin lewat Lalamove/GoSend (ongkir ditambahkan ke tagihan pelunasan), atau kamu pesan kurir sendiri, sesuai kesepakatan dengan admin.</td></tr>
-  <tr><td>Minimal berapa box?</td><td>Sewa satuan minimal 3 box.</td></tr>
-</table></div></details>
-<details class="acc"><summary>Frame mahar</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Berapa lama pengerjaannya?</td><td>14 sampai 20 hari setelah desain fix, menyesuaikan antrian. Desain perlu fix paling lambat 30 hari sebelum acara.</td></tr>
-  <tr><td>Bisa lihat desain dulu? Revisinya berapa kali?</td><td>Bisa. Desain dikirim dulu untuk kamu cek, dan revisi bebas tanpa batas selama desain belum fix. Perubahan setelah desain fix dikenakan biaya sesuai yang diinfokan admin sebelumnya.</td></tr>
-  <tr><td>Mahar bisa dikirim ke luar kota?</td><td>Bisa ke seluruh Pulau Jawa lewat Paxel/GoSend/GrabSend sesuai pilihanmu. Pengiriman ke luar Pulau Jawa belum tersedia. Mahar juga bisa diambil di workshop.</td></tr>
-</table></div></details>
-<details class="acc"><summary>Undangan digital</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Apa bedanya Amethyst, Emerald, Sapphire?</td><td>Tabel fitur dan bentuk link (diambil otomatis dari data harga <a href="#satuan">1.1</a>).</td></tr>
-  <tr><td>Undanganku aktif sampai kapan?</td><td>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara selesai. Amethyst dan Emerald bisa ditambah add-on Masa aktif selamanya.</td></tr>
-  <tr><td>Berapa lama sampai undangan jadi? Revisinya berapa kali?</td><td>Undangan template langsung jadi begitu kamu mengirim data undangan (setelah pembayaran dikonfirmasi admin). Undangan custom 7 sampai 10 hari setelah desain fix, dan desain perlu fix paling lambat 30 hari sebelum acara. Ilustrasi menyusul 3 hari (AI) atau 7 hari (Creator) setelah foto lengkap, undanganmu tetap bisa dipakai sambil menunggu. Revisi tulisan atau perbaikan error dari pihak Momento gratis kapan saja sampai acara. Perubahan desain (elemen, warna, susunan bagian undangan) setelah desain fix dikenakan biaya.</td></tr>
-  <tr><td>Link per tamu itu apa? Bagaimana cara kirimnya?</td><td>Tiap tamu punya link sendiri yang menampilkan namanya. Kamu bisa kirim langsung dari Client Page lewat WhatsApp atau salin linknya. Jumlah tamu tidak dibatasi.</td></tr>
-  <tr><td>Kenapa link Sapphire berubah setelah 1 tahun?</td><td>Link <code>nama.momento.web.id</code> aktif 1 tahun sejak tanggal acara, lalu pindah ke <code>momento.web.id/nama</code>. Link lama otomatis diarahkan ke alamat baru, jadi tetap bisa dibuka.</td></tr>
-</table></div></details>
-<details class="acc"><summary>Client Page &amp; lainnya</summary><div class="accb">
-<table>
-  <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
-  <tr><td>Bagaimana cara cek progres pesanan?</td><td>Masuk di <code>momento.web.id/client</code> pakai akun Google yang kamu pakai saat pesan. Link di WhatsApp dari Momento juga langsung membawamu ke sana. Ganti akun Google? Kabari admin, nanti kami pindahkan pesananmu.</td></tr>
-  <tr><td>Boleh coba undangan dulu sebelum pesan?</td><td>Boleh. Masuk dengan akun Google, lalu isi data undangan untuk melihat temanya. Hasil coba bertanda "Contoh" dan belum bisa dibagikan. Kalau jadi pesan, datanya ikut terbawa.</td></tr>
-  <tr><td>WCC/MC itu dari Momento?</td><td>Dari partner kami @ay.guideyou. Kamu pesan dan bayar lewat Momento, lalu setelah DP tim partner menghubungimu langsung.</td></tr>
-</table></div></details>
-
-<h3 class="st faq-sub" id="qna-dev">Notes for developer</h3>
-<div class="note dev"><b>Notes for developer</b><ul>
-  <li>Angka di jawaban (persen DP, denda, masa aktif, harga paket) diambil dari pengaturan harga di admin, bukan ditulis manual, supaya tidak beda dengan Harga.</li>
-  <li>Pertanyaan dan jawaban bisa ditambah, diubah, diurutkan, dan disembunyikan dari admin, tab Konten landing page → FAQ.</li>
-  <li>Isi alur pemesanan (<a href="#qna-alur">Alur pemesanan</a>) juga bisa diubah dari admin, terutama perkiraan waktu proses.</li>
-  <li>Tombol WA membuka chat admin dengan pesan awal "Halo Momento, saya mau tanya soal ...".</li>
-  <li>FAQ ditandai sebagai FAQ untuk mesin pencari supaya pertanyaan bisa muncul langsung di hasil Google.</li>
-</ul></div>
-
-<h3 id="wf-qna" class="st">Wireframe FAQ</h3>
-<p>Tampilan HP halaman FAQ: alur pemesanan per produk di paling atas (tab produk bisa diklik), lalu daftar pertanyaan yang bisa dibuka-tutup. Isi lengkap di <a href="#qna">bagian 3.6</a>.</p>
-<div class="frame"><div class="bar"><span>Wireframe FAQ (Mobile)</span><a href="wf/qna.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
-<iframe srcdoc="<!DOCTYPE html>
-<html lang=&quot;id&quot;>
-<head>
-<meta charset=&quot;UTF-8&quot;>
-<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
-<title>Momento · Wireframe FAQ</title>
-<style>
-* { box-sizing: border-box; }
-body { margin: 0; font-family: &quot;Segoe UI&quot;, Arial, sans-serif; background: #f2f2f0; color: #333; }
-header.top { padding: 20px 28px 6px; }
-header.top h1 { margin: 0 0 4px; font-size: 20px; }
-header.top p { margin: 0; color: #666; font-size: 13px; max-width: 1000px; line-height: 1.5; }
-.flow { display: flex; gap: 28px; padding: 20px 28px 40px; overflow-x: auto; align-items: flex-start; }
-.col { flex: 0 0 380px; }
-.col.wide { flex: 0 0 360px; }
-.flabel { font-weight: 700; font-size: 14px; margin-bottom: 8px; }
-.flabel span { display: inline-block; background: #333; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 12px; margin-right: 6px; }
-.phone { background: #fff; border: 2px solid #444; border-radius: 26px; padding: 14px 14px 18px; min-height: 720px; }
-.phone .bar { height: 6px; width: 80px; background: #ccc; border-radius: 4px; margin: 0 auto 12px; }
-.nav { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #777; border-bottom: 1px solid #e3e3e3; padding-bottom: 8px; margin-bottom: 10px; }
-.logo { font-weight: 700; color: #333; letter-spacing: 1px; }
-h3 { font-size: 18px; margin: 6px 0 4px; }
-h4 { font-size: 14px; margin: 14px 0 6px; }
-.muted { color: #888; font-size: 12px; }
-.search { border: 1px solid #bbb; border-radius: 18px; padding: 8px 12px; font-size: 13px; color: #999; margin: 10px 0; }
-.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
-.tabs button { flex: 0 0 auto; font: inherit; font-size: 12px; border: 1px solid #aaa; background: #fff; border-radius: 14px; padding: 5px 11px; cursor: pointer; color: #333; }
-.tabs button.on { background: #333; color: #fff; border-color: #333; }
-.steps { list-style: none; margin: 10px 0 0; padding: 0; border-left: 2px solid #ccc; }
-.steps li { position: relative; padding: 0 0 10px 16px; font-size: 13px; line-height: 1.4; }
-.steps li::before { content: &quot;&quot;; position: absolute; left: -7px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #333; }
-.steps li b { display: block; }
-.steps .t { display: inline-block; font-size: 11px; background: #eee; border-radius: 8px; padding: 1px 7px; margin-top: 2px; }
-.hint { font-size: 12px; background: #f6f6f3; border: 1px dashed #bbb; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
-.cat { font-size: 12px; font-weight: 700; color: #555; margin: 14px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
-details { border: 1px solid #ccc; border-radius: 8px; margin: 6px 0; background: #fff; }
-summary { cursor: pointer; padding: 9px 10px; font-size: 13px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 8px; }
-summary::after { content: &quot;+&quot;; color: #777; }
-details[open] summary::after { content: &quot;−&quot;; }
-details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #444; }
-.tbd { display: inline-block; font-size: 10px; border: 1px dashed #999; border-radius: 6px; padding: 0 5px; color: #777; margin-left: 4px; font-weight: 400; }
-.cta { display: block; text-align: center; background: #333; color: #fff; border-radius: 10px; padding: 11px; font-size: 13px; margin-top: 14px; text-decoration: none; }
-.note { background: #fff; border: 1px solid #ccc; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.5; }
-.note ul { margin: 6px 0 0; padding-left: 18px; }
-.note li { margin-bottom: 6px; }
-@media (max-width: 1240px) {
-  .flow { flex-wrap: wrap; gap: 16px; padding: 20px 16px 40px; }
-  .col { flex: 1 1 340px; min-width: 0; }
-  .col.wide { flex: 1 1 240px; }
-}
-</style>
-<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
-<style id=&quot;v126-teks&quot;>
-/* v1.26: teks penjelasan di luar layar HP dibesarkan */
-html body header.top h1{font-size:24px}
-html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
-html body .stepper a{font-size:14px;padding:7px 14px}
-html body .flabel{font-size:16.5px}
-html body .flabel span{font-size:13px;min-width:24px;height:24px;line-height:24px}
-html body .notes{font-size:15px;line-height:1.6}
-html body .note{font-size:15px;line-height:1.6;padding:12px 14px}
-html body .note b{font-size:15.5px}
-html body .pair>.notes{width:360px}
-html body #pl .note,html body #fm .notes{font-size:15px;line-height:1.6}
-html body #pl .note{padding:12px 14px}
-html body #fm .notes{padding:12px 14px}
-html body #fm .label,html body .label{font-size:16.5px}
-html body footer{font-size:14px;line-height:1.6}
-</style></head>
-<body>
-<header class=&quot;top&quot;>
-<h1>Wireframe Halaman FAQ · momento.web.id/faq</h1>
-<p>Tampilan HP (paling banyak dipakai calon client). Layar 1: alur pemesanan per produk di paling atas, tab produk bisa diklik. Layar 2: daftar pertanyaan per kelompok, bisa dibuka-tutup.</p>
-</header>
-<div class=&quot;flow&quot;>
-
-<div class=&quot;col&quot;>
-<div class=&quot;flabel&quot;><span>1</span>Alur pemesanan per produk</div>
-<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
-<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>Pricelist · Pesan · FAQ ☰</span></div>
-<h3>FAQ Momento</h3>
-<div class=&quot;muted&quot;>Mulai dari pesan sampai selesai, plus jawaban pertanyaan yang paling sering ditanyakan.</div>
-<div class=&quot;search&quot;>🔍 Cari pertanyaan, misal &quot;DP&quot; atau &quot;ganti tanggal&quot;</div>
-<h4>Alur pemesanan</h4>
-<div class=&quot;tabs&quot; id=&quot;tabs&quot;>
-<button type=&quot;button&quot; class=&quot;on&quot; data-p=&quot;und&quot;>Undangan</button><button type=&quot;button&quot; data-p=&quot;mah&quot;>Frame Mahar</button><button type=&quot;button&quot; data-p=&quot;ses&quot;>Seserahan</button><button type=&quot;button&quot; data-p=&quot;wcc&quot;>WCC/MC</button><button type=&quot;button&quot; data-p=&quot;pak&quot;>Paket</button>
-</div>
-
-<div data-pane=&quot;und&quot;>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
-<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
-<li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
-<li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
-<li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
-<li><b>Acara</b>Undangan tetap aktif 3 bulan (Amethyst), 1 tahun (Emerald), atau selamanya (Sapphire) setelah acara.</li>
-</ol>
-</div>
-<div data-pane=&quot;mah&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data mahar</b>Nama, tanggal, isi mahar, pilihan frame.</li>
-<li><b>Desain dikirim untuk dicek</b>Revisi tanpa batas sampai desain fix.</li>
-<li><b>Frame dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>14 sampai 20 hari setelah desain fix</span></li>
-<li><b>Mahar selesai, foto dikirim</b></li>
-<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
-<li><b>Diambil di workshop atau dikirim</b>Pengiriman se-Pulau Jawa.</li>
-</ol>
-</div>
-<div data-pane=&quot;ses&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 30%</b>Tipe box yang penuh di tanggalmu tidak bisa dipilih.<span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data &amp;amp; daftar barang</b>Tulis semua barang per box.<span class=&quot;t&quot;>H-3 sebelum barang diantar</span></li>
-<li><b>Antar barang ke workshop</b><span class=&quot;t&quot;>H-30 sampai H-14</span></li>
-<li><b>Cek barang bersama admin</b>Kamu centang &quot;Daftar ini sesuai&quot; di Client Page.</li>
-<li><b>Seserahan dihias, foto hasil dikirim</b><span class=&quot;t&quot;>10 sampai 14 hari, selesai paling lambat H-3</span></li>
-<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
-<li><b>Ambil atau dikirim</b><span class=&quot;t&quot;>H-2 atau H-1</span></li>
-<li><b>Acara, lalu box dikembalikan</b><span class=&quot;t&quot;>paling lambat H+2</span></li>
-</ol>
-<div class=&quot;hint&quot;>Contoh acara Sabtu 20 Jun: ambil paling cepat Kamis 18 Jun, kembalikan paling lambat Senin 22 Jun.</div>
-</div>
-<div data-pane=&quot;wcc&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 50% di Momento</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Tim @ay.guideyou menghubungimu</b>Brief, rundown, dan transport dibahas langsung.</li>
-<li><b>Pelunasan</b><span class=&quot;t&quot;>H-7 acara</span></li>
-<li><b>Hari acara</b>Hasil dan progres langsung dari tim partner.</li>
-</ol>
-</div>
-<div data-pane=&quot;pak&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan paket &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data tiap produk di paket</b></li>
-<li><b>Link undangan aktif setelah DP</b>Tidak perlu menunggu lunas.</li>
-<li><b>Mahar &amp;amp; seserahan berjalan seperti alur masing-masing</b></li>
-<li><b>Pelunasan paket</b><span class=&quot;t&quot;>H-1 sebelum barang paling awal diambil/dikirim</span></li>
-<li><b>Acara</b></li>
-</ol>
-</div>
-<div class=&quot;hint&quot;>Kapan paling lambat pesan? Undangan template kapan saja (kalau pakai add-on ilustrasi, Add Yours Instagram, atau Custom domain: H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 sebelum acara.</div>
-</div>
-</div>
-
-<div class=&quot;col&quot;>
-<div class=&quot;flabel&quot;><span>2</span>Daftar pertanyaan</div>
-<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
-<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>FAQ ☰</span></div>
-<div class=&quot;tabs&quot;><button type=&quot;button&quot; class=&quot;on&quot;>Semua</button><button type=&quot;button&quot;>Bayar</button><button type=&quot;button&quot;>Paket</button><button type=&quot;button&quot;>Seserahan</button><button type=&quot;button&quot;>Mahar</button><button type=&quot;button&quot;>Undangan</button></div>
-
-<div class=&quot;cat&quot;>Pemesanan &amp;amp; pembayaran</div>
-<details open><summary>Berapa DP-nya?</summary><div class=&quot;a&quot;>Sewa seserahan 30%. Undangan digital, frame mahar, WCC/MC, dan paket 50%. Nominal DP dibulatkan ke kelipatan Rp50.000.</div></details>
-<details><summary>Bayarnya lewat apa?</summary><div class=&quot;a&quot;>Transfer ke rekening Bank Jago Momento sesuai nominal (sudah termasuk kode unik 3 digit), lalu upload bukti. Dikonfirmasi admin maks. 1x24 jam.</div></details>
-<details><summary>Bisa ganti tanggal acara?</summary><div class=&quot;a&quot;>Diundur: undangan &amp;amp; seserahan gratis. Dimajukan: gratis selama waktunya cukup, kalau harus dikebut ada biaya kilat (undangan custom Rp50.000, mahar Rp150.000). Mahar juga kena biaya ganti tulisan tanggal setelah desain fix. WCC/MC: mengikuti kebijakan @ay.guideyou.</div></details>
-<details><summary>Kalau batal, uangnya kembali?</summary><div class=&quot;a&quot;>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</div></details>
-
-<div class=&quot;cat&quot;>Sewa seserahan</div>
-<details><summary>Kapan box diambil dan dikembalikan?</summary><div class=&quot;a&quot;>Paling cepat diambil 2 hari sebelum acara, paling lambat dikembalikan 2 hari setelah acara. Lewat dari itu kena Rp50.000 per hari.</div></details>
-<details><summary>Kalau barangku rusak saat dihias?</summary><div class=&quot;a&quot;>Diganti 100% sesuai harga barang saat ini. Barang di luar daftar tidak ditanggung.</div></details>
-
-<div class=&quot;cat&quot;>Frame mahar</div>
-<details><summary>Berapa lama pengerjaannya?</summary><div class=&quot;a&quot;>14 sampai 20 hari setelah desain fix, menyesuaikan antrian.</div></details>
-
-<div class=&quot;cat&quot;>Undangan digital</div>
-<details><summary>Undanganku aktif sampai kapan?</summary><div class=&quot;a&quot;>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara.</div></details>
-
-<div class=&quot;cat&quot;>Client Page</div>
-<details><summary>Bagaimana cek progres pesanan?</summary><div class=&quot;a&quot;>Masuk di momento.web.id/client pakai akun Google yang kamu pakai saat pesan. Link di WA dari Momento juga membawamu ke sana.</div></details>
-
-<a class=&quot;cta&quot; href=&quot;#&quot;>Masih bingung? Tanya admin via WhatsApp</a>
-<div class=&quot;muted&quot; style=&quot;text-align:center;margin-top:8px&quot;>Aturan lengkap: S&amp;amp;K sewa seserahan</div>
-</div>
-</div>
-
-<div class=&quot;col wide&quot;>
-<div class=&quot;flabel&quot;><span>i</span>Catatan</div>
-<div class=&quot;note&quot;>
-<ul>
-<li><b>Urutan:</b> alur pemesanan di paling atas, baru daftar pertanyaan (permintaan Vira 18 Des).</li>
-<li><b>Tab produk</b> mengganti isi alur tanpa pindah halaman. Waktu proses tampil sebagai label abu.</li>
-<li><b>Pertanyaan</b> dikelompokkan, bisa dicari, dan filter kategori di atas. Wireframe hanya menampilkan sebagian; daftar lengkap ada di bagian 3.6.</li>
-<li><b>Angka</b> seperti DP, denda, dan masa aktif diambil dari pengaturan harga di admin, supaya tidak beda dengan Pricelist.</li>
-<li><b>Isi teks</b> diubah lewat admin, tab Konten landing page → FAQ.</li>
-<li><b>Tombol WA</b> membuka chat admin dengan pesan &quot;Halo Momento, saya mau tanya soal ...&quot;.</li>
-</ul>
-</div>
-</div>
-
-</div>
-<script>
-document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){
-document.querySelectorAll('#tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
-document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttribute('data-pane')!==b.getAttribute('data-p')});
-});});
-</script>
-
-</body>
-</html>
-" style="height:900px" loading="lazy" title="FAQ"></iframe></div>
-<div class="frame" id="wf-faq-desktop"><div class="bar"><span>Wireframe FAQ (Desktop)</span><a href="wf/qna-desktop.html?v=160d" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
-<iframe srcdoc="<!DOCTYPE html>
-<html lang=&quot;id&quot;>
-<head>
-<meta charset=&quot;UTF-8&quot;>
-<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;>
-<title>Momento · Wireframe FAQ | Desktop</title>
-<style>
-* { box-sizing: border-box; }
-body { margin: 0; font-family: &quot;Segoe UI&quot;, Arial, sans-serif; background: #f2f2f0; color: #333; }
-header.top { padding: 20px 28px 6px; }
-header.top h1 { margin: 0 0 4px; font-size: 20px; }
-header.top p { margin: 0; color: #666; font-size: 13px; max-width: 1000px; line-height: 1.5; }
-.flow { display: flex; gap: 28px; padding: 20px 28px 40px; overflow-x: auto; align-items: flex-start; }
-.col { flex: 0 0 380px; }
-.col.wide { flex: 0 0 360px; }
-.flabel { font-weight: 700; font-size: 14px; margin-bottom: 8px; }
-.flabel span { display: inline-block; background: #333; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 12px; margin-right: 6px; }
-.phone { background: #fff; border: 2px solid #444; border-radius: 26px; padding: 14px 14px 18px; min-height: 720px; }
-.phone .bar { height: 6px; width: 80px; background: #ccc; border-radius: 4px; margin: 0 auto 12px; }
-.nav { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #777; border-bottom: 1px solid #e3e3e3; padding-bottom: 8px; margin-bottom: 10px; }
-.logo { font-weight: 700; color: #333; letter-spacing: 1px; }
-h3 { font-size: 18px; margin: 6px 0 4px; }
-h4 { font-size: 14px; margin: 14px 0 6px; }
-.muted { color: #888; font-size: 12px; }
-.search { border: 1px solid #bbb; border-radius: 18px; padding: 8px 12px; font-size: 13px; color: #999; margin: 10px 0; }
-.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
-.tabs button { flex: 0 0 auto; font: inherit; font-size: 12px; border: 1px solid #aaa; background: #fff; border-radius: 14px; padding: 5px 11px; cursor: pointer; color: #333; }
-.tabs button.on { background: #333; color: #fff; border-color: #333; }
-.steps { list-style: none; margin: 10px 0 0; padding: 0; border-left: 2px solid #ccc; }
-.steps li { position: relative; padding: 0 0 10px 16px; font-size: 13px; line-height: 1.4; }
-.steps li::before { content: &quot;&quot;; position: absolute; left: -7px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #333; }
-.steps li b { display: block; }
-.steps .t { display: inline-block; font-size: 11px; background: #eee; border-radius: 8px; padding: 1px 7px; margin-top: 2px; }
-.hint { font-size: 12px; background: #f6f6f3; border: 1px dashed #bbb; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
-.cat { font-size: 12px; font-weight: 700; color: #555; margin: 14px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
-details { border: 1px solid #ccc; border-radius: 8px; margin: 6px 0; background: #fff; }
-summary { cursor: pointer; padding: 9px 10px; font-size: 13px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 8px; }
-summary::after { content: &quot;+&quot;; color: #777; }
-details[open] summary::after { content: &quot;−&quot;; }
-details .a { padding: 0 10px 10px; font-size: 13px; line-height: 1.5; color: #444; }
-.tbd { display: inline-block; font-size: 10px; border: 1px dashed #999; border-radius: 6px; padding: 0 5px; color: #777; margin-left: 4px; font-weight: 400; }
-.cta { display: block; text-align: center; background: #333; color: #fff; border-radius: 10px; padding: 11px; font-size: 13px; margin-top: 14px; text-decoration: none; }
-.note { background: #fff; border: 1px solid #ccc; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.5; }
-.note ul { margin: 6px 0 0; padding-left: 18px; }
-.note li { margin-bottom: 6px; }
-@media (max-width: 1240px) {
-  .flow { flex-wrap: wrap; gap: 16px; padding: 20px 16px 40px; }
-  .col { flex: 1 1 340px; min-width: 0; }
-  .col.wide { flex: 1 1 240px; }
-}
-</style>
-<style>html.prd-dk{background:#fff;filter:invert(.94) hue-rotate(180deg)}html.prd-dk body::after{content:&quot;&quot;;position:fixed;inset:0;background:#eff5fe;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.prd-dk body .note,html.prd-dk body #pl .note,html.prd-dk body #fm .notes,html.prd-dk body .notes:has(>ol){background:#dcdfe5;border-color:#c4c9d1}html.prd-dk img,html.prd-dk video,html.prd-dk picture{filter:invert(1) hue-rotate(180deg)}</style>
-<script>(function(){function ap(v){document.documentElement.classList.toggle('prd-dk',v==='dark')}var v=null;try{v=localStorage.getItem('prd-theme')}catch(e){}if(!v)v=(window.matchMedia&amp;&amp;matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';ap(v);addEventListener('message',function(e){if(e.data&amp;&amp;e.data.prdTheme)ap(e.data.prdTheme)});addEventListener('storage',function(e){if(e.key==='prd-theme')ap(e.newValue)});})();</script>
-<style id=&quot;v126-teks&quot;>
-/* v1.26: teks penjelasan di luar layar HP dibesarkan */
-html body header.top h1{font-size:24px}
-html body header.top p{font-size:15.5px;line-height:1.6;max-width:1200px}
-html body .stepper a{font-size:14px;padding:7px 14px}
-html body .flabel{font-size:16.5px}
-html body .flabel span{font-size:13px;min-width:24px;height:24px;line-height:24px}
-html body .notes{font-size:15px;line-height:1.6}
-html body .note{font-size:15px;line-height:1.6;padding:12px 14px}
-html body .note b{font-size:15.5px}
-html body .pair>.notes{width:360px}
-html body #pl .note,html body #fm .notes{font-size:15px;line-height:1.6}
-html body #pl .note{padding:12px 14px}
-html body #fm .notes{padding:12px 14px}
-html body #fm .label,html body .label{font-size:16.5px}
-html body footer{font-size:14px;line-height:1.6}
-</style><style>/* ponytail: this prototype reuses the mobile FAQ copy, not production data. */
-body{max-width:1440px;margin:auto}
-body .flow{display:grid;gap:24px;padding:18px clamp(12px,3vw,40px) 32px;overflow:visible}
-.flow>.col{min-width:0}
-.phone{border-radius:14px;min-height:0;padding:clamp(12px,3vw,32px)}
-.phone>.bar{display:none}
-.phone>.nav{min-height:48px;font-size:14px}
-.phone h3{font-size:32px;margin:12px 0 4px}
-.phone h4{font-size:22px;margin:18px 0 8px}
-.phone .muted{font-size:15px;color:#555;line-height:1.55}
-.phone .tabs{gap:8px;flex-wrap:wrap;overflow:visible}
-.phone .tabs button,.search input,.cta,.phone summary{min-height:44px;font-size:15px}
-.phone .tabs button{padding:8px 14px}
-.steps{list-style:decimal inside;border:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}
-.steps li{border:1px solid #ccc;border-radius:10px;background:#fafaf9;padding:12px;font-size:15px;overflow-wrap:anywhere}
-.steps li::before{display:none}
-.steps li::marker{font-weight:700}
-.steps li b{display:inline;margin-left:4px}.steps li b::after{content:' '}
-.steps .t{display:table;font-size:12px;margin-top:6px}
-.phone>.hint,[data-pane] .hint{margin-top:14px;font-size:14px;line-height:1.5}
-.faq-layout{display:grid;grid-template-columns:192px minmax(0,1fr);gap:24px;margin-top:16px;align-items:start}
-.faq-sidebar{display:grid;gap:8px}
-.faq-sidebar .tabs{display:grid}
-.faq-sidebar button{text-align:left;border-radius:8px}
-.search{border:0;padding:0!important;margin:12px 0;color:#333;display:grid;gap:5px;font-weight:600}
-.search input{width:100%;padding:8px 12px;border:1px solid #777;border-radius:8px;font:inherit;font-size:15px}
-.phone summary{padding:10px 12px;align-items:center}
-.phone details .a{font-size:15px;padding:0 12px 12px}
-.faq-group .cat{color:#555}
-.cta{width:fit-content;max-width:100%;margin:14px auto 0;padding-inline:18px;display:flex;align-items:center;justify-content:center}
-.faq-help .muted{text-align:left!important}
-:focus-visible{outline:2px solid #333;outline-offset:3px}
-[hidden]{display:none!important}
-@media(max-width:680px){.faq-layout{grid-template-columns:1fr;gap:10px}.faq-sidebar .tabs{display:flex}.phone h3{font-size:28px}}
-</style></head>
-<body>
-<header class=&quot;top&quot;>
-<h1>Wireframe Halaman FAQ · momento.web.id/faq | Desktop</h1>
-<p>Versi desktop. Alur pemesanan per produk tetap di atas, dilanjutkan daftar pertanyaan dengan filter kategori dan pencarian.</p>
-</header>
-<div class=&quot;flow&quot;>
-
-<div class=&quot;col&quot;>
-<div class=&quot;flabel&quot;><span>1</span>Alur pemesanan per produk</div>
-<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
-<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>Pricelist · Pesan · FAQ ☰</span></div>
-<h3>FAQ Momento</h3>
-<div class=&quot;muted&quot;>Mulai dari pesan sampai selesai, plus jawaban pertanyaan yang paling sering ditanyakan.</div>
-<div class=&quot;search&quot;>🔍 Cari pertanyaan, misal &quot;DP&quot; atau &quot;ganti tanggal&quot;</div>
-<h4>Alur pemesanan</h4>
-<div class=&quot;tabs&quot; id=&quot;tabs&quot;>
-<button type=&quot;button&quot; class=&quot;on&quot; data-p=&quot;und&quot;>Undangan</button><button type=&quot;button&quot; data-p=&quot;mah&quot;>Frame Mahar</button><button type=&quot;button&quot; data-p=&quot;ses&quot;>Seserahan</button><button type=&quot;button&quot; data-p=&quot;wcc&quot;>WCC/MC</button><button type=&quot;button&quot; data-p=&quot;pak&quot;>Paket</button>
-</div>
-
-<div data-pane=&quot;und&quot;>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
-<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
-<li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
-<li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
-<li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
-<li><b>Acara</b>Undangan tetap aktif 3 bulan (Amethyst), 1 tahun (Emerald), atau selamanya (Sapphire) setelah acara.</li>
-</ol>
-</div>
-<div data-pane=&quot;mah&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data mahar</b>Nama, tanggal, isi mahar, pilihan frame.</li>
-<li><b>Desain dikirim untuk dicek</b>Revisi tanpa batas sampai desain fix.</li>
-<li><b>Frame dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>14 sampai 20 hari setelah desain fix</span></li>
-<li><b>Mahar selesai, foto dikirim</b></li>
-<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
-<li><b>Diambil di workshop atau dikirim</b>Pengiriman se-Pulau Jawa.</li>
-</ol>
-</div>
-<div data-pane=&quot;ses&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 30%</b>Tipe box yang penuh di tanggalmu tidak bisa dipilih.<span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data &amp;amp; daftar barang</b>Tulis semua barang per box.<span class=&quot;t&quot;>H-3 sebelum barang diantar</span></li>
-<li><b>Antar barang ke workshop</b><span class=&quot;t&quot;>H-30 sampai H-14</span></li>
-<li><b>Cek barang bersama admin</b>Kamu centang &quot;Daftar ini sesuai&quot; di Client Page.</li>
-<li><b>Seserahan dihias, foto hasil dikirim</b><span class=&quot;t&quot;>10 sampai 14 hari, selesai paling lambat H-3</span></li>
-<li><b>Pelunasan + ongkir</b><span class=&quot;t&quot;>H-1 sebelum diambil/dikirim</span></li>
-<li><b>Ambil atau dikirim</b><span class=&quot;t&quot;>H-2 atau H-1</span></li>
-<li><b>Acara, lalu box dikembalikan</b><span class=&quot;t&quot;>paling lambat H+2</span></li>
-</ol>
-<div class=&quot;hint&quot;>Contoh acara Sabtu 20 Jun: ambil paling cepat Kamis 18 Jun, kembalikan paling lambat Senin 22 Jun.</div>
-</div>
-<div data-pane=&quot;wcc&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan &amp;amp; bayar DP 50% di Momento</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Tim @ay.guideyou menghubungimu</b>Brief, rundown, dan transport dibahas langsung.</li>
-<li><b>Pelunasan</b><span class=&quot;t&quot;>H-7 acara</span></li>
-<li><b>Hari acara</b>Hasil dan progres langsung dari tim partner.</li>
-</ol>
-</div>
-<div data-pane=&quot;pak&quot; hidden>
-<ol class=&quot;steps&quot;>
-<li><b>Pesan paket &amp;amp; bayar DP 50%</b><span class=&quot;t&quot;>Hari ini</span></li>
-<li><b>Lengkapi data tiap produk di paket</b></li>
-<li><b>Link undangan aktif setelah DP</b>Tidak perlu menunggu lunas.</li>
-<li><b>Mahar &amp;amp; seserahan berjalan seperti alur masing-masing</b></li>
-<li><b>Pelunasan paket</b><span class=&quot;t&quot;>H-1 sebelum barang paling awal diambil/dikirim</span></li>
-<li><b>Acara</b></li>
-</ol>
-</div>
-<div class=&quot;hint&quot;>Kapan paling lambat pesan? Undangan template kapan saja (kalau pakai add-on ilustrasi, Add Yours Instagram, atau Custom domain: H-14), undangan custom H-45, frame mahar H-60, sewa seserahan H-45 sebelum acara.</div>
-</div>
-</div>
-
-<div class=&quot;col&quot;>
-<div class=&quot;flabel&quot;><span>2</span>Daftar pertanyaan</div>
-<div class=&quot;phone&quot;><div class=&quot;bar&quot;></div>
-<div class=&quot;nav&quot;><span class=&quot;logo&quot;>MOMENTO</span><span>FAQ ☰</span></div>
-<div class=&quot;tabs&quot;><button type=&quot;button&quot; class=&quot;on&quot;>Semua</button><button type=&quot;button&quot;>Bayar</button><button type=&quot;button&quot;>Paket</button><button type=&quot;button&quot;>Seserahan</button><button type=&quot;button&quot;>Mahar</button><button type=&quot;button&quot;>Undangan</button></div>
-
-<div class=&quot;cat&quot;>Pemesanan &amp;amp; pembayaran</div>
-<details open><summary>Berapa DP-nya?</summary><div class=&quot;a&quot;>Sewa seserahan 30%. Undangan digital, frame mahar, WCC/MC, dan paket 50%. Nominal DP dibulatkan ke kelipatan Rp50.000.</div></details>
-<details><summary>Bayarnya lewat apa?</summary><div class=&quot;a&quot;>Transfer ke rekening Bank Jago Momento sesuai nominal (sudah termasuk kode unik 3 digit), lalu upload bukti. Dikonfirmasi admin maks. 1x24 jam.</div></details>
-<details><summary>Bisa ganti tanggal acara?</summary><div class=&quot;a&quot;>Diundur: undangan &amp;amp; seserahan gratis. Dimajukan: gratis selama waktunya cukup, kalau harus dikebut ada biaya kilat (undangan custom Rp50.000, mahar Rp150.000). Mahar juga kena biaya ganti tulisan tanggal setelah desain fix. WCC/MC: mengikuti kebijakan @ay.guideyou.</div></details>
-<details><summary>Kalau batal, uangnya kembali?</summary><div class=&quot;a&quot;>DP tidak dikembalikan. Kalau sudah lunas, dana dikembalikan 50%.</div></details>
-
-<div class=&quot;cat&quot;>Sewa seserahan</div>
-<details><summary>Kapan box diambil dan dikembalikan?</summary><div class=&quot;a&quot;>Paling cepat diambil 2 hari sebelum acara, paling lambat dikembalikan 2 hari setelah acara. Lewat dari itu kena Rp50.000 per hari.</div></details>
-<details><summary>Kalau barangku rusak saat dihias?</summary><div class=&quot;a&quot;>Diganti 100% sesuai harga barang saat ini. Barang di luar daftar tidak ditanggung.</div></details>
-
-<div class=&quot;cat&quot;>Frame mahar</div>
-<details><summary>Berapa lama pengerjaannya?</summary><div class=&quot;a&quot;>14 sampai 20 hari setelah desain fix, menyesuaikan antrian.</div></details>
-
-<div class=&quot;cat&quot;>Undangan digital</div>
-<details><summary>Undanganku aktif sampai kapan?</summary><div class=&quot;a&quot;>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara.</div></details>
-
-<div class=&quot;cat&quot;>Client Page</div>
-<details><summary>Bagaimana cek progres pesanan?</summary><div class=&quot;a&quot;>Masuk di momento.web.id/client pakai akun Google yang kamu pakai saat pesan. Link di WA dari Momento juga membawamu ke sana.</div></details>
-
-<a class=&quot;cta&quot; href=&quot;#&quot;>Masih bingung? Tanya admin via WhatsApp</a>
-<div class=&quot;muted&quot; style=&quot;text-align:center;margin-top:8px&quot;>Aturan lengkap: S&amp;amp;K sewa seserahan</div>
-</div>
-</div>
-
-<div class=&quot;col wide&quot;>
-<div class=&quot;flabel&quot;><span>i</span>Catatan</div>
-<div class=&quot;note&quot;>
-<ul>
-<li><b>Urutan:</b> alur pemesanan di paling atas, baru daftar pertanyaan (permintaan Vira 18 Des).</li>
-<li><b>Tab produk</b> mengganti isi alur tanpa pindah halaman. Waktu proses tampil sebagai label abu.</li>
-<li><b>Pertanyaan</b> dikelompokkan, bisa dicari, dan filter kategori di atas. Wireframe hanya menampilkan sebagian; daftar lengkap ada di bagian 3.6.</li>
-<li><b>Angka</b> seperti DP, denda, dan masa aktif diambil dari pengaturan harga di admin, supaya tidak beda dengan Pricelist.</li>
-<li><b>Isi teks</b> diubah lewat admin, tab Konten landing page → FAQ.</li>
-<li><b>Tombol WA</b> membuka chat admin dengan pesan &quot;Halo Momento, saya mau tanya soal ...&quot;.</li>
-</ul>
-</div>
-</div>
-
-</div>
-<script>
-document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){
-document.querySelectorAll('#tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
-document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttribute('data-pane')!==b.getAttribute('data-p')});
-});});
-</script>
-
-<script>// Desktop layout for the FAQ wireframe: alur produk tetap di atas, FAQ pindah ke sidebar + daftar.
-(() => {
-  const [overview, faq] = document.querySelectorAll('.phone');
-  overview.querySelector('.nav span:last-child').textContent = 'Pricelist · Pesan · FAQ';
-  overview.querySelector('.search').remove();
-  faq.querySelector('.nav').remove();
-  const tabs = faq.querySelector('.tabs');
-  tabs.setAttribute('role','group');
-  tabs.setAttribute('aria-label','Kategori FAQ');
-  const layout = document.createElement('div');
-  layout.className = 'faq-layout';
-  layout.innerHTML = `<aside class=&quot;faq-sidebar&quot;></aside><div><label class=&quot;search&quot;>Cari pertanyaan<input type=&quot;search&quot; placeholder=&quot;Misal: DP atau ganti tanggal&quot;></label><p class=&quot;muted&quot; role=&quot;status&quot;></p><div class=&quot;faq-main&quot;></div></div>`;
-  tabs.before(layout);
-  layout.firstElementChild.append(tabs);
-  const clientBtn = document.createElement('button');
-  clientBtn.type = 'button';
-  clientBtn.textContent = 'Client Page';
-  tabs.append(clientBtn);
-  const main = layout.querySelector('.faq-main');
-  const input = layout.querySelector('input');
-  const status = layout.querySelector('[role=status]');
-  const map = {'Semua':null,'Bayar':'Pemesanan &amp; pembayaran','Paket':'Pemesanan &amp; pembayaran','Seserahan':'Sewa seserahan','Mahar':'Frame mahar','Undangan':'Undangan digital','Client Page':'Client Page'};
-  const groups = [...faq.querySelectorAll('.cat')].map(cat => {
-    const group = document.createElement('section');
-    group.className = 'faq-group';
-    group.dataset.cat = cat.textContent.trim();
-    cat.before(group);
-    while (group.nextElementSibling?.matches('.cat, details') &amp;&amp; (group.nextElementSibling === cat || group.nextElementSibling.matches('details'))) group.append(group.nextElementSibling);
-    main.append(group);
-    return {group, items: [...group.querySelectorAll('details')]};
-  });
-  const buttons = [...tabs.querySelectorAll('button')];
-  let active = buttons[0];
-  function render(){
-    const term = input.value.trim().toLocaleLowerCase('id');
-    const cat = map[active.textContent];
-    let count = 0;
-    buttons.forEach(b => {b.classList.toggle('on',b===active);b.setAttribute('aria-pressed',String(b===active));});
-    for (const {group,items} of groups) {
-      for (const item of items) {
-        const copy = item.textContent.toLocaleLowerCase('id');
-        item.hidden = (cat !== null &amp;&amp; (active.textContent === 'Paket' ? !copy.includes('paket') : group.dataset.cat !== cat)) || (!!(term) &amp;&amp; !copy.includes(term));
-        count += Number(!item.hidden);
-      }
-      group.hidden = items.every(item => item.hidden);
-    }
-    status.textContent = count ? `${count} pertanyaan ditampilkan` : 'Tidak ada hasil. Coba kata lain atau pilih Semua.';
-  }
-  buttons.forEach(b => b.addEventListener('click',() => {active=b;render();}));
-  input.addEventListener('input',render);
-  document.querySelectorAll('#tabs button').forEach(b => {
-    const sync=()=>document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x.classList.contains('on'))));
-    b.addEventListener('click',sync);sync();
-  });
-  const cta=faq.querySelector('.cta');
-  const demo=document.createElement('p');
-  demo.className='muted';demo.hidden=true;demo.textContent='Simulasi: tombol ini akan membuka chat admin di WhatsApp. Tidak ada pesan yang dikirim.';
-  cta.after(demo);
-  const button=document.createElement('button');button.type='button';button.className='cta';button.textContent=cta.textContent;button.setAttribute('aria-expanded','false');
-  cta.replaceWith(button);button.addEventListener('click',()=>{demo.hidden=!demo.hidden;button.setAttribute('aria-expanded',String(!demo.hidden));});
-  render();
-})();
-</script></body>
-</html>
-" style="height:900px;width:100%" loading="lazy" title="Wireframe FAQ Desktop"></iframe></div>
-
-
 </section>
-<section class="pg"><h2 id="web-admin">6. Admin Page <span class="muted">(momento.web.id/admin)</span></h2>
+<section class="pg"><h2 id="web-admin">8. Admin Page <span class="muted">(momento.web.id/admin)</span></h2>
 <p class="muted"><b>Tujuan.</b> Semua pesanan masuk ke satu tempat dan dipecah per produk. Harga, paket, kalender, kuota, pembayaran, dan penerimaan barang seserahan diatur dari sini, tidak ditulis mati di kode.</p>
 <p class="muted">Halaman pengaturan untuk Owner dan Admin.</p>
 
-<h3 id="st-admin">6.1 Pembagian Fitur</h3>
-<p>Semua fitur bisa diakses dari desktop. Kolom HP disetujui sementara, akan dicek lagi oleh Vira. Wireframe di <a href="#wf-admin">6.2</a> (Desktop View dan Mobile View).</p>
+<h3 id="st-admin">8.1 Pembagian Fitur</h3>
+<p>Semua fitur bisa diakses dari desktop. Kolom HP disetujui sementara, akan dicek lagi oleh Vira. Wireframe di <a href="#wf-admin">8.2</a> (Desktop View dan Mobile View).</p>
 <table>
   <tr><th>Fitur</th><th>Isi</th><th>Desktop</th><th>HP (usulan)</th></tr>
   <tr><td>Dashboard</td><td>Ringkasan pesanan, jadwal hari ini, tagihan jatuh tempo</td><td>Ya</td><td>Ya, versi ringkas: jadwal hari ini dan pesanan baru</td></tr>
@@ -6499,7 +6518,7 @@ document.querySelectorAll('[data-pane]').forEach(function(p){p.hidden=p.getAttri
 </table>
 <div class="note"><b>Akun client</b> berupa akun Google. Admin melihat email, nomor WA, pesanan, dan terakhir aktif. Admin bisa memindahkan pesanan ke email lain (kalau client ganti akun) dan menonaktifkan akses tanpa menghapus data pesanan. Untuk pesanan manual, admin mencatat email client, lalu pesanan muncul saat client login dengan email itu. Admin Page juga masuk lewat Google, hanya email yang didaftarkan Owner.</div>
 
-<h3 id="wf-admin">6.2 Wireframe Admin</h3>
+<h3 id="wf-admin">8.2 Wireframe Admin</h3>
 <h3 id="wf-admin-dt" class="st">Wireframe Desktop View</h3>
 <p>Draft pertama halaman <code>momento.web.id/admin</code>, tampilan laptop, 10 layar. Contoh dilihat Senin, 5 April 2027 dengan pesanan dari case di bagian 4 (data rekaan). Terima barang dari client punya tampilan HP sendiri (di bawah), tambah riwayat (A2) memakai layar HP di <a href="#wf-client">7.1</a>.</p>
 
@@ -7558,11 +7577,11 @@ document.addEventListener('click',e=>{
 " style="height:1000px" loading="lazy" title="Admin HP Terima Barang"></iframe></div>
 
 </section>
-<section class="pg"><h2 id="web-client">7. Client Page <span class="muted">(momento.web.id/client)</span></h2>
+<section class="pg"><h2 id="web-client">9. Client Page <span class="muted">(momento.web.id/client)</span></h2>
 <p class="muted"><b>Tujuan.</b> Client masuk dengan akun Google. Yang sudah pesan bisa mengisi data pesanan, memantau progres tiap produk, melihat tagihan, dan mengelola daftar tamu undangan. Yang belum pesan melihat dashboard kosong dan bisa mencoba isi undangan.</p>
 <p class="muted">Halaman untuk client yang sudah pesan: isi data, pantau progres, invoice, dan daftar tamu undangan.</p>
 
-<h3 id="st-customer">7.1 Pembagian Fitur</h3>
+<h3 id="st-customer">9.1 Pembagian Fitur</h3>
 <p>Satu halaman untuk semua info pesanan client: <b>momento.web.id/client</b>, masuk dengan akun Google (<a href="#login">7.2</a>). Menu produk yang belum dipesan tetap tampil, tapi kosong dan berisi info produk serta tombol pesan, supaya client tertarik menambah produk.</p>
 <table><colgroup><col style="width:17%"><col style="width:46%"><col></colgroup>
   <tr><th>Fitur</th><th>Kalau sudah pesan</th><th>Kalau belum pesan</th></tr>
@@ -7636,7 +7655,7 @@ document.addEventListener('click',e=>{
   <tr><td>4 · Detail produk</td><td>Template sama untuk semua produk: status bertanggal, info khusus (Seserahan: jadwal sampai, batas susulan, ambil, kembali; Undangan: link, lihat draft, kirim revisi via WA; Mahar: lihat desain, kirim/ambil, kurir). WCC/MC tidak punya halaman detail, foto hasil (Mahar dan Seserahan), tombol lihat data.</td></tr>
   <tr><td>5 · Cek barang seserahan</td><td>Per bagian/box sesuai daftar barang di form. Tiap bagian: 1 sampai 3 foto gabungan, lalu nama barang, merek, jumlah. Tanda per barang: sesuai, ada catatan, kurang (diterima &lt; jumlah di form), menyusul. Ringkasan jumlah per tanda di atas, plus batas antar susulan (H-3 sebelum ambil). Client centang "Daftar ini sesuai" sebagai pengganti tanda tangan serah terima (S&amp;K A4), waktu tercatat.</td></tr>
   <tr><td>6 · Invoice</td><td>Total, sudah dibayar, sisa, batas pelunasan. Rincian sama dengan ringkasan saat pesan (paket, upgrade, bonus gratis, ongkir). Riwayat pembayaran. Unduh PDF, tombol bayar pelunasan. Aturan batal ditulis singkat. Perubahan tagihan oleh admin menyimpan versi lama dan tercatat di riwayat.</td></tr>
-  <tr><td>7 · Data</td><td>Form isi data per produk (layar <a href="#isidata">7.2</a>). Sebelum batas isi: bisa diisi/diedit. Setelah dikirim dan lewat batas: baca saja, perubahan lewat WA admin. Field yang diubah admin diberi label "diubah admin [tanggal]".</td></tr>
+  <tr><td>7 · Data</td><td>Form isi data per produk (layar <a href="#isidata">9.2</a>). Sebelum batas isi: bisa diisi/diedit. Setelah dikirim dan lewat batas: baca saja, perubahan lewat WA admin. Field yang diubah admin diberi label "diubah admin [tanggal]".</td></tr>
   <tr><td>8 · Riwayat</td><td>Linimasa per bulan, filter Seserahan, Mahar, Undangan, Pembayaran. Dua jenis: dicatat admin (Revisi, Perubahan, Info, dari WA/telepon/datang langsung, bisa dengan lampiran) dan otomatis (status, pembayaran, form dikirim, daftar barang dikonfirmasi, perubahan field dengan isi lama → baru). Client tidak bisa menulis.</td></tr>
   <tr><td>9 · Daftar tamu</td><td><b>Hanya kalau pesanan berisi undangan digital</b> (satuan atau paket). Angka tamu, dibuka, RSVP hadir dan tidak hadir. Cari dan filter grup. Per tamu: nama di undangan, grup, nomor WA, dibuka, RSVP. Status kirim tidak dicatat (tanpa label "Terkirim"). Tiga cara kirim dengan satu tombol utama per tamu: <b>Kirim WA</b> kalau ada nomor (membuka WA client dengan nomor dan pesan terisi), <b>Salin pesan</b> (pesan + link) kalau tanpa nomor. Menu ⋯ berisi <b>Salin pesan + link</b> (untuk tamu bernomor) dan <b>Salin link saja</b>. Unduh Excel. Teks pesan bisa diubah client, isian otomatis {nama tamu} dan {link undangan}.</td></tr>
   <tr><td>10 · Tambah tamu</td><td>Satu per satu (nama di undangan, grup, nomor WA opsional, pratinjau sampul "Kepada Yth.") atau banyak sekaligus (tempel teks satu tamu per baris, atau upload Excel template). Dobel dilewati, nomor otomatis jadi format 62.</td></tr>
@@ -9292,7 +9311,7 @@ html body details.nt .notes li{margin-bottom:3px}
 </html>
 " style="height:1000px;width:100%" loading="lazy" title="Wireframe Client Page Desktop"></iframe></div>
 
-<h3 id="isidata">7.2 Form Pesanan</h3>
+<h3 id="isidata">9.2 Form Pesanan</h3>
 <p>Satu tempat untuk semua produk, menggantikan 3 Google Form (undangan, mahar, seserahan). Client masuk dengan akun Google, lalu hanya form produk yang ada di pesanannya yang muncul. Form ini menjadi tab "Data" di Client Page.</p>
 <h4 id="login">Login / Daftar</h4>
 <table><colgroup><col style="width:22%"><col></colgroup>
@@ -9300,7 +9319,7 @@ html body details.nt .notes li{margin-bottom:3px}
   <tr><td>Cara masuk</td><td>Satu tombol "Masuk dengan Google" di <code>momento.web.id/client</code> untuk daftar sekaligus masuk. Ini satu-satunya cara masuk: tanpa password, link khusus, atau kode OTP. HP diingat 30 hari.</td></tr>
   <tr><td>Satu pesanan, satu akun</td><td>Akun Google yang dipakai saat memesan. Akses kedua untuk pasangan atau keluarga belum ada di rilis 1 (<a href="#next">Next Idea</a>).</td></tr>
   <tr><td>Link di WA</td><td>Link dari admin mengarah ke <code>momento.web.id/client/MMT-xxxx</code>. Kalau belum login, client login Google dulu lalu langsung dibawa ke pesanan itu.</td></tr>
-  <tr><td>Belum pesan</td><td>Tetap bisa masuk ke dashboard kosong (<a href="#st-customer">7.1</a>) dan mencoba isi undangan.</td></tr>
+  <tr><td>Belum pesan</td><td>Tetap bisa masuk ke dashboard kosong (<a href="#st-customer">9.1</a>) dan mencoba isi undangan.</td></tr>
   <tr><td>Estimasi &amp; pesan</td><td>Estimasi harga bisa dipakai tanpa login. Untuk memesan, client harus login.</td></tr>
   <tr><td>Nomor WA</td><td>Diminta saat pemesanan (wajib), bukan saat daftar.</td></tr>
   <tr><td>Form terbuka</td><td>Form pesanan aktif setelah pembayaran dikonfirmasi admin. Form undangan bisa dicoba sebelum pesan (tanda "Contoh", galeri maks. 5 foto).</td></tr>
@@ -10762,11 +10781,11 @@ html body details.nt .notes li{margin-bottom:3px}
 " style="height:1000px;width:100%" loading="lazy" title="Wireframe Form Pesanan Desktop"></iframe></div>
 
 </section>
-<section class="pg"><h2 id="web-undangan">8. Digital Invitation</h2>
+<section class="pg"><h2 id="web-undangan">10. Digital Invitation</h2>
 <p class="muted"><b>Tujuan.</b> Undangan client tampil di alamat sesuai paketnya, dengan link khusus per tamu dan masa aktif yang jelas.</p>
 <p class="muted">Alamat undangan client dan link per tamu.</p>
 
-<h3 id="st-undangan">8.1 Tipe Undangan</h3>
+<h3 id="st-undangan">10.1 Tipe Undangan</h3>
 <table>
   <tr><th>Tipe</th><th>Alamat</th><th>Masa berlaku alamat</th></tr>
   <tr><td>Amethyst, Emerald</td><td><code>momento.web.id/nama</code></td><td>Mengikuti masa aktif undangan</td></tr>
@@ -10788,7 +10807,7 @@ html body details.nt .notes li{margin-bottom:3px}
   <li>Data tamu hanya bisa dilihat client, Owner, dan Admin. Backup harian di <a href="#keamanan">2.3</a>.</li>
 </ul>
 
-<h3 id="st-tamu">8.2 Link Tamu</h3>
+<h3 id="st-tamu">10.2 Link Tamu</h3>
 <p class="muted">Pilihan bentuk link: <code>?to=nama</code> atau <code>?tamu=kode</code>.</p>
 <p>Keduanya sama-sama membuat nama tamu muncul di undangan. Bedanya di <b>dari mana nama itu dibaca</b>: <code>?to=</code> membaca tulisan di link, <code>?tamu=</code> (cara repo) membaca kode lalu mengambil nama dari daftar tamu.</p>
 <table>
