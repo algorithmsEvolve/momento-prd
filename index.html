@@ -432,13 +432,17 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note">Semua tipe sudah termasuk: unlimited tamu, RSVP, lagu, countdown, kotak ucapan, amplop digital, love story, autoplay video, nama link bebas. Bentuk link: Amethyst &amp; Emerald momento.web.id/nama, Sapphire nama.momento.web.id (subdomain).</div>
 <h3 id="tipe-tema">Tipe tema Undangan Digital</h3>
 <table>
-  <tr><th>Tipe tema</th><th>Ciri</th><th>Tersedia di</th></tr>
-  <tr><td><b>Essential</b></td><td>Simple dan clean. Semua tema yang sudah rilis di Momento masuk sini, kecuali Aozora dan Ren.</td><td>Amethyst, Emerald, Sapphire</td></tr>
-  <tr><td><b>Classic</b></td><td>Clickable, lebih interaktif dan playful. Biasanya 1 screen tapi banyak layar.</td><td>Emerald, Sapphire</td></tr>
-  <tr><td><b>Signature</b></td><td>Opening berupa video cinematic (banyak gerakan). Setelah undangan dibuka, tampilannya seperti parallax.</td><td>Emerald, Sapphire</td></tr>
-  <tr><td><b>Premium</b></td><td>Full animasi. Aozora dan Ren masuk di sini.</td><td>Sapphire saja</td></tr>
+  <tr><th>Tipe tema</th><th>Ciri</th><th>Tema di aplikasi saat ini</th><th>Tersedia di</th></tr>
+  <tr><td><b>Essential</b></td><td>Simple dan clean. Semua tema yang sudah rilis di Momento masuk sini, kecuali Aozora dan Ren.</td><td>Botan, Yuugure, Yamato, Yonaka, Bara, Bara Simple, Aozora Sakura, Kage, Aizen Midgreen</td><td>Amethyst, Emerald, Sapphire</td></tr>
+  <tr><td><b>Classic</b></td><td>Clickable, lebih interaktif dan playful. Biasanya 1 screen tapi banyak layar.</td><td><span class="muted">Belum ada (segera hadir)</span></td><td>Emerald, Sapphire</td></tr>
+  <tr><td><b>Signature</b></td><td>Opening berupa video cinematic (banyak gerakan). Setelah undangan dibuka, tampilannya seperti parallax.</td><td><span class="muted">Belum ada (segera hadir)</span></td><td>Emerald, Sapphire</td></tr>
+  <tr><td><b>Premium</b></td><td>Full animasi. Aozora dan Ren masuk di sini.</td><td>Aozora, Ren</td><td>Sapphire saja</td></tr>
 </table>
-<div class="note dev"><b>Notes for developer</b>Setiap tema punya satu tipe yang diatur dari Admin Page (bersama foto dan nama tema). Pilihan tema di Client Page hanya menampilkan tema dari tipe yang ikut tipe undangan client. Nama tema di wireframe (Essence, Pulse, Prelude, Aurora, Serene) hanya contoh, nama asli tema diatur admin.</div>
+<div class="note dev"><b>Notes for developer</b>Setiap tema punya satu tipe yang diatur dari Admin Page (bersama foto dan nama tema). Pilihan tema di Client Page hanya menampilkan tema dari tipe yang ikut tipe undangan client. Nama tema di wireframe (Essence, Pulse, Prelude, Aurora, Serene) hanya contoh, bukan tema di aplikasi. Aturannya:<ul>
+<li>Satu tema satu tipe. Varian (Aozora Sakura, Bara Simple) ditentukan sendiri, tidak otomatis ikut tema induk. Awalnya Essential, kecuali Aozora dan Ren (Premium).</li>
+<li>Hanya Owner yang boleh mengubah tipe tema. Perubahan berlaku untuk pesanan baru. Pesanan yang sudah memilih tema tetap memakai tema itu.</li>
+<li>Halaman Pilihan Tema publik menampilkan tipe sebagai label di tiap tema. Di Pemesanan dan Isi data, hanya tema dari tipe yang diizinkan tier client yang muncul.</li>
+<li>Selama Classic dan Signature belum punya tema, Emerald menampilkan tema Essential saja. Kartu Emerald di halaman harga dan Pemesanan memberi keterangan "Classic dan Signature segera hadir".</li></ul></div>
 <table class="addon4">
   <colgroup><col style="width:32%"><col style="width:18%"><col style="width:32%"><col style="width:18%"></colgroup>
   <tr><th>Add-on undangan</th><th class="r">Harga</th><th>Add-on undangan</th><th class="r">Harga</th></tr>
@@ -812,11 +816,13 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <h4>Field isi data undangan</h4>
 <p class="muted">Keputusan 20 Des 2026: field mengikuti PRD (bagian <a href="#f-und">Undangan</a>), ditambah tiga field dari repo: kutipan / quotes pembuka, ucapan tamu (aktif atau tidak), dan catatan / quotes penutup. Field lain di repo yang tidak ada di PRD tidak dipakai. Repo disesuaikan dengan PRD oleh developer.</p>
 <h4>Masih terbuka</h4>
-<p class="muted">Poin pembatalan Mahar sudah diputuskan 20 Des 2026 (<a href="#snk-mah">1.6 Frame Mahar</a>). Dua poin di bawah menunggu keputusan Vira dari catatan review developer 21 Des.</p>
-<table><colgroup><col style="width:8%"><col style="width:42%"><col></colgroup>
+<p class="muted">Poin pembatalan Mahar sudah diputuskan 20 Des 2026 (<a href="#snk-mah">1.6 Frame Mahar</a>). Tipe tema sudah dipetakan 21 Des 2026 (<a href="#tipe-tema">Tipe tema</a>). Poin di bawah menunggu keputusan Vira dari catatan review developer 21 Des.</p>
+<table><colgroup><col style="width:8%"><col style="width:36%"><col></colgroup>
   <tr><th>Poin</th><th>Pertanyaan</th><th>Usulan Levi</th></tr>
-  <tr><td>A</td><td>Pembatalan undangan digital belum ada di S&amp;K. Template satuan lunas di depan, custom DP 50%.</td><td>Template: tidak ada refund setelah akses undangan aktif; sebelum data dikirim dan akses belum aktif, dikembalikan 100%. Custom: sebelum desain fix DP dikembalikan setengah, setelah desain fix DP hangus, sudah lunas yang hangus dibatasi 50% (sama seperti Mahar).</td></tr>
-  <tr><td>B</td><td>Tema undangan: dari 11 tema di aplikasi, mana yang Classic dan Signature? Sementara Aozora dan Ren Premium, sisanya Essential.</td><td>Vira menentukan per tema. Usulan awal: Pulse Classic, Prelude Signature, sisanya Essential.</td></tr>
+  <tr><td>A</td><td>Pembatalan undangan digital belum ada di S&amp;K. Template satuan lunas di depan, custom DP 50%.</td><td><b>Template:</b> akses aktif saat data dikirim (undangan langsung jadi). Sebelum itu dikembalikan 100%, sesudahnya tidak ada refund. <b>Custom:</b> sebelum desain fix DP dikembalikan setengah, setelah desain fix DP hangus, sudah lunas yang hangus dibatasi 50% (sama seperti Mahar). <b>Add-on manual</b> (ilustrasi, Add Yours Instagram, domain .com): belum dikerjakan dikembalikan 100%, sudah dikerjakan tidak dikembalikan, dihitung terpisah dari undangannya. <b>Undangan di dalam paket:</b> tiap bagian memakai aturan produknya, nilai bagian dihitung dari porsi harga di paket. <b>Keputusan refund</b> di Owner, admin mencatat alasan dan bukti di <a href="#wf-admin-refund">Admin Refund</a>.</td></tr>
+  <tr><td>B</td><td>Pilihan jumlah box di Pemesanan: wireframe masih tombol 3, 4, 5, 6, 8, 10.</td><td>Ganti ke stepper (minus dan plus) dari 3 sampai 11, dibatasi stok tipe box di tanggal acara. Kalau stok kurang dari jumlah yang dipilih, tampil "Tersedia maks. N box" dan client memilih ulang, jumlah tidak diturunkan otomatis karena harga ikut berubah.</td></tr>
+  <tr><td>C</td><td>Jadwal pengingat isi data (H-7, hari batas, maks. 2 kali) masih usulan.</td><td>Dipakai sebagai default developer, tapi belum final sampai Vira setuju.</td></tr>
+  <tr><td>D</td><td>Nomor rekening Bank Jago dan nama pemilik untuk halaman bayar belum ada.</td><td>Vira menyediakan. Disimpan di pengaturan admin (hanya Owner yang boleh mengubah), bukan ditulis di kode, dan tampil di halaman bayar serta invoice.</td></tr>
 </table>
 
 
