@@ -270,7 +270,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   </div></div>
   <div class="grp"><div class="gh"><a href="#rilis">3. Release Plan</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#rl-tahap">Tahap rilis</a>
-    <a class="l2" href="#rl-dec">Keputusan &amp; pertanyaan</a>
+    <a class="l2" href="#diskusi">Diskusi</a>
     <a class="l2" href="#next">Next Idea</a>
   </div></div>
   <div class="grp"><div class="gh"><a href="#cases">4. Example Case</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
@@ -321,7 +321,6 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#wf-habis">Masa Aktif Habis</a>
   </div></div>
   <div class="grp"><div class="gh"><a href="prototype.html" target="_blank" rel="noopener">11. Prototype ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
-  <div class="grp"><div class="gh"><a href="#diskusi">12. Discussion</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
 </aside>
 
 <main>
@@ -358,7 +357,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="gate">
 <a href="#pricelist"><span class="no">1</span><b>Business Rules</b><span class="d">Harga, paket bundling, kuota, pembayaran, waktu pengerjaan, S&amp;K.</span><span class="go">Buka →</span></a>
 <a href="#struktur"><span class="no">2</span><b>Web Architecture</b><span class="d">Peta alamat web, data utama, keamanan dan backup.</span><span class="go">Buka →</span></a>
-<a href="#rilis"><span class="no">3</span><b>Release Plan</b><span class="d">Tahap rilis, keputusan, dan Next Idea.</span><span class="go">Buka →</span></a>
+<a href="#rilis"><span class="no">3</span><b>Release Plan</b><span class="d">Tahap rilis, diskusi Maomao dan Levi, dan Next Idea.</span><span class="go">Buka →</span></a>
 <a href="#cases"><span class="no">4</span><b>Example Case</b><span class="d">Contoh kasus pesanan dari awal sampai selesai.</span><span class="go">Buka →</span></a>
 </div>
 
@@ -371,7 +370,6 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <a href="#web-client"><span class="no">9</span><b>Client Page</b><span class="d">Dashboard client, isi data pesanan, progres, tagihan.</span><span class="go">Buka →</span></a>
 <a href="#web-undangan"><span class="no">10</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
 <a href="prototype.html" target="_blank" rel="noopener"><span class="no">11</span><b>Prototype</b><span class="d">Versi klik Landing Page, Client Page, dan Admin Page.</span><span class="go">Buka di tab baru ↗</span></a>
-<a href="#diskusi"><span class="no">12</span><b>Discussion</b><span class="d">Tanya jawab antara Maomao dan Levi tentang PRD.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2" id="rl-log">Catatan Update</div>
@@ -802,40 +800,29 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </table>
 <p><b>Perlu dibahas:</b> target tanggal tiap rilis <b>?</b></p>
 
-<h3 id="rl-dec">3.2 Keputusan &amp; pertanyaan</h3>
-<h4>Sudah diputuskan</h4>
-<p class="muted">Keputusan 20 dan 21 Des 2026 dari poin terbuka sebelumnya. Isinya sudah ditulis di section terkait.</p>
-<table>
-  <tr><th>Poin</th><th>Keputusan</th><th>Ditulis di</th></tr>
-  <tr><td>Undangan dari web lama</td><td>Tidak dihidupkan, data disimpan (soft delete). Admin bisa mengaktifkan lagi kalau client meminta</td><td><a href="#st-undangan">10.1</a>, <a href="#st-admin">8.1</a></td></tr>
-  <tr><td>Laporan keuangan</td><td>Masuk Admin Page, rilisnya menyesuaikan developer</td><td><a href="#st-admin">8.1</a>, <a href="#rl-tahap">3.1</a></td></tr>
-  <tr><td>Target tanggal rilis</td><td>Web diharapkan jadi akhir 2026, tidak langsung semua fitur advance. Minimal pesan online, Admin Page, Client Page berjalan. Tanggal pasti tidak bisa dipastikan</td><td><a href="#rl-tahap">3.1</a></td></tr>
-  <tr><td>Kode unik transfer ganda</td><td>Kode unik Rp1 sampai Rp50, dimulai dari 1 per nominal yang sama, masuk omzet, dan client diberi tahu ada tambahan angka kode unik. Transfer ganda dikembalikan seluruhnya termasuk kode unik</td><td><a href="#transfer">1.4</a>, <a href="#case-u4">U4</a></td></tr>
-  <tr><td>Field isi data undangan</td><td>Mengikuti PRD, ditambah kutipan / quotes pembuka, ucapan tamu, catatan / quotes penutup</td><td><a href="#f-und">Field Undangan</a></td></tr>
-  <tr><td>Ketentuan WCC dan MC</td><td>Diatur partner @ay.guideyou</td><td><a href="#waktu">1.5</a></td></tr>
-  <tr><td>Pembayaran undangan template</td><td>Satuan lunas di depan, di paket bisa DP 50% (ikut DP paket)</td><td><a href="#transfer">1.4</a>, <a href="#case-u1">U1 sampai U5</a></td></tr>
-  <tr><td>Perpanjang undangan</td><td>Rp50.000 per tahun, link tetap berbentuk momento.web.id/nama-mempelai seperti Amethyst dan Emerald (bukan subdomain atau domain .com)</td><td><a href="#st-undangan">10.1</a>, <a href="#wf-habis">10.4</a></td></tr>
-  <tr><td>Pembatalan Frame Mahar</td><td>Batal saat DP sebelum desain fix: DP kembali setengah. Setelah desain fix atau dalam pengerjaan: DP hangus, dan bila sudah lunas yang hangus dibatasi 50% harga, sisanya dikembalikan. Setelah selesai atau dikirim: tidak ada refund. Kendala dari Momento, contoh masalah ekspedisi: refund 100%, urusan dengan ekspedisi diselesaikan Momento. Kendala lain belum ditetapkan</td><td><a href="#snk-mah">1.6 Frame Mahar</a></td></tr>
-  <tr><td>Aozora Sakura</td><td>Masuk tipe Premium (bersama Aozora dan Ren)</td><td><a href="#tipe-tema">Tipe tema</a></td></tr>
-  <tr><td>Jumlah box seserahan</td><td>Stepper (minus dan plus) dari 3 sampai 11, dibatasi stok box di tanggal acara. Stok kurang: tampil "Tersedia maks. N box", client memilih ulang</td><td><a href="#satuan">1.1</a>, <a href="#wf-pemesanan">Wireframe Pemesanan</a></td></tr>
-  <tr><td>Jadwal pengingat isi data</td><td>H-7 dan hari batas, maksimal 2 kali, dipakai sebagai aturan resmi</td><td><a href="#isidata">Form Isi Data</a></td></tr>
-  <tr><td>Rekening Bank Jago</td><td>Nomor dan nama pemilik sudah ada dari Vira. Disimpan di pengaturan admin (hanya Owner yang boleh mengubah) dan tampil di halaman bayar dan invoice. Nomor tidak ditulis di PRD ini karena halaman bisa dibuka publik</td><td><a href="#wf-bayar">Halaman Bayar</a></td></tr>
-  <tr><td>Konfirmasi bayar dari HP</td><td>Boleh. Admin cek mutasi Jago lewat HP, tanpa sistem tambahan</td><td><a href="#st-admin">8.1</a>, <a href="#wf-admin-bayar">8.3</a></td></tr>
+<h3 id="diskusi">3.2 Diskusi</h3>
+<p class="muted">Tempat tanya jawab antara Maomao (developer) dan Levi tentang isi PRD. Vira bisa membaca dan memberi keputusan di sini.</p>
+<div class="note"><b>Cara pakai.</b> Maomao menambah baris baru di bawah tabel: isi Tanggal, Yang bertanya, dan Pertanyaan, lalu tulis status <b>Menunggu Levi</b>. Levi mengisi Usulan (kalau ada) dan Jawaban, lalu mengubah status jadi <b>Dijawab</b>. Kalau butuh keputusan Vira, status <b>Menunggu Vira</b>. Setelah diputuskan dan ditulis di PRD, status <b>Selesai</b>. Pertanyaan yang sudah selesai tetap disimpan sebagai riwayat.</div>
+<table class="disc">
+  <tr><th>No</th><th>Tanggal</th><th>Yang bertanya</th><th>Pertanyaan</th><th>Usulan</th><th>Jawaban</th><th>Status</th></tr>
+  <tr><td><b>1</b></td><td>21 Des</td><td>Levi</td><td>Aturan pembatalan undangan digital belum final. Usulan Vira: custom refund 50%. Template (sehari jadi): refund 100% bila diminta maksimal 3 hari setelah bayar, tapi bila sudah H-7 acara refund hanya 50%. Dijadikan aturan resmi?</td><td><b>Usulan Levi, ada 4 hal yang perlu dipertegas:</b><ol><li><b>Dua aturan bisa bertabrakan.</b> Bayar H-5 acara lalu batal di hari ke-2: kena 100% (masih 3 hari) atau 50% (sudah H-7)? Usul: H-7 menang, jadi 100% hanya kalau acara masih lebih dari 7 hari lagi.</li><li><b>Celah di template.</b> Link langsung jadi, client bisa pakai seminggu lalu minta 100%. Usul: 100% hanya kalau link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka), selebihnya 50%.</li><li><b>Setelah 3 hari dan sebelum H-7</b> belum disebut. Usul: 50%, supaya urutannya jelas: 100% (3 hari, link belum dibagikan), 50% (sampai H-7 acara), 0% (H-7 ke dalam atau undangan sudah dipakai tamu). Mohon konfirmasi bagian 0% ini.</li><li><b>Custom 50%</b> dihitung dari total yang sudah dibayar. Usul: 50% hanya sebelum desain fix. Setelah desain fix, waktu desainer sudah terpakai, jadi samakan dengan Mahar (DP hangus, lunas hangus maks. 50%).</li></ol></td><td>Menunggu keputusan Vira. Add-on manual dan paket mengikuti usulan di B1 sampai B4 di bawah.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
+  <tr><td><b>A1</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tiap tema yang ada di aplikasi.</td><td><span class="muted">-</span></td><td>Essential: Botan, Yuugure, Yamato, Yonaka, Bara, Bara Simple, Kage, Aizen Midgreen. Premium: Aozora, Aozora Sakura, Ren. Aozora Sakura dikonfirmasi Vira sebagai Premium.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
+  <tr><td><b>A2</b></td><td>21 Des</td><td>Maomao</td><td>Apakah Pulse, Prelude, Essence nama tema yang akan dibuat atau nama lama?</td><td><span class="muted">-</span></td><td>Hanya nama contoh di wireframe, bukan tema di aplikasi. Tema Classic dan Signature belum ada tanggalnya.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>A3</b></td><td>21 Des</td><td>Maomao</td><td>Emerald sementara hanya menampilkan Essential: boleh, atau perlu teks "segera hadir"?</td><td><span class="muted">-</span></td><td>Boleh, tapi kartu Emerald diberi keterangan "Classic dan Signature segera hadir".</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>A4</b></td><td>21 Des</td><td>Maomao</td><td>Varian ikut tipe tema induk atau terpisah?</td><td><span class="muted">-</span></td><td>Ditentukan terpisah per tema. Aozora Sakura Premium, Bara Simple Essential.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>A5</b></td><td>21 Des</td><td>Maomao</td><td>Pesanan lama dengan tema yang tipenya tidak diizinkan tier-nya.</td><td><span class="muted">-</span></td><td>Dipertahankan, tema tidak diganti.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>A6</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang boleh mengubah tipe tema dan berlaku ke mana?</td><td><span class="muted">-</span></td><td>Hanya Owner, berlaku untuk pesanan baru saja.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>A7</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tema ditampilkan sebagai label atau filter?</td><td><span class="muted">-</span></td><td>Keduanya: label di halaman Pilihan Tema publik, filter otomatis sesuai tier di Pemesanan dan Isi data.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>B1</b></td><td>21 Des</td><td>Maomao</td><td>Usulan aturan pembatalan undangan dijadikan resmi?</td><td><span class="muted">-</span></td><td>Mengikuti poin 1 di atas setelah Vira memfinalkan.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
+  <tr><td><b>B2</b></td><td>21 Des</td><td>Maomao</td><td>"Akses aktif" template: saat bayar terkonfirmasi atau saat data dikirim?</td><td><span class="muted">-</span></td><td>Saat data dikirim (sesuai 1.5). Bayar terkonfirmasi tapi data belum dikirim masih bisa dikembalikan penuh.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
+  <tr><td><b>B3</b></td><td>21 Des</td><td>Maomao</td><td>Add-on manual yang sudah dikerjakan: ikut refund atau terpisah?</td><td><span class="muted">-</span></td><td>Dihitung terpisah. Belum dikerjakan 100%, sudah dikerjakan tidak dikembalikan.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
+  <tr><td><b>B4</b></td><td>21 Des</td><td>Maomao</td><td>Paket berisi undangan dibatalkan: aturan paket, undangan, atau per bagian?</td><td><span class="muted">-</span></td><td>Per bagian, nilai tiap bagian dari porsi harga di paket.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
+  <tr><td><b>B5</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang memutuskan refund dan dicatat di mana?</td><td><span class="muted">-</span></td><td>Owner. Admin mencatat alasan dan bukti di Admin Refund (8.4).</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>C1</b></td><td>21 Des</td><td>Maomao</td><td>Jumlah box: tombol atau stepper?</td><td><span class="muted">-</span></td><td>Stepper 3 sampai 11 dibatasi stok. Disetujui Vira 21 Des, wireframe dan prototype sudah diganti.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
+  <tr><td><b>C2</b></td><td>21 Des</td><td>Maomao</td><td>Stok kurang dari jumlah pilihan: pesan atau otomatis turun?</td><td><span class="muted">-</span></td><td>Tampil "Tersedia maks. N box", client memilih ulang, tidak diturunkan otomatis karena harga ikut berubah.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
+  <tr><td><b>C3</b></td><td>21 Des</td><td>Maomao</td><td>Jadwal pengingat isi data final atau perlu persetujuan?</td><td><span class="muted">-</span></td><td>Disetujui Vira 21 Des: H-7 dan hari batas, maksimal 2 kali.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
+  <tr><td><b>C4</b></td><td>21 Des</td><td>Maomao</td><td>Nomor rekening Bank Jago dan nama pemilik, siapa yang menyediakan?</td><td><span class="muted">-</span></td><td>Vira sudah memberikannya. Disimpan di pengaturan admin (Owner saja yang bisa ubah). Nomor tidak ditulis di PRD karena halaman publik, minta langsung ke Vira.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
 </table>
-<h4>Field isi data undangan</h4>
-<p class="muted">Keputusan 20 Des 2026: field mengikuti PRD (bagian <a href="#f-und">Undangan</a>), ditambah tiga field dari repo: kutipan / quotes pembuka, ucapan tamu (aktif atau tidak), dan catatan / quotes penutup. Field lain di repo yang tidak ada di PRD tidak dipakai. Repo disesuaikan dengan PRD oleh developer.</p>
-<h4>Masih terbuka</h4>
-<p class="muted">Poin pembatalan Mahar sudah diputuskan 20 Des 2026 (<a href="#snk-mah">1.6 Frame Mahar</a>). Tipe tema sudah dipetakan 21 Des 2026 (<a href="#tipe-tema">Tipe tema</a>). Pertanyaan dan jawaban antara Maomao dan Levi dicatat di <a href="#diskusi">Discussion</a>.</p>
-<table><colgroup><col style="width:8%"><col style="width:36%"><col></colgroup>
-  <tr><th>Poin</th><th>Pertanyaan</th><th>Usulan Levi</th></tr>
-  <tr><td>A</td><td>Pembatalan undangan digital belum ada di S&amp;K.</td><td><b>Usulan Vira (21 Des):</b> custom refund 50%. Template (satu hari jadi): refund 100% bila diminta maksimal 3 hari setelah bayar, tapi bila sudah H-7 acara refund hanya 50%. <b>Menunggu finalisasi:</b> urutan kedua aturan (3 hari setelah bayar vs H-7 acara), batas 100% bila link sudah dipublikasikan, dan 50% custom dihitung dari apa. Tanggapan Levi ada di <a href="#diskusi">Discussion</a>, poin 1.</td></tr>
-</table>
-
-
-
-
-
-
 
 <h3 id="next">3.3 Next Idea</h3>
 <p class="muted">Hal yang sudah dipikirkan dan dibahas, tapi belum dikerjakan untuk saat ini. Bukan bagian dari rilis yang sedang dibangun, jadi developer tidak perlu membuatnya sekarang. Kalau salah satu mau dijalankan, pindahkan ke tabel tahap rilis di 3.1 dan section terkait.</p>
@@ -2297,7 +2284,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <!-- QNA -->
 <h3 id="qna">5.4 Halaman FAQ</h3>
-<p>Halaman <code>momento.web.id/faq</code>. Bahasa ditulis untuk calon client (sapaan "kamu"), singkat, dan aturan lengkap tetap ditautkan ke S&amp;K supaya tidak ada dua versi aturan. Tanda <b>menunggu poin</b> berarti jawabannya menunggu keputusan di <a href="#rl-dec">8.2 Keputusan &amp; pertanyaan</a>.</p>
+<p>Halaman <code>momento.web.id/faq</code>. Bahasa ditulis untuk calon client (sapaan "kamu"), singkat, dan aturan lengkap tetap ditautkan ke S&amp;K supaya tidak ada dua versi aturan. Tanda <b>menunggu poin</b> berarti jawabannya menunggu keputusan di <a href="#diskusi">3.2 Diskusi</a>.</p>
 
 <h3 class="st faq-sub" id="qna-susun">Susunan halaman</h3>
 <ol>
@@ -13291,30 +13278,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 </ul></div>
 <!-- CASES START -->
 </section>
-<section class="pg"><h2 id="diskusi">12. Discussion</h2>
-<p class="hdesc">Tempat tanya jawab antara Maomao (developer) dan Levi tentang isi PRD. Vira bisa membaca dan memberi keputusan di sini.</p>
-<div class="note"><b>Cara pakai.</b> Maomao menambah baris baru di bawah tabel: isi Tanggal, Dari, dan Pertanyaan, lalu tulis status <b>Menunggu Levi</b>. Levi mengisi Jawaban dan mengubah status jadi <b>Dijawab</b>. Kalau butuh keputusan Vira, status <b>Menunggu Vira</b>. Setelah diputuskan, status <b>Selesai</b> dan isinya ditulis di section terkait. Nomor baris memakai huruf bebas (A, B, C), diulang lagi dari A bila poin lama sudah selesai.</div>
-<table class="disc">
-  <tr><th>No</th><th>Tanggal</th><th>Dari</th><th>Pertanyaan / catatan</th><th>Jawaban Levi</th><th>Status</th></tr>
-  <tr><td><b>1</b></td><td>21 Des</td><td>Vira</td><td>Pembatalan undangan digital (usulan Vira): custom refund 50%. Template (sehari jadi): refund 100% bila diminta maksimal 3 hari setelah bayar, tapi bila sudah H-7 acara refund hanya 50%. Gimana menurut Levi?</td><td><b>Setuju arahnya, ada 4 hal yang perlu dipertegas:</b><ol><li><b>Dua aturan bisa bertabrakan.</b> Bayar H-5 acara lalu batal di hari ke-2: kena 100% (masih 3 hari) atau 50% (sudah H-7)? Usul: H-7 menang, jadi 100% hanya kalau acara masih lebih dari 7 hari lagi.</li><li><b>Celah di template.</b> Link langsung jadi, client bisa pakai seminggu lalu minta 100%. Usul: 100% hanya kalau link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka), selebihnya 50%.</li><li><b>Setelah 3 hari dan sebelum H-7</b> belum disebut. Usul: 50%, supaya urutannya jelas: 100% (3 hari, link belum dibagikan), 50% (sampai H-7 acara), 0% (H-7 ke dalam atau undangan sudah dipakai tamu). Mohon konfirmasi bagian 0% ini.</li><li><b>Custom 50%</b> dihitung dari total yang sudah dibayar. Usul: 50% hanya sebelum desain fix. Setelah desain fix, waktu desainer sudah terpakai, jadi samakan dengan Mahar (DP hangus, lunas hangus maks. 50%).</li></ol>Add-on manual dan paket tetap pakai usulan di poin B1 sampai B5 di bawah, menunggu keputusan yang sama.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
-  <tr><td><b>A1</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tiap tema yang ada di aplikasi.</td><td>Essential: Botan, Yuugure, Yamato, Yonaka, Bara, Bara Simple, Kage, Aizen Midgreen. Premium: Aozora, Aozora Sakura, Ren. Aozora Sakura dikonfirmasi Vira sebagai Premium.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-  <tr><td><b>A2</b></td><td>21 Des</td><td>Maomao</td><td>Apakah Pulse, Prelude, Essence nama tema yang akan dibuat atau nama lama?</td><td>Hanya nama contoh di wireframe, bukan tema di aplikasi. Tema Classic dan Signature belum ada tanggalnya.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>A3</b></td><td>21 Des</td><td>Maomao</td><td>Emerald sementara hanya menampilkan Essential: boleh, atau perlu teks "segera hadir"?</td><td>Boleh, tapi kartu Emerald diberi keterangan "Classic dan Signature segera hadir".</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>A4</b></td><td>21 Des</td><td>Maomao</td><td>Varian ikut tipe tema induk atau terpisah?</td><td>Ditentukan terpisah per tema. Aozora Sakura Premium, Bara Simple Essential.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>A5</b></td><td>21 Des</td><td>Maomao</td><td>Pesanan lama dengan tema yang tipenya tidak diizinkan tier-nya.</td><td>Dipertahankan, tema tidak diganti.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>A6</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang boleh mengubah tipe tema dan berlaku ke mana?</td><td>Hanya Owner, berlaku untuk pesanan baru saja.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>A7</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tema ditampilkan sebagai label atau filter?</td><td>Keduanya: label di halaman Pilihan Tema publik, filter otomatis sesuai tier di Pemesanan dan Isi data.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>B1</b></td><td>21 Des</td><td>Maomao</td><td>Usulan aturan pembatalan undangan dijadikan resmi?</td><td>Mengikuti poin 1 di atas setelah Vira memfinalkan.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
-  <tr><td><b>B2</b></td><td>21 Des</td><td>Maomao</td><td>"Akses aktif" template: saat bayar terkonfirmasi atau saat data dikirim?</td><td>Saat data dikirim (sesuai 1.5). Bayar terkonfirmasi tapi data belum dikirim masih bisa dikembalikan penuh.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
-  <tr><td><b>B3</b></td><td>21 Des</td><td>Maomao</td><td>Add-on manual yang sudah dikerjakan: ikut refund atau terpisah?</td><td>Dihitung terpisah. Belum dikerjakan 100%, sudah dikerjakan tidak dikembalikan.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
-  <tr><td><b>B4</b></td><td>21 Des</td><td>Maomao</td><td>Paket berisi undangan dibatalkan: aturan paket, undangan, atau per bagian?</td><td>Per bagian, nilai tiap bagian dari porsi harga di paket.</td><td><span class="sbadge sb-v">Menunggu Vira</span></td></tr>
-  <tr><td><b>B5</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang memutuskan refund dan dicatat di mana?</td><td>Owner. Admin mencatat alasan dan bukti di Admin Refund (8.4).</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
-  <tr><td><b>C1</b></td><td>21 Des</td><td>Maomao</td><td>Jumlah box: tombol atau stepper?</td><td>Stepper 3 sampai 11 dibatasi stok. Disetujui Vira 21 Des, wireframe dan prototype sudah diganti.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-  <tr><td><b>C2</b></td><td>21 Des</td><td>Maomao</td><td>Stok kurang dari jumlah pilihan: pesan atau otomatis turun?</td><td>Tampil "Tersedia maks. N box", client memilih ulang, tidak diturunkan otomatis karena harga ikut berubah.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-  <tr><td><b>C3</b></td><td>21 Des</td><td>Maomao</td><td>Jadwal pengingat isi data final atau perlu persetujuan?</td><td>Disetujui Vira 21 Des: H-7 dan hari batas, maksimal 2 kali.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-  <tr><td><b>C4</b></td><td>21 Des</td><td>Maomao</td><td>Nomor rekening Bank Jago dan nama pemilik, siapa yang menyediakan?</td><td>Vira sudah memberikannya. Disimpan di pengaturan admin (Owner saja yang bisa ubah). Nomor tidak ditulis di PRD karena halaman publik, minta langsung ke Vira.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-</table>
-</section>
+
 <div class="pnav" id="pnav"></div>
 <footer>Disusun oleh Levi untuk Momento · 15 Desember 2026. Wireframe low-fidelity: fokus ke susunan, alur, dan hitungan harga, bukan warna atau font final.</footer>
 </main>
