@@ -376,7 +376,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Catatan perkembangan pembangunan. Yang terbaru di atas. Status tiap rilis ada di <a href="#rl-tahap">3.1</a>.</p>
 <table>
   <tr><th>Tanggal</th><th>Catatan</th></tr>
-  <tr><td>22 Des 2026</td><td><b>v1.77 Aturan refund Undangan Digital.</b> Template: Momento refund 100% bila diminta maksimal 3 hari setelah bayar, acara lebih dari 7 hari lagi, dan undangan belum dipublish; Momento refund 50% bila belum dipublish tetapi syarat 100% tidak terpenuhi; tidak ada refund bila undangan sudah dipublish (data undangan dikirim) atau acara sudah lewat. Custom: 50% sebelum desain fix, setelah itu seperti Mahar. Dasar hitung tanpa kode unik. Ditulis di S&amp;K 1.6, ada contoh hitungan di case U6, dan Admin Refund memakai kolom Nominal refund yang diisi Owner.</td></tr>
+  <tr><td>22 Des 2026</td><td><b>v1.77 Aturan refund Undangan Digital.</b> Template: Momento refund 100% bila diminta maksimal 3 hari setelah bayar, acara lebih dari 7 hari lagi, dan undangan belum dipublish; Momento refund 50% bila belum dipublish tetapi syarat 100% tidak terpenuhi; tidak ada refund bila undangan sudah dipublish (client sudah menekan Publish) atau acara sudah lewat. Custom: 50% sebelum desain fix, setelah itu seperti Mahar. Dasar hitung tanpa kode unik. Ditulis di S&amp;K 1.6, ada contoh hitungan di case U6, dan Admin Refund memakai kolom Nominal refund yang diisi Owner.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.76 Sinkronisasi PRD, wireframe, dan prototype.</b> Add-on Tambah crew 300rb dihapus dari semua daftar harga dan kalkulator WCC (wireframe dan prototype), IG takeover jadi urutan pertama. Next Idea dipindah dari 3.3 ke section 12 (nomor 10 sudah dipakai Digital Invitation). Halaman 9.2 Form Pesanan berganti nama jadi Form Isi Data, supaya tidak tertukar dengan halaman Pemesanan. Prototype: tiap web tampil satu layar, menu Produk jadi dropdown, layar yang belum tersambung tampil sebagai chip di atas, dan 11. Wireframe berganti nama jadi 11. Prototype.</td></tr>
   <tr><td>20 Des 2026</td><td><b>Rilis 1 (Pesan online) mulai dikerjakan developer</b>, dimulai dari Pricelist dan Estimasi harga. Status Rilis 1 di 3.1 jadi Dikerjakan.</td></tr>
 </table>
@@ -624,7 +624,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><th>Produk</th><th>Batas pesan</th><th>Batas data / desain fix</th><th>Pengerjaan</th><th>Selesai &amp; diserahkan</th><th>Bayar</th></tr>
   <tr><td><b>Sewa seserahan</b></td><td>H-45</td><td>Isi data paling lambat <b>H-3 sebelum tanggal seserahan diantar atau diambil client</b> (tanggal yang dipilih client, bukan tanggal barang masuk workshop)</td><td>Dihias <b>10 sampai 14 hari</b>, selesai paling lambat <b>H-3</b>. Ikut kuota client (3 per minggu, 8 sampai 10 per bulan)</td><td>Barang client masuk workshop <b>H-30 sampai H-14</b>. Diambil/dikirim paling cepat <b>H-2</b>, kembali paling lambat <b>H+2</b> (tanpa hitungan masa sewa)</td><td>DP 30%, lunas H-1 sebelum diambil/dikirim</td></tr>
   <tr><td><b>Frame mahar</b></td><td>H-60</td><td>Isi data paling lambat <b>H-45</b>. Desain fix paling lambat <b>H-30</b>; revisi yang lewat H-30 dianggap fix dengan desain terakhir</td><td>14 sampai 20 hari setelah desain fix. Ikut kuota client (3 per minggu, 8 sampai 10 per bulan)</td><td>Selesai sekitar H-16 sampai H-10, lalu diambil di workshop atau dikirim (Pulau Jawa)</td><td>DP 50%, lunas H-1 sebelum diambil/dikirim</td></tr>
-  <tr><td><b>Undangan template</b></td><td><b>Tanpa batas pesan.</b> Kalau pakai add-on yang dikerjakan manual (ilustrasi, Add Yours Instagram, Custom domain .com): H-14</td><td>Tidak ada tenggat. Undangan jadi begitu data dikirim</td><td>Otomatis, saat itu juga. Add-on menyusul: Ilustrasi by AI 3 hari, by Creator 7 hari, Add Yours Instagram dan Custom domain .com 3 hari</td><td>Langsung aktif setelah data dikirim. Sisa waktu dipakai isi tamu, cek, lalu sebar</td><td>Satuan: <b>lunas di depan, tanpa DP</b>. Di paket: akses setelah DP paket</td></tr>
+  <tr><td><b>Undangan template</b></td><td><b>Tanpa batas pesan.</b> Kalau pakai add-on yang dikerjakan manual (ilustrasi, Add Yours Instagram, Custom domain .com): H-14</td><td>Tidak ada tenggat. Undangan jadi begitu client menekan Publish</td><td>Otomatis, saat itu juga. Add-on menyusul: Ilustrasi by AI 3 hari, by Creator 7 hari, Add Yours Instagram dan Custom domain .com 3 hari</td><td>Langsung aktif setelah client menekan Publish. Sisa waktu dipakai isi tamu, cek, lalu sebar</td><td>Satuan: <b>lunas di depan, tanpa DP</b>. Di paket: akses setelah DP paket</td></tr>
   <tr><td><b>Undangan custom</b></td><td><b>H-45</b></td><td>Desain fix paling lambat <b>H-30</b></td><td>7 sampai 10 hari setelah desain fix</td><td>Akses dibagikan sekitar <b>H-23 sampai H-20</b>. Sisa waktu untuk isi tamu, revisi, lalu sebar</td><td>DP 50%, lunas sebelum akses</td></tr>
   <tr><td><b>Paket</b></td><td>Ikut produk paling lama di dalamnya (ada mahar: H-60, ada seserahan atau undangan custom: H-45)</td><td>Per produk, sesuai baris di atas</td><td>Per produk</td><td>Per produk</td><td>DP 50%, lunas H-1 sebelum barang paling awal diambil/dikirim</td></tr>
 </table>
@@ -668,10 +668,10 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <table><colgroup><col style="width:20%"><col></colgroup>
   <tr><th>Bagian</th><th>Aturan</th></tr>
   <tr><td>Pembayaran</td><td>Template: lunas di depan, tanpa DP. Custom (add-on Custom desain): DP 50%, lunas sebelum akses dibagikan. Di paket: akses setelah DP paket.</td></tr>
-  <tr><td>Pengerjaan</td><td>Template langsung aktif setelah data dikirim. Custom: desain fix paling lambat H-30, dikerjakan 7 sampai 10 hari. Add-on manual menyusul: Ilustrasi by AI 3 hari, by Creator 7 hari, Add Yours Instagram dan Custom domain .com 3 hari.</td></tr>
-  <tr><td>Link undangan</td><td>Nama link bisa diubah sampai data dikirim, setelah itu terkunci. Nama yang dicadangkan sistem tidak bisa dipakai.</td></tr>
+  <tr><td>Pengerjaan</td><td>Template langsung aktif setelah client menekan Publish. Custom: desain fix paling lambat H-30, dikerjakan 7 sampai 10 hari. Add-on manual menyusul: Ilustrasi by AI 3 hari, by Creator 7 hari, Add Yours Instagram dan Custom domain .com 3 hari.</td></tr>
+  <tr><td>Link undangan</td><td>Nama link bisa diubah sampai client menekan Publish, setelah itu terkunci. Nama yang dicadangkan sistem tidak bisa dipakai.</td></tr>
   <tr><td>Masa aktif</td><td>Setelah acara: Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya. Setelah habis, undangan ditutup halaman info dan bisa diperpanjang <b>Rp50.000 per tahun</b> (link tetap <code>momento.web.id/nama</code>, tanpa subdomain atau domain .com). Data tamu, RSVP, dan ucapan tetap disimpan (<a href="#masa-habis">10</a>).</td></tr>
-  <tr><td>Pembatalan &amp; refund</td><td><b>Template (satu hari jadi):</b> Undangan dianggap <b>sudah dipublish</b> begitu client mengirim data undangan, karena link langsung aktif. (1) <b>Momento refund 100%</b> bila diminta maksimal 3 hari setelah bayar, acara masih lebih dari 7 hari lagi, dan undangan belum dipublish. (2) <b>Momento refund 50%</b> bila undangan belum dipublish tetapi syarat 100% tidak terpenuhi (lewat 3 hari, atau acara tinggal 7 hari atau kurang), selama acara belum lewat. Potongan 50% karena client sudah memakai fitur undangan Momento. (3) <b>Tidak ada refund</b> bila undangan sudah dipublish, atau acara sudah lewat. <b>Cara menghitung:</b> nominal refund dihitung dari harga yang ditagih tanpa kode unik (kode unik masuk omzet), dan 3 hari dihitung 3 x 24 jam sejak admin mengonfirmasi pembayaran. Owner bisa mengubah penilaian ini di Admin Refund. <b>Custom desain:</b> (4) sebelum desain fix, refund 50% dari yang sudah dibayar. (5) Setelah desain fix atau saat dikerjakan, sama seperti Mahar: baru DP, DP hangus; sudah lunas, yang hangus dibatasi 50% harga dan sisanya dikembalikan. <b>Add-on manual</b> (ilustrasi, Add Yours Instagram, Custom domain .com) dihitung terpisah: belum dikerjakan dikembalikan 100%, sudah dikerjakan tidak dikembalikan. <b>Di paket:</b> dihitung per bagian, nilai undangan dari porsi harganya di paket. Refund diputuskan Owner dan dicatat admin di <a href="#wf-admin-refund">Admin Refund (8.4)</a>. Aturan ini tampil di ringkasan sebelum bayar.</td></tr>
+  <tr><td>Pembatalan &amp; refund</td><td><b>Template (satu hari jadi):</b> Undangan <b>sudah dipublish</b> begitu client menekan tombol <b>Publish</b> di Client Page. Sebelum itu data undangan hanya tersimpan sebagai draft dan link belum aktif. (1) <b>Momento refund 100%</b> bila diminta maksimal 3 hari setelah bayar, acara masih lebih dari 7 hari lagi, dan undangan belum dipublish. (2) <b>Momento refund 50%</b> bila undangan belum dipublish tetapi syarat 100% tidak terpenuhi (lewat 3 hari, atau acara tinggal 7 hari atau kurang), selama acara belum lewat. Potongan 50% karena client sudah memakai fitur undangan Momento. (3) <b>Tidak ada refund</b> bila undangan sudah dipublish, atau acara sudah lewat. <b>Cara menghitung:</b> nominal refund dihitung dari harga yang ditagih tanpa kode unik (kode unik masuk omzet), dan 3 hari dihitung 3 x 24 jam sejak admin mengonfirmasi pembayaran. Owner bisa mengubah penilaian ini di Admin Refund. <b>Custom desain:</b> (4) sebelum desain fix, refund 50% dari yang sudah dibayar. (5) Setelah desain fix atau saat dikerjakan, sama seperti Mahar: baru DP, DP hangus; sudah lunas, yang hangus dibatasi 50% harga dan sisanya dikembalikan. <b>Add-on manual</b> (ilustrasi, Add Yours Instagram, Custom domain .com) dihitung terpisah: belum dikerjakan dikembalikan 100%, sudah dikerjakan tidak dikembalikan. <b>Di paket:</b> dihitung per bagian, nilai undangan dari porsi harganya di paket. Refund diputuskan Owner dan dicatat admin di <a href="#wf-admin-refund">Admin Refund (8.4)</a>. Aturan ini tampil di ringkasan sebelum bayar.</td></tr>
   <tr><td>Ganti tanggal</td><td><b>Diundur:</b> gratis. <b>Dimajukan:</b> template selalu gratis, client cukup ganti tanggal di data. Custom yang sudah aktif atau sisa waktunya masih 45 hari ke atas gratis. Custom yang masih dikerjakan dan sisa waktunya kurang dari 45 hari: Rp50.000. Kurang dari 7 hari: admin cek dulu.</td></tr>
 </table></div></details>
 <p class="muted">Huruf poin terbuka diulang dari A setiap ada poin yang diputuskan.</p>
@@ -807,7 +807,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris baru di bawah tabel: isi Tanggal, Yang bertanya, dan Pertanyaan, lalu tulis status <b>Menunggu Levi</b>. Levi mengisi Usulan (kalau ada) dan Jawaban, lalu mengubah status jadi <b>Dijawab</b>. Kalau butuh keputusan Vira, status <b>Menunggu Vira</b>. Setelah diputuskan dan ditulis di PRD, status <b>Selesai</b>. Kalau Maomao sudah membaca dan memahami jawabannya, status jadi <b>Dipahami</b>. Semua baris tetap disimpan sebagai riwayat.</div>
 <table class="disc">
   <tr><th>No</th><th>Tanggal</th><th>Yang bertanya</th><th>Pertanyaan</th><th>Usulan</th><th>Jawaban</th><th>Status</th></tr>
-  <tr><td><b>1</b></td><td>21 Des</td><td>Levi</td><td>Aturan pembatalan undangan digital belum final. Usulan Vira: custom refund 50%. Template (sehari jadi): refund 100% bila diminta maksimal 3 hari setelah bayar, tapi bila sudah H-7 acara refund hanya 50%. Dijadikan aturan resmi?</td><td><b>Usulan Levi, ada 4 hal yang perlu dipertegas:</b><ol><li><b>Dua aturan bisa bertabrakan.</b> Bayar H-5 acara lalu batal di hari ke-2: kena 100% (masih 3 hari) atau 50% (sudah H-7)? Usul: H-7 menang, jadi 100% hanya kalau acara masih lebih dari 7 hari lagi.</li><li><b>Celah di template.</b> Link langsung jadi, client bisa pakai seminggu lalu minta 100%. Usul: 100% hanya kalau link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka), selebihnya 50%.</li><li><b>Setelah 3 hari dan sebelum H-7</b> belum disebut. Usul: 50%, supaya urutannya jelas: 100% (3 hari, link belum dibagikan), 50% (sampai H-7 acara), tidak ada refund (H-7 ke dalam atau undangan sudah dipakai tamu). Mohon konfirmasi bagian tidak ada refund ini.</li><li><b>Custom 50%</b> dihitung dari total yang sudah dibayar. Usul: 50% hanya sebelum desain fix. Setelah desain fix, waktu desainer sudah terpakai, jadi samakan dengan Mahar (DP hangus, lunas hangus maks. 50%).</li></ol></td><td><b>Disetujui Vira 21 Des 2026</b> sesuai usulan Levi. Sudah ditulis di <a href="#snk-und">1.6 Syarat &amp; Ketentuan, Undangan Digital</a> (baris Pembatalan &amp; refund). Add-on manual dan paket mengikuti B3 dan B4. <b>Diperbarui 22 Des 2026:</b> pemicu H-7 dan "dipakai tamu" diganti satu pemicu, yaitu undangan sudah dipublish. Aturan terbaru ada di <a href="#snk-und">1.6</a>.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>1</b></td><td>21 Des</td><td>Levi</td><td>Aturan pembatalan undangan digital belum final. Usulan Vira: custom refund 50%. Template (sehari jadi): refund 100% bila diminta maksimal 3 hari setelah bayar, tapi bila sudah H-7 acara refund hanya 50%. Dijadikan aturan resmi?</td><td><b>Usulan Levi, ada 4 hal yang perlu dipertegas:</b><ol><li><b>Dua aturan bisa bertabrakan.</b> Bayar H-5 acara lalu batal di hari ke-2: kena 100% (masih 3 hari) atau 50% (sudah H-7)? Usul: H-7 menang, jadi 100% hanya kalau acara masih lebih dari 7 hari lagi.</li><li><b>Celah di template.</b> Link langsung jadi, client bisa pakai seminggu lalu minta 100%. Usul: 100% hanya kalau link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka), selebihnya 50%.</li><li><b>Setelah 3 hari dan sebelum H-7</b> belum disebut. Usul: 50%, supaya urutannya jelas: 100% (3 hari, link belum dibagikan), 50% (sampai H-7 acara), tidak ada refund (H-7 ke dalam atau undangan sudah dipakai tamu). Mohon konfirmasi bagian tidak ada refund ini.</li><li><b>Custom 50%</b> dihitung dari total yang sudah dibayar. Usul: 50% hanya sebelum desain fix. Setelah desain fix, waktu desainer sudah terpakai, jadi samakan dengan Mahar (DP hangus, lunas hangus maks. 50%).</li></ol></td><td><b>Disetujui Vira 21 Des 2026</b> sesuai usulan Levi. Sudah ditulis di <a href="#snk-und">1.6 Syarat &amp; Ketentuan, Undangan Digital</a> (baris Pembatalan &amp; refund). Add-on manual dan paket mengikuti B3 dan B4. <b>Diperbarui 22 Des 2026:</b> pemicu H-7 dan "dipakai tamu" diganti satu pemicu, yaitu undangan sudah dipublish. Tombol Publish ditambahkan di form undangan template supaya status publish jelas. Aturan terbaru ada di <a href="#snk-und">1.6</a>.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
   <tr><td><b>A1</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tiap tema yang ada di aplikasi.</td><td><span class="muted">-</span></td><td>Essential: Botan, Yuugure, Yamato, Yonaka, Bara, Bara Simple, Kage, Aizen Midgreen. Premium: Aozora, Aozora Sakura, Ren. Aozora Sakura dikonfirmasi Vira sebagai Premium.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>A2</b></td><td>21 Des</td><td>Maomao</td><td>Apakah Pulse, Prelude, Essence nama tema yang akan dibuat atau nama lama?</td><td><span class="muted">-</span></td><td>Hanya nama contoh di wireframe, bukan tema di aplikasi. Tema Classic dan Signature belum ada tanggalnya.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>A3</b></td><td>21 Des</td><td>Maomao</td><td>Emerald sementara hanya menampilkan Essential: boleh, atau perlu teks "segera hadir"?</td><td><span class="muted">-</span></td><td>Boleh, tapi kartu Emerald diberi keterangan "Classic dan Signature segera hadir".</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
@@ -816,7 +816,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td><b>A6</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang boleh mengubah tipe tema dan berlaku ke mana?</td><td><span class="muted">-</span></td><td>Hanya Owner, berlaku untuk pesanan baru saja.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>A7</b></td><td>21 Des</td><td>Maomao</td><td>Tipe tema ditampilkan sebagai label atau filter?</td><td><span class="muted">-</span></td><td>Keduanya: label di halaman Pilihan Tema publik, filter otomatis sesuai tier di Pemesanan dan Isi data.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>B1</b></td><td>21 Des</td><td>Maomao</td><td>Usulan aturan pembatalan undangan dijadikan resmi?</td><td><span class="muted">-</span></td><td>Ya, disetujui Vira 21 Des 2026 dan ditulis di <a href="#snk-und">1.6</a> (lihat baris 1).</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
-  <tr><td><b>B2</b></td><td>21 Des</td><td>Maomao</td><td>"Akses aktif" template: saat bayar terkonfirmasi atau saat data dikirim?</td><td><span class="muted">-</span></td><td>Saat data dikirim (sesuai 1.5). Bayar terkonfirmasi tapi data belum dikirim masih bisa dikembalikan penuh.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
+  <tr><td><b>B2</b></td><td>21 Des</td><td>Maomao</td><td>"Akses aktif" template: saat bayar terkonfirmasi atau saat data dikirim?</td><td><span class="muted">-</span></td><td>Saat client menekan Publish (sesuai 1.5). Bayar terkonfirmasi tapi belum Publish masih bisa direfund, besarnya mengikuti aturan di 1.6.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>B3</b></td><td>21 Des</td><td>Maomao</td><td>Add-on manual yang sudah dikerjakan: ikut refund atau terpisah?</td><td><span class="muted">-</span></td><td>Dihitung terpisah. Belum dikerjakan 100%, sudah dikerjakan tidak dikembalikan.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>B4</b></td><td>21 Des</td><td>Maomao</td><td>Paket berisi undangan dibatalkan: aturan paket, undangan, atau per bagian?</td><td><span class="muted">-</span></td><td>Per bagian, nilai tiap bagian dari porsi harga di paket.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>B5</b></td><td>21 Des</td><td>Maomao</td><td>Siapa yang memutuskan refund dan dicatat di mana?</td><td><span class="muted">-</span></td><td>Owner. Admin mencatat alasan dan bukti di Admin Refund (8.4).</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
@@ -824,10 +824,10 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td><b>C2</b></td><td>21 Des</td><td>Maomao</td><td>Stok kurang dari jumlah pilihan: pesan atau otomatis turun?</td><td><span class="muted">-</span></td><td>Tampil "Tersedia maks. N box", client memilih ulang, tidak diturunkan otomatis karena harga ikut berubah.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>C3</b></td><td>21 Des</td><td>Maomao</td><td>Jadwal pengingat isi data final atau perlu persetujuan?</td><td><span class="muted">-</span></td><td>Disetujui Vira 21 Des: H-7 dan hari batas, maksimal 2 kali.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
   <tr><td><b>C4</b></td><td>21 Des</td><td>Maomao</td><td>Nomor rekening Bank Jago dan nama pemilik, siapa yang menyediakan?</td><td><span class="muted">-</span></td><td>Vira sudah memberikannya. Disimpan di pengaturan admin (Owner saja yang bisa ubah). Nomor tidak ditulis di PRD karena halaman publik, minta langsung ke Vira.</td><td><span class="sbadge sb-p">Dipahami</span></td></tr>
-  <tr><td><b>D1</b></td><td>21 Des</td><td>Maomao</td><td>Aturan refund template (1): "link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka)". Dari mana sistem tahu link sudah dibuka tamu?</td><td>Sistem mencatat waktu data dikirim dan waktu pertama link dibuka oleh pengunjung selain pemilik. Kalau keduanya kosong, link dianggap belum dibagikan. Owner bisa menimpa saat memutuskan refund di Admin Refund (8.4).</td><td><b>Aturan berubah 22 Des 2026.</b> Pemicu "link dibagikan" dan "dipakai tamu" diganti satu pemicu: undangan sudah dipublish, yaitu client sudah mengirim data undangan (link langsung aktif). Sistem cukup mencatat waktu data dikirim, tidak perlu melacak siapa yang membuka link. Belum dipublish: Momento refund 100% (maks. 3 hari, acara lebih dari 7 hari lagi) atau 50%. Sudah dipublish: tidak ada refund. Owner bisa mengubah di Admin Refund 8.4. Sudah ditulis di <a href="#snk-und">1.6</a>.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>D1</b></td><td>21 Des</td><td>Maomao</td><td>Aturan refund template (1): "link belum dibagikan (data belum dikirim atau belum ada tamu yang membuka)". Dari mana sistem tahu link sudah dibuka tamu?</td><td>Sistem mencatat waktu data dikirim dan waktu pertama link dibuka oleh pengunjung selain pemilik. Kalau keduanya kosong, link dianggap belum dibagikan. Owner bisa menimpa saat memutuskan refund di Admin Refund (8.4).</td><td><b>Aturan berubah 22 Des 2026.</b> Pemicu "link dibagikan" dan "dipakai tamu" diganti satu pemicu: undangan sudah dipublish, yaitu client sudah menekan tombol Publish (link langsung aktif). Sistem cukup mencatat waktu Publish, tidak perlu melacak siapa yang membuka link. Belum dipublish: Momento refund 100% (maks. 3 hari, acara lebih dari 7 hari lagi) atau 50%. Sudah dipublish: tidak ada refund. Owner bisa mengubah di Admin Refund 8.4. Sudah ditulis di <a href="#snk-und">1.6</a>.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
   <tr><td><b>D2</b></td><td>21 Des</td><td>Maomao</td><td>Dasar hitung refund (100%, 50%) dan hitungan "maksimal 3 hari setelah bayar".</td><td>Nominal refund dihitung dari harga yang ditagih tanpa kode unik (kode unik masuk omzet). 3 hari dihitung 3 x 24 jam dari waktu pembayaran dikonfirmasi admin. Mohon konfirmasi keduanya.</td><td><b>Disetujui Vira 22 Des 2026</b> sesuai usulan. Dasar hitung tanpa kode unik, 3 x 24 jam sejak admin konfirmasi bayar. Sudah ditulis di <a href="#snk-und">1.6</a> dan contoh hitungannya di <a href="#case-u6">U6</a>.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
   <tr><td><b>D3</b></td><td>21 Des</td><td>Maomao</td><td>Halaman Pilihan Tema: 4 tema per tipe yang tampil di halaman utama dipilih berdasarkan apa? Dan apakah alamat halaman tipe (usulan /undangan-digital/essential) sudah final?</td><td>Admin mengatur urutan tema di Admin Page, 4 tema pertama yang tampil dan sisanya lewat Lihat lebih banyak. Alamat memakai nama tipe huruf kecil (essential, classic, signature, premium); tipe tanpa tema tidak punya halaman sendiri sampai ada temanya.</td><td><b>Disetujui Vira 22 Des 2026</b> sesuai usulan. Urutan tema diatur admin, alamat final huruf kecil (essential, classic, signature, premium). Sudah ditulis di <a href="#produk-und">5.2.1 Undangan Digital</a>.</td><td><span class="sbadge sb-d">Selesai</span></td></tr>
-  <tr><td><b>D4</b></td><td>21 Des</td><td>Maomao</td><td>Di Pemesanan Undangan, tema dipilih sebelum bayar (alur landing langkah 1). Apakah tema masih bisa diganti di Isi data sampai data dikirim?</td><td>Ya, bisa diganti sampai data dikirim (sama seperti nama link), setelah itu terkunci. Pilihan tema tetap dibatasi tipe sesuai tier.</td><td><b>Setuju.</b> Tema bisa diganti di Isi data sampai data dikirim, lalu terkunci. Pilihan tetap dibatasi tipe sesuai tier. Sudah ditulis di bagian Alur Pemesanan landing Undangan Digital.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
+  <tr><td><b>D4</b></td><td>21 Des</td><td>Maomao</td><td>Di Pemesanan Undangan, tema dipilih sebelum bayar (alur landing langkah 1). Apakah tema masih bisa diganti di Isi data sampai Publish?</td><td>Ya, bisa diganti sampai Publish (sama seperti nama link), setelah itu terkunci. Pilihan tema tetap dibatasi tipe sesuai tier.</td><td><b>Setuju.</b> Tema bisa diganti di Isi data sampai Publish, lalu terkunci. Pilihan tetap dibatasi tipe sesuai tier. Sudah ditulis di bagian Alur Pemesanan landing Undangan Digital.</td><td><span class="sbadge sb-m">Dijawab</span></td></tr>
 </table>
 
 <h3 id="next">3.3 Next Idea</h3>
@@ -890,19 +890,19 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <details class="acc xcase-acc" id="case-u1"><summary><div class="xhead"><span class="xid">U1</span><div><b>Undangan Amethyst</b><div class="muted">Salsa &amp; Dimas · Min, 14 Mar 2027 · Bekasi · MMT-0201 · Dibayar lunas 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama, Undangan (versi Amethyst)</div>
 <div class="xsum"><span>Total <b>120.000</b></span><span><b>Lunas di depan</b>, tanpa DP</span></div>
 <div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pricelist</div><div class="xph"><div class="xt"><span>Paket</span><span>Seserahan</span><span>Mahar</span><span class="on">Undangan</span><span>WCC &amp; MC</span></div><div class="xh">Undangan Digital</div><div class="xcard"><b>Amethyst</b><span>120.000</span><small>Essential · 3 bulan · 10 foto</small></div><div class="xcard dim"><b>Emerald</b><span>215.000</span></div><div class="xcard dim"><b>Sapphire</b><span>355.000</span></div><div class="xb">Pesan Amethyst</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Estimasi Harga</div><div class="xph"><div class="xs">Opsional, client bisa langsung pesan</div><div class="xc">✓ Undangan · Amethyst</div><div class="xr"><span>Total satuan</span><span>120.000</span></div><div class="xn">Tidak ada saran paket (paket butuh minimal 2 produk)</div><div class="xb">Pesan sekarang</div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Pemesanan</div><div class="xph"><div class="xs">1 · Pilih</div><div class="xc">Undangan Digital</div><div class="xs">2 · Tipe &amp; add-on</div><div class="xc">Amethyst</div><div class="xg">Add-on: tidak dipilih</div><div class="xs">3 · Data Tahap 1</div><div class="xf"><span>Tanggal acara</span><div>Min, 14 Mar 2027</div></div><div class="xf"><span>Tema</span><div>Essence · Essential</div></div><div class="xf"><span>Nama panggilan</span><div>Salsa &amp; Dimas</div></div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Pembayaran</div><div class="xph"><div class="xr"><span>Undangan Amethyst</span><span>120.000</span></div><div class="xr xtot"><span>Total</span><span>120.000</span></div><div class="xr"><span>Bayar lunas, tanpa DP</span><span>120.000</span></div><div class="xr"><span>Kode unik</span><span>+1</span></div><div class="xr xtot"><span>Transfer tepat</span><span>120.001</span></div><div class="xn">Batas transfer 6 jam</div><div class="xb">Saya sudah transfer</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Link WhatsApp</div><div class="xph"><div class="xh">Pembayaran dikonfirmasi admin</div><div class="xs">MMT-0201 · Lunas Rp120.000</div><div class="xg">Konfirmasi via WhatsApp</div><div class="xw"><div class="xws">WA manual dari admin (template)</div>Halo Salsa, pembayaran Rp120.000 untuk MMT-0201 sudah kami terima. Isi data undangan sebelum 13 Jan 2027. Cek pesanan &amp; isi data di momento.web.id/client</div></div></div><div class="xstep"><div class="xlbl"><span>6</span>Isi Form</div><div class="xph"><div class="xs">Daftar Form</div><div class="xc">Data Bersama</div><div class="xc">Undangan Amethyst · isi sebelum 13 Jan 2027</div><div class="xf"><span>Tema</span><div>Essence · Essential</div></div><div class="xf"><span>Link</span><div>momento.web.id/salsadimas</div></div><div class="xf"><span>Galeri</span><div>maks. 10 foto</div></div><div class="xb">Kirim</div></div></div><div class="xstep"><div class="xlbl"><span>7</span>Client Page</div><div class="xph"><div class="xs">Dilihat 23 Jan 2027</div><div class="xhero"><b>Salsa &amp; Dimas</b><small>14 Mar 2027</small></div><div class="xn">Perlu tindakanmu: cek draft undangan</div><div class="xst"><div><b>Undangan Amethyst</b><span>Draft siap dicek</span></div><div class="bar"><i class="d"></i><i class="d"></i><i class="c"></i><i class=""></i><i class=""></i></div></div><div class="xr"><span>Sisa tagihan</span><span>0 (lunas)</span></div></div></div></div>
-<div class="xchk"><b>Notes for developer</b><ul><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom.</li><li>Form: pilih tema dari tipe Essential, galeri maks. 10, link bentuk momento.web.id/nama.</li><li>Form isi data terbuka setelah admin konfirmasi bayar. Undangan langsung aktif begitu data dikirim.</li><li>Tidak ada ongkir, tidak ada cek barang, tab Data hanya berisi Data Bersama + Undangan.</li><li>WA ke client: pembayaran berhasil, akses undangan.</li></ul></div>
+<div class="xchk"><b>Notes for developer</b><ul><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom.</li><li>Form: pilih tema dari tipe Essential, galeri maks. 10, link bentuk momento.web.id/nama.</li><li>Form isi data terbuka setelah admin konfirmasi bayar. Undangan langsung aktif begitu client menekan Publish.</li><li>Tidak ada ongkir, tidak ada cek barang, tab Data hanya berisi Data Bersama + Undangan.</li><li>WA ke client: pembayaran berhasil, akses undangan.</li></ul></div>
 </div></details>
 
 <details class="acc xcase-acc" id="case-u2"><summary><div class="xhead"><span class="xid">U2</span><div><b>Undangan Emerald + add-on Subdomain</b><div class="muted">Putri &amp; Fajar · Min, 25 Apr 2027 · Depok · MMT-0202 · Dibayar lunas 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama, Undangan (versi Emerald)</div>
 <div class="xsum"><span>Total <b>315.000</b></span><span><b>Lunas di depan</b>, tanpa DP</span></div>
 <div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pricelist</div><div class="xph"><div class="xt"><span>Paket</span><span>Seserahan</span><span>Mahar</span><span class="on">Undangan</span><span>WCC &amp; MC</span></div><div class="xh">Undangan Digital</div><div class="xcard dim"><b>Amethyst</b><span>120.000</span></div><div class="xcard"><b>Emerald</b><span>215.000</span><small>3 tipe tema · 1 tahun · 10 foto</small></div><div class="xcard dim"><b>Sapphire</b><span>355.000</span></div><div class="xb">Pesan Emerald</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Estimasi Harga</div><div class="xph"><div class="xc">✓ Undangan · Emerald</div><div class="xc">+ Subdomain Momento 100rb</div><div class="xr"><span>Total satuan</span><span>315.000</span></div><div class="xn">Tidak ada saran paket</div><div class="xb">Pesan sekarang</div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Pemesanan</div><div class="xph"><div class="xs">2 · Tipe &amp; add-on</div><div class="xc">Emerald</div><div class="xc">✓ Subdomain Momento +100.000</div><div class="xg">Masa aktif selamanya +150.000</div><div class="xs">3 · Data Tahap 1</div><div class="xf"><span>Tanggal acara</span><div>Min, 25 Apr 2027</div></div><div class="xf"><span>Tema</span><div>Essence · Essential</div></div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Pembayaran</div><div class="xph"><div class="xr"><span>Undangan Emerald</span><span>215.000</span></div><div class="xr"><span>· Subdomain Momento</span><span>100.000</span></div><div class="xr xtot"><span>Total</span><span>315.000</span></div><div class="xr"><span>Bayar lunas, tanpa DP</span><span>315.000</span></div><div class="xr"><span>Kode unik</span><span>+1</span></div><div class="xr xtot"><span>Transfer tepat</span><span>315.001</span></div><div class="xn">Batas transfer 6 jam</div><div class="xb">Saya sudah transfer</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Link WhatsApp</div><div class="xph"><div class="xh">Pembayaran dikonfirmasi admin</div><div class="xs">MMT-0202 · Lunas Rp315.000</div><div class="xg">Konfirmasi via WhatsApp</div><div class="xw"><div class="xws">WA manual dari admin (template)</div>Halo Putri, pembayaran Rp315.000 untuk MMT-0202 sudah kami terima. Isi data undangan sebelum 24 Feb 2027. Cek pesanan &amp; isi data di momento.web.id/client</div></div></div><div class="xstep"><div class="xlbl"><span>6</span>Isi Form</div><div class="xph"><div class="xc">Undangan Emerald · isi sebelum 24 Feb 2027</div><div class="xf"><span>Tema</span><div>pilih 1 tema dari 3 tipe</div></div><div class="xf"><span>Link</span><div>putrifajar.momento.web.id</div></div><div class="xs">Bentuk subdomain karena add-on dibeli</div><div class="xf"><span>Galeri</span><div>maks. 10 foto</div></div><div class="xb">Kirim</div></div></div><div class="xstep"><div class="xlbl"><span>7</span>Client Page</div><div class="xph"><div class="xs">Dilihat 11 Mar 2027</div><div class="xhero"><b>Putri &amp; Fajar</b><small>25 Apr 2027</small></div><div class="xst"><div><b>Undangan Emerald</b><span>Revisi</span></div><div class="bar"><i class="d"></i><i class="d"></i><i class="d"></i><i class="c"></i><i class=""></i></div></div><div class="xs">Revisi 1 dicatat admin di Riwayat</div><div class="xr"><span>Sisa tagihan</span><span>0 (lunas)</span></div></div></div></div>
-<div class="xchk"><b>Notes for developer</b><ul><li>Add-on Subdomain mengubah bentuk link di form dari momento.web.id/nama ke nama.momento.web.id.</li><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom. Add-on Subdomain ikut dibayar lunas (315.000).</li><li>Form Emerald: pilih 1 tema dari 3 tipe (Essential, Classic, Signature), galeri 10.</li><li>Link bisa diubah sampai form dikirim, setelah itu terkunci.</li></ul></div>
+<div class="xchk"><b>Notes for developer</b><ul><li>Add-on Subdomain mengubah bentuk link di form dari momento.web.id/nama ke nama.momento.web.id.</li><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom. Add-on Subdomain ikut dibayar lunas (315.000).</li><li>Form Emerald: pilih 1 tema dari 3 tipe (Essential, Classic, Signature), galeri 10.</li><li>Link bisa diubah sampai Publish, setelah itu terkunci.</li></ul></div>
 </div></details>
 
 <details class="acc xcase-acc" id="case-u3"><summary><div class="xhead"><span class="xid">U3</span><div><b>Undangan Sapphire, pesan mepet (tanpa batas)</b><div class="muted">Ayu &amp; Bima · Sab, 6 Feb 2027 · Bogor · MMT-0203 · Dibayar lunas 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama, Undangan (versi Sapphire)</div>
 <div class="xsum"><span>Total <b>355.000</b></span><span><b>Lunas di depan</b>, tanpa DP</span></div>
 <div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pricelist</div><div class="xph"><div class="xt"><span>Paket</span><span>Seserahan</span><span>Mahar</span><span class="on">Undangan</span><span>WCC &amp; MC</span></div><div class="xh">Undangan Digital</div><div class="xcard dim"><b>Amethyst</b><span>120.000</span></div><div class="xcard dim"><b>Emerald</b><span>215.000</span></div><div class="xcard"><b>Sapphire</b><span>355.000</span><small>Semua tipe tema · selamanya · 15 foto</small></div><div class="xb">Pesan Sapphire</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Estimasi Harga</div><div class="xph"><div class="xc">✓ Undangan · Sapphire</div><div class="xx">Masa aktif selamanya (sudah termasuk)</div><div class="xr"><span>Total satuan</span><span>355.000</span></div><div class="xn">Tidak ada saran paket</div><div class="xb">Pesan sekarang</div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Pemesanan</div><div class="xph"><div class="xs">2 · Tipe &amp; add-on</div><div class="xc">Sapphire</div><div class="xx">Masa aktif selamanya (disembunyikan)</div><div class="xg">Subdomain Momento (disembunyikan)</div><div class="xs">3 · Data Tahap 1</div><div class="xf"><span>Tanggal acara</span><div>Sab, 6 Feb 2027</div></div><div class="xn">Acara 48 hari lagi</div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Pembayaran</div><div class="xph"><div class="xr"><span>Undangan Sapphire</span><span>355.000</span></div><div class="xr xtot"><span>Total</span><span>355.000</span></div><div class="xr"><span>Bayar lunas, tanpa DP</span><span>355.000</span></div><div class="xr"><span>Kode unik</span><span>+1</span></div><div class="xr xtot"><span>Transfer tepat</span><span>355.001</span></div><div class="xn">Batas transfer 6 jam</div><div class="xb">Saya sudah transfer</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Link WhatsApp</div><div class="xph"><div class="xh">Pembayaran dikonfirmasi admin</div><div class="xs">MMT-0203 · Lunas Rp355.000</div><div class="xg">Konfirmasi via WhatsApp</div><div class="xw"><div class="xws">WA manual dari admin (template)</div>Halo Ayu, pembayaran Rp355.000 untuk MMT-0203 sudah kami terima. Isi data undangan sebelum 23 Des 2026. Cek pesanan &amp; isi data di momento.web.id/client</div></div></div><div class="xstep"><div class="xlbl"><span>6</span>Isi Form</div><div class="xph"><div class="xc">Undangan Sapphire · isi sebelum 23 Des 2026</div><div class="xn">H-60 (8 Des 2026) sudah lewat, batas jadi 3 hari setelah pembayaran</div><div class="xf"><span>Tema</span><div>semua tipe tema</div></div><div class="xf"><span>Link</span><div>ayubima.momento.web.id</div></div><div class="xf"><span>Galeri</span><div>maks. 15 foto</div></div></div></div><div class="xstep"><div class="xlbl"><span>7</span>Client Page</div><div class="xph"><div class="xs">Dilihat 22 Des 2026</div><div class="xhero"><b>Ayu &amp; Bima</b><small>6 Feb 2027</small></div><div class="xn">Perlu tindakanmu: isi data undangan sebelum 23 Des 2026</div><div class="xst"><div><b>Undangan Sapphire</b><span>Belum mulai</span></div><div class="bar"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div><div class="xr"><span>Sisa tagihan</span><span>0 (lunas)</span></div></div></div></div>
-<div class="xchk"><b>Notes for developer</b><ul><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom.</li><li>Add-on "Masa aktif selamanya" disembunyikan untuk Sapphire. Subdomain juga tidak ditawarkan karena Sapphire sudah subdomain.</li><li>Pesan mepet tetap bisa: undangan template tidak punya batas pesan dan tenggat isi data. Begitu lunas dan data dikirim, undangan langsung aktif.</li><li>Pengingat isi data tetap maks. 2 kali; kalau jaraknya kurang dari 7 hari, cukup 1 kali di hari terakhir.</li></ul></div>
+<div class="xchk"><b>Notes for developer</b><ul><li>Undangan template satuan dibayar <b>lunas di depan, tanpa DP</b> (keputusan 20 Des). DP 50% hanya untuk undangan di dalam paket atau undangan custom.</li><li>Add-on "Masa aktif selamanya" disembunyikan untuk Sapphire. Subdomain juga tidak ditawarkan karena Sapphire sudah subdomain.</li><li>Pesan mepet tetap bisa: undangan template tidak punya batas pesan dan tenggat isi data. Begitu lunas dan client menekan Publish, undangan langsung aktif.</li><li>Pengingat isi data tetap maks. 2 kali; kalau jaraknya kurang dari 7 hari, cukup 1 kali di hari terakhir.</li></ul></div>
 </div></details>
 <details class="acc xcase-acc" id="case-u4"><summary><div class="xhead"><span class="xid">U4</span><div><b>Undangan Emerald, client transfer dua kali</b><div class="muted">Kirana &amp; Zaki · Sab, 15 Mei 2027 · Bandung · MMT-0215 · Dibayar lunas 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama, Undangan (versi Emerald)</div>
 <div class="xsum"><span>Total <b>215.000</b></span><span><b>Lunas di depan</b>, tanpa DP</span></div>
@@ -916,8 +916,8 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </div></details>
 <details class="acc xcase-acc" id="case-u6"><summary><div class="xhead"><span class="xid">U6</span><div><b>Undangan Emerald dibatalkan: refund 100%, 50%, atau tidak ada refund</b><div class="muted">Maya &amp; Rio · Sab, 15 Mei 2027 · Jakarta Timur · MMT-0220 · Dibayar lunas 20 Des 2026 (data rekaan)</div></div></div></summary><div class="accb"><div class="xform"><span class="muted">Form yang muncul:</span> Data Bersama, Undangan (versi Emerald)</div>
 <div class="xsum"><span>Total <b>215.000</b></span><span><b>Lunas di depan</b>, tanpa DP</span></div>
-<div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pembayaran</div><div class="xph"><div class="xr"><span>Undangan Emerald</span><span>215.000</span></div><div class="xr"><span>Kode unik</span><span>+2</span></div><div class="xr xtot"><span>Transfer tepat</span><span>215.002</span></div><div class="xn">Admin konfirmasi bayar Min, 20 Des 2026, 10.00. Hitungan 3 hari mulai dari sini.</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Keadaan A: batal hari ke-2</div><div class="xph"><div class="xs">Batal Selasa, 22 Des 2026</div><div class="xc">Belum 3 x 24 jam</div><div class="xc">Acara masih 144 hari lagi</div><div class="xc">Undangan belum dipublish (data belum dikirim)</div><div class="xr xtot"><span>Momento refund 100%</span><span>215.000</span></div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Keadaan B: batal hari ke-21</div><div class="xph"><div class="xs">Batal Min, 10 Jan 2027</div><div class="xc">Sudah lewat 3 hari</div><div class="xc">Acara masih 125 hari lagi</div><div class="xc">Undangan belum dipublish (data belum dikirim)</div><div class="xr xtot"><span>Momento refund 50%</span><span>107.500</span></div><div class="xn">Dipotong 50% karena client sudah memakai fitur undangan.</div></div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Keadaan C: batal setelah dipublish</div><div class="xph"><div class="xs">Batal Senin, 1 Feb 2027</div><div class="xc">Data undangan dikirim 25 Jan 2027, undangan sudah aktif (dipublish)</div><div class="xc">Acara masih 103 hari lagi</div><div class="xr xtot"><span>Tidak ada refund</span><span>0</span></div><div class="xn">Berlaku berapa pun sisa harinya, dan juga bila acara sudah lewat.</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Admin Refund (8.4)</div><div class="xph"><div class="xs">MMT-0220 · Undangan Emerald</div><div class="xf"><span>Dibayar</span><div>215.000 (kode unik 2 tidak dihitung)</div></div><div class="xf"><span>Nominal refund</span><div>diisi Owner</div></div><div class="xf"><span>Rekening tujuan, tanggal transfer</span><div>dicatat admin</div></div><div class="xb">Catat pengembalian + bukti</div></div></div></div>
-<div class="xchk"><b>Notes for developer</b><ul><li>Satu pesanan, tiga keadaan batal. Hanya satu yang terjadi pada pesanan nyata. Ketiganya ditulis berdampingan supaya hasil sistem bisa dicocokkan.</li><li>Nominal refund dihitung dari harga yang ditagih tanpa kode unik: 215.000, bukan 215.002. Kode unik masuk omzet.</li><li>Batas 3 hari = 3 x 24 jam sejak admin mengonfirmasi pembayaran, bukan sejak client mengunggah bukti.</li><li>Pemicunya status publish: undangan dianggap sudah dipublish begitu client mengirim data undangan. Sistem cukup mencatat waktu data dikirim. Itu yang membedakan Keadaan A dan B (belum dipublish) dari Keadaan C (sudah dipublish).</li><li>Belum dipublish tetapi acara tinggal 7 hari atau kurang: Momento refund 50%, bukan 100%. Setelah acara lewat: tidak ada refund.</li><li>Undangan sudah dipublish berarti tidak ada refund, berapa pun sisa harinya.</li><li>Sistem hanya menyarankan persentase. Nominal akhir diisi Owner di <a href="#wf-admin-refund">Admin Refund (8.4)</a>, dan boleh diubah bila ada kasus khusus. Aturan lengkap ada di <a href="#snk-und">1.6</a>.</li></ul></div>
+<div class="xstrip"><div class="xstep"><div class="xlbl"><span>1</span>Pembayaran</div><div class="xph"><div class="xr"><span>Undangan Emerald</span><span>215.000</span></div><div class="xr"><span>Kode unik</span><span>+2</span></div><div class="xr xtot"><span>Transfer tepat</span><span>215.002</span></div><div class="xn">Admin konfirmasi bayar Min, 20 Des 2026, 10.00. Hitungan 3 hari mulai dari sini.</div></div></div><div class="xstep"><div class="xlbl"><span>2</span>Keadaan A: batal hari ke-2</div><div class="xph"><div class="xs">Batal Selasa, 22 Des 2026</div><div class="xc">Belum 3 x 24 jam</div><div class="xc">Acara masih 144 hari lagi</div><div class="xc">Undangan belum dipublish (tombol Publish belum ditekan)</div><div class="xr xtot"><span>Momento refund 100%</span><span>215.000</span></div></div></div><div class="xstep"><div class="xlbl"><span>3</span>Keadaan B: batal hari ke-21</div><div class="xph"><div class="xs">Batal Min, 10 Jan 2027</div><div class="xc">Sudah lewat 3 hari</div><div class="xc">Acara masih 125 hari lagi</div><div class="xc">Undangan belum dipublish (tombol Publish belum ditekan)</div><div class="xr xtot"><span>Momento refund 50%</span><span>107.500</span></div><div class="xn">Dipotong 50% karena client sudah memakai fitur undangan.</div></div></div><div class="xstep"><div class="xlbl"><span>4</span>Keadaan C: batal setelah dipublish</div><div class="xph"><div class="xs">Batal Senin, 1 Feb 2027</div><div class="xc">Client menekan Publish 25 Jan 2027, undangan sudah aktif</div><div class="xc">Acara masih 103 hari lagi</div><div class="xr xtot"><span>Tidak ada refund</span><span>0</span></div><div class="xn">Berlaku berapa pun sisa harinya, dan juga bila acara sudah lewat.</div></div></div><div class="xstep"><div class="xlbl"><span>5</span>Admin Refund (8.4)</div><div class="xph"><div class="xs">MMT-0220 · Undangan Emerald</div><div class="xf"><span>Dibayar</span><div>215.000 (kode unik 2 tidak dihitung)</div></div><div class="xf"><span>Nominal refund</span><div>diisi Owner</div></div><div class="xf"><span>Rekening tujuan, tanggal transfer</span><div>dicatat admin</div></div><div class="xb">Catat pengembalian + bukti</div></div></div></div>
+<div class="xchk"><b>Notes for developer</b><ul><li>Satu pesanan, tiga keadaan batal. Hanya satu yang terjadi pada pesanan nyata. Ketiganya ditulis berdampingan supaya hasil sistem bisa dicocokkan.</li><li>Nominal refund dihitung dari harga yang ditagih tanpa kode unik: 215.000, bukan 215.002. Kode unik masuk omzet.</li><li>Batas 3 hari = 3 x 24 jam sejak admin mengonfirmasi pembayaran, bukan sejak client mengunggah bukti.</li><li>Pemicunya status publish: undangan sudah dipublish begitu client menekan tombol Publish. Sistem cukup mencatat waktu Publish. Itu yang membedakan Keadaan A dan B (belum dipublish) dari Keadaan C (sudah dipublish).</li><li>Belum dipublish tetapi acara tinggal 7 hari atau kurang: Momento refund 50%, bukan 100%. Setelah acara lewat: tidak ada refund.</li><li>Undangan sudah dipublish berarti tidak ada refund, berapa pun sisa harinya.</li><li>Sistem hanya menyarankan persentase. Nominal akhir diisi Owner di <a href="#wf-admin-refund">Admin Refund (8.4)</a>, dan boleh diubah bila ada kasus khusus. Aturan lengkap ada di <a href="#snk-und">1.6</a>.</li></ul></div>
 </div></details>
 <h3 id="cs-mah">4.3 Frame Mahar</h3>
 
@@ -1049,7 +1049,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td>5 · Hitung Budgetmu</td><td>Ajakan memakai Estimasi Harga tanpa login (<a href="#wf-pricelist">6.1</a>).</td></tr>
   <tr><td>6 · Footer</td><td>Info Momento Project, Instagram, WhatsApp, email, alamat, tautan Harga, FAQ, Testimoni, dan tombol Contact Us. Tombol WhatsApp mengambang tampil di semua halaman.</td></tr>
 </table>
-<div class="frame"><div class="bar"><span>Wireframe Beranda (Mobile)</span><a href="wf/beranda.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Beranda (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda Momento (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1126,7 +1126,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="beranda" style="height:1000px" loading="lazy" title="Wireframe Beranda Mobile"></iframe></div>
-<div class="frame" id="wf-beranda-desktop"><div class="bar"><span>Wireframe Beranda (Desktop)</span><a href="wf/beranda-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-beranda-desktop"><div class="bar"><span>Wireframe Beranda (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Beranda Momento (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1225,11 +1225,11 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>Urutan bagian</td><td>Hero, Benefit Undangan, Alur Pemesanan, Pilihan Tema, Siap memesan.</td></tr>
   <tr><td>Pilihan Tema</td><td>Dikelompokkan per tipe tema: Essential, Classic, Signature, Premium. Tiap tipe punya nama, ciri singkat, dan 4 tema dengan foto, urutannya diatur admin di Admin Page. Kalau tema di tipe itu lebih dari 4, ada tombol Lihat lebih banyak yang membuka halaman Tema tipe tersebut. Tipe yang belum punya tema (Classic dan Signature) tampil Segera hadir. Tombol Lihat demo membuka pratinjau tema di tab baru. Tidak ada harga dan tabel tipe di halaman ini (tipe Amethyst, Emerald, Sapphire dipilih di Harga dan Pemesanan).</td></tr>
   <tr><td>Halaman Tema per tipe</td><td>Contoh <code>momento.web.id/undangan-digital/essential</code> (alamat final, nama tipe huruf kecil: essential, classic, signature, premium; tipe tanpa tema belum punya halaman sendiri). Menampilkan semua tema di tipe itu dengan foto, nama, dan Lihat demo. Di bawah navbar ada breadcrumb Home › Undangan Digital › Tema Essential (nama tipe mengikuti halaman).</td></tr>
-  <tr><td>Alur Pemesanan</td><td>Pilih tema, isi data diri, bayar; masuk Client Page dengan Google; isi data undangan; undangan aktif dan disebar. Tema masih bisa diganti di Isi data sampai data dikirim, setelah itu terkunci. Pilihan tetap dibatasi tipe sesuai tier.</td></tr>
+  <tr><td>Alur Pemesanan</td><td>Pilih tema, isi data diri, bayar; masuk Client Page dengan Google; isi data undangan lalu tekan Publish; undangan aktif dan disebar. Tema masih bisa diganti di Isi data sampai Publish, setelah itu terkunci. Pilihan tetap dibatasi tipe sesuai tier.</td></tr>
   <tr><td>CTA</td><td><b>Pesan Sekarang</b> ke Pemesanan dan <b>Coba Gratis</b>.</td></tr>
   <tr><td>Layar Coba Gratis</td><td>Wireframe 5 layar: halaman produk, halaman Tema Essential (Lihat lebih banyak), ajakan masuk dengan Google, dashboard kosong (Coba isi undangan dan Pesan Sekarang), isi undangan contoh dengan tanda Contoh dan tombol Publish yang mengarah ke Pemesanan (<a href="#coba">aturan coba</a>).</td></tr>
 </table>
-<div class="frame"><div class="bar"><span>Wireframe Undangan Digital (Mobile)</span><a href="wf/produk-undangan.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Undangan Digital (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan Digital (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1316,7 +1316,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="produk-undangan" style="height:1000px" loading="lazy" title="Wireframe Undangan Digital Mobile"></iframe></div>
-<div class="frame"><div class="bar"><span>Wireframe Undangan Digital (Desktop)</span><a href="wf/produk-undangan-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Undangan Digital (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan Digital (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1422,7 +1422,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>CTA</td><td><b>Pesan Sekarang</b> dan <b>Cek Tgl Ketersediaan</b>.</td></tr>
   <tr><td>Layar Cek Tgl</td><td>Wireframe 3 layar: halaman produk, isi tanggal acara dan jumlah box, hasil ketersediaan per tipe box. Tipe yang penuh abu-abu "Tidak tersedia di tanggal ini" tanpa menyebut alasan (<a href="#stok">1.3</a>). Tombol Pesan untuk tanggal ini membawa tanggal ke Pemesanan.</td></tr>
 </table>
-<div class="frame"><div class="bar"><span>Wireframe Sewa Seserahan (Mobile)</span><a href="wf/produk-seserahan.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Sewa Seserahan (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Sewa Seserahan (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1502,7 +1502,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="produk-seserahan" style="height:1000px" loading="lazy" title="Wireframe Sewa Seserahan Mobile"></iframe></div>
-<div class="frame"><div class="bar"><span>Wireframe Sewa Seserahan (Desktop)</span><a href="wf/produk-seserahan-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Sewa Seserahan (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Sewa Seserahan (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1601,7 +1601,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>CTA</td><td><b>Pesan Sekarang</b> dan <b>Cek Tgl Ketersediaan</b>.</td></tr>
   <tr><td>Layar Cek Tgl</td><td>Wireframe 3 layar: halaman produk, isi tanggal acara, hasil: tanggal tersedia atau penuh berdasarkan kuota client per minggu dan per bulan serta batas H-60 (<a href="#stok">1.3</a>).</td></tr>
 </table>
-<div class="frame"><div class="bar"><span>Wireframe Frame Mahar (Mobile)</span><a href="wf/produk-mahar.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Frame Mahar (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Frame Mahar (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1681,7 +1681,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="produk-mahar" style="height:1000px" loading="lazy" title="Wireframe Frame Mahar Mobile"></iframe></div>
-<div class="frame"><div class="bar"><span>Wireframe Frame Mahar (Desktop)</span><a href="wf/produk-mahar-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Frame Mahar (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Frame Mahar (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1778,7 +1778,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>Highlight</td><td>Tiga video hasil WCC dan tiga foto dokumentasi saat MC, diatur dari admin.</td></tr>
   <tr><td>CTA</td><td><b>Pesan Sekarang</b> dan <b>Tanyakan Admin</b> (membuka WhatsApp). Tanpa harga dan tanpa layar tambahan; layanan dan harga dipilih di Harga dan Pemesanan.</td></tr>
 </table>
-<div class="frame"><div class="bar"><span>Wireframe WCC &amp; MC (Mobile)</span><a href="wf/produk-wcc.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe WCC &amp; MC (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe WCC &amp; MC (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1852,7 +1852,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="produk-wcc" style="height:1000px" loading="lazy" title="Wireframe WCC &amp; MC Mobile"></iframe></div>
-<div class="frame"><div class="bar"><span>Wireframe WCC &amp; MC (Desktop)</span><a href="wf/produk-wcc-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe WCC &amp; MC (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe WCC &amp; MC (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -1950,7 +1950,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 <h3 class="st" id="wf-cerita">Wireframe Halaman Testimoni</h3>
 <p>Satu layar: daftar testimoni dengan filter per produk. Klik satu thumbnail membuka isi testimoninya di layar yang sama (nama client, cerita, galeri foto hasil produk, produk yang dipakai dengan tautan ke halaman produk, tombol Pesan). Ada versi mobile dan desktop dengan isi yang sama. Nama, foto, dan kutipan hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Halaman Testimoni (Mobile)</span><a href="wf/testimoni.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Halaman Testimoni (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -2099,7 +2099,7 @@ document.addEventListener('click',e=>{
 </body>
 </html>
 " data-wf="testimoni" style="height:1000px" loading="lazy" title="Wireframe Halaman Testimoni Mobile"></iframe></div>
-<div class="frame" id="wf-cerita-desktop"><div class="bar"><span>Wireframe Halaman Testimoni (Desktop)</span><a href="wf/testimoni-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-cerita-desktop"><div class="bar"><span>Wireframe Halaman Testimoni (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -2318,7 +2318,7 @@ html body details.nt .notes li{margin-bottom:3px}
 <h3 class="st faq-sub" id="qna-alur">Alur pemesanan &amp; perkiraan waktu</h3>
 <table>
   <tr><th>Produk</th><th>Langkah</th><th>Perkiraan waktu</th></tr>
-  <tr><td>Undangan Digital</td><td>Template: (1) Pesan &amp; lunasi. (2) Isi data undangan, undangan langsung jadi. (3) Isi tamu &amp; sebar dari Client Page. Custom: (1) Pesan &amp; DP 50%. (2) Isi data. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Pelunasan, akses dibuka. (6) Isi tamu &amp; sebar. Di paket, akses setelah DP. Acara, undangan tetap aktif sesuai tipe.</td><td>Template <b>langsung jadi</b> setelah data dikirim. Custom <b>7 sampai 10 hari</b> setelah desain fix (fix paling lambat H-30). Add-on ilustrasi menyusul: AI 3 hari, Creator 7 hari. Masa aktif setelah acara: Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya.</td></tr>
+  <tr><td>Undangan Digital</td><td>Template: (1) Pesan &amp; lunasi. (2) Isi data undangan lalu tekan Publish, undangan langsung jadi. (3) Isi tamu &amp; sebar dari Client Page. Custom: (1) Pesan &amp; DP 50%. (2) Isi data. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Pelunasan, akses dibuka. (6) Isi tamu &amp; sebar. Di paket, akses setelah DP. Acara, undangan tetap aktif sesuai tipe.</td><td>Template <b>langsung jadi</b> setelah client menekan Publish. Custom <b>7 sampai 10 hari</b> setelah desain fix (fix paling lambat H-30). Add-on ilustrasi menyusul: AI 3 hari, Creator 7 hari. Masa aktif setelah acara: Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya.</td></tr>
   <tr><td>Frame Mahar</td><td>(1) Pesan &amp; DP 50%. (2) Lengkapi data mahar. (3) Desain dikirim, revisi sampai fix. (4) Dikerjakan. (5) Selesai, foto dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim (Pulau Jawa).</td><td>Isi data paling lambat H-45, desain fix paling lambat H-30. Pengerjaan <b>14 sampai 20 hari</b> setelah desain fix, menyesuaikan antrian. Pelunasan H-1 sebelum diambil/dikirim.</td></tr>
   <tr><td>Sewa Seserahan</td><td>(1) Pesan &amp; DP 30%. (2) Lengkapi data &amp; daftar barang. (3) Antar barang ke workshop. (4) Cek barang bersama admin, client centang konfirmasi. (5) Dihias, foto hasil dikirim. (6) Pelunasan + ongkir. (7) Diambil atau dikirim. (8) Acara. (9) Box dikembalikan.</td><td>Data paling lambat H-3 sebelum barang diantar. Barang masuk <b>H-30 sampai H-14</b>, dihias 10 sampai 14 hari. Ambil H-2 atau H-1, kembali paling lambat H+2.</td></tr>
   <tr><td>WCC / MC</td><td>(1) Pesan &amp; DP 50% di Momento. (2) Tim @ay.guideyou menghubungi client (brief, rundown, transport). (3) Pelunasan. (4) Hari acara.</td><td>Pelunasan H-7 acara.</td></tr>
@@ -2369,7 +2369,7 @@ html body details.nt .notes li{margin-bottom:3px}
   <tr><th>Pertanyaan</th><th>Jawaban di web</th></tr>
   <tr><td>Apa bedanya Amethyst, Emerald, Sapphire?</td><td>Tabel fitur dan bentuk link (diambil otomatis dari data harga <a href="#satuan">1.1</a>).</td></tr>
   <tr><td>Undanganku aktif sampai kapan?</td><td>Amethyst 3 bulan, Emerald 1 tahun, Sapphire selamanya, dihitung setelah acara selesai. Amethyst dan Emerald bisa ditambah add-on Masa aktif selamanya.</td></tr>
-  <tr><td>Berapa lama sampai undangan jadi? Revisinya berapa kali?</td><td>Undangan template langsung jadi begitu kamu mengirim data undangan (setelah pembayaran dikonfirmasi admin). Undangan custom 7 sampai 10 hari setelah desain fix, dan desain perlu fix paling lambat 30 hari sebelum acara. Ilustrasi menyusul 3 hari (AI) atau 7 hari (Creator) setelah foto lengkap, undanganmu tetap bisa dipakai sambil menunggu. Revisi tulisan atau perbaikan error dari pihak Momento gratis kapan saja sampai acara. Perubahan desain (elemen, warna, susunan bagian undangan) setelah desain fix dikenakan biaya.</td></tr>
+  <tr><td>Berapa lama sampai undangan jadi? Revisinya berapa kali?</td><td>Undangan template langsung jadi begitu kamu menekan tombol Publish setelah mengisi data undangan (pembayaran harus sudah dikonfirmasi admin). Sebelum Publish, data hanya tersimpan sebagai draft. Undangan custom 7 sampai 10 hari setelah desain fix, dan desain perlu fix paling lambat 30 hari sebelum acara. Ilustrasi menyusul 3 hari (AI) atau 7 hari (Creator) setelah foto lengkap, undanganmu tetap bisa dipakai sambil menunggu. Revisi tulisan atau perbaikan error dari pihak Momento gratis kapan saja sampai acara. Perubahan desain (elemen, warna, susunan bagian undangan) setelah desain fix dikenakan biaya.</td></tr>
   <tr><td>Link per tamu itu apa? Bagaimana cara kirimnya?</td><td>Tiap tamu punya link sendiri yang menampilkan namanya. Kamu bisa kirim langsung dari Client Page lewat WhatsApp atau salin linknya. Jumlah tamu tidak dibatasi.</td></tr>
   <tr><td>Kenapa link Sapphire berubah setelah 1 tahun?</td><td>Link <code>nama.momento.web.id</code> aktif 1 tahun sejak tanggal acara, lalu pindah ke <code>momento.web.id/nama</code>. Link lama otomatis diarahkan ke alamat baru, jadi tetap bisa dibuka.</td></tr>
 </table></div></details>
@@ -2392,7 +2392,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-qna" class="st">Wireframe FAQ</h3>
 <p>Tampilan HP halaman FAQ: di paling atas ada dropdown filter produk dengan kolom cari di sebelahnya, lalu alur pemesanan produk yang dipilih dan daftar pertanyaan yang ikut tersaring, bisa dibuka-tutup. Ditutup tombol Tanyakan Admin via WhatsApp, tanpa footer. Isi lengkap di <a href="#qna">bagian 3.6</a>.</p>
-<div class="frame"><div class="bar"><span>Wireframe FAQ (Mobile)</span><a href="wf/qna.html?v=170" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe FAQ (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -2482,7 +2482,7 @@ html body footer{font-size:14px;line-height:1.6}
 <ol class=&quot;steps&quot;>
 <li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
 <li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
-<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
+<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat client menekan Publish</span></li>
 <li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
 <li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
 <li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
@@ -2597,7 +2597,7 @@ sel.addEventListener('change',ap);q.addEventListener('input',ap);ap();})();
 </script></body>
 </html>
 " data-wf="qna" style="height:900px" loading="lazy" title="FAQ"></iframe></div>
-<div class="frame" id="wf-faq-desktop"><div class="bar"><span>Wireframe FAQ (Desktop)</span><a href="wf/qna-desktop.html?v=170" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-faq-desktop"><div class="bar"><span>Wireframe FAQ (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -2721,7 +2721,7 @@ body .flow{display:grid;gap:24px;padding:18px clamp(12px,3vw,40px) 32px;overflow
 <ol class=&quot;steps&quot;>
 <li><b>Pesan &amp;amp; bayar</b>Template: lunas langsung. Custom: DP 50%.<span class=&quot;t&quot;>Hari ini</span></li>
 <li><b>Isi data undangan</b>Data mempelai, acara, foto, cerita, rekening amplop.</li>
-<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat data dikirim</span></li>
+<li><b>Template: undangan langsung jadi</b><span class=&quot;t&quot;>Saat client menekan Publish</span></li>
 <li><b>Custom: desain, revisi, dikerjakan</b>Desain fix paling lambat H-30.<span class=&quot;t&quot;>7 sampai 10 hari setelah fix</span></li>
 <li><b>Custom: pelunasan &amp;amp; link aktif</b>Di paket, link aktif setelah DP.</li>
 <li><b>Sebar ke tamu dari Client Page</b>Tiap tamu punya link sendiri.</li>
@@ -2845,7 +2845,7 @@ sel.addEventListener('change',ap);q.addEventListener('input',ap);ap();})();
 
 <h3 id="wf-pricelist">6.1 Halaman Harga</h3>
 <p>Satu halaman scroll di <code>momento.web.id/harga</code>, tersedia dalam wireframe mobile dan desktop. Keduanya bisa diklik langsung di bawah.</p>
-<div class="frame"><div class="bar"><span>Wireframe Halaman Harga (Mobile)</span><a href="wf/pricelist.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Halaman Harga (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -3284,7 +3284,7 @@ html body footer{font-size:14px;line-height:1.6}
 </body>
 </html>
 " data-wf="pricelist" style="height:860px" loading="lazy" title="Wireframe pricelist"></iframe></div>
-<div class="frame" id="wf-pricelist-desktop"><div class="bar"><span>Wireframe Halaman Harga (Desktop)</span><a href="wf/pricelist-desktop.html?v=158" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-pricelist-desktop"><div class="bar"><span>Wireframe Halaman Harga (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -3814,7 +3814,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-estimasi" class="st">Wireframe Estimasi Harga</h3>
 <p>2 layar: Hitung dan Hasil. Spesifikasi layar ada di kotak wireframe; aturan hitungnya di atas.</p>
-<div class="frame"><div class="bar"><span>Wireframe Estimasi Harga (Mobile)</span><a href="wf/estimasi.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Estimasi Harga (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <details class="acc frame-notes"><summary>Spesifikasi layar</summary><div class="accb">
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
@@ -4342,7 +4342,7 @@ renderAll();
 </body>
 </html>
 " data-wf="estimasi" style="height:980px" loading="lazy" title="Wireframe Estimasi Harga"></iframe></div>
-<div class="frame" id="wf-estimasi-desktop"><div class="bar"><span>Wireframe Estimasi Harga (Desktop)</span><a href="wf/estimasi-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-estimasi-desktop"><div class="bar"><span>Wireframe Estimasi Harga (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -5000,7 +5000,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-masuk" class="st">Wireframe Masuk dengan Google</h3>
 <p>Ini langkah 4 alur pemesanan dan satu-satunya cara masuk client (aturan di <a href="#login">7.2</a>). 6 layar, versi mobile dan desktop. Nama dan email di wireframe hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Masuk dengan Google (Mobile)</span><a href="wf/masuk.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Masuk dengan Google (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Masuk dengan Google (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -5089,7 +5089,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="masuk" style="height:1000px;width:100%" loading="lazy" title="Masuk dengan Google Mobile"></iframe></div>
-<div class="frame" id="wf-masuk-desktop"><div class="bar"><span>Wireframe Masuk dengan Google (Desktop)</span><a href="wf/masuk-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-masuk-desktop"><div class="bar"><span>Wireframe Masuk dengan Google (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Masuk dengan Google (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -5203,7 +5203,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 <h3 id="wf-galat" class="st">Wireframe Halaman Error</h3>
 <p>Halaman yang tampil saat alamat salah, pesanan bukan milik akun yang masuk, akun bukan admin, ada gangguan, atau sesi berakhir. 5 layar, mobile dan desktop. Email dan kode di wireframe hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Halaman Error (Mobile)</span><a href="wf/galat.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Halaman Error (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Error (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -5289,7 +5289,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="galat" style="height:1000px;width:100%" loading="lazy" title="Wireframe Halaman Error (Mobile)"></iframe></div>
-<div class="frame" id="wf-galat-desktop"><div class="bar"><span>Wireframe Halaman Error (Desktop)</span><a href="wf/galat-desktop.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-galat-desktop"><div class="bar"><span>Wireframe Halaman Error (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Error (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -5391,7 +5391,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 <h3 id="wf-pemesanan" class="st">Wireframe Pemesanan</h3>
 <p>Alur 5 layar: pricelist, pilih, atur, isi data, ringkasan &amp; DP. Tombol "Lanjut ke pembayaran" membawa client ke <a href="#wf-bayar">Halaman Bayar</a>. Klik tombol "Pesan" di layar 0 atau nomor langkah di atas untuk berpindah layar. Kotak catatan di samping atau di bawah layar adalah catatan desain.</p>
-<div class="frame"><div class="bar"><span>Wireframe Alur Pemesanan (Mobile)</span><a href="wf/pemesanan.html?v=172" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Alur Pemesanan (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <details class="acc frame-notes" id="layar"><summary>Spesifikasi layar</summary><div class="accb">
 <table>
   <tr><th>Layar</th><th>Isi &amp; aturan</th></tr>
@@ -6541,7 +6541,7 @@ render();
 </body>
 </html>
 " data-wf="pemesanan" style="height:980px" loading="lazy" title="Wireframe pemesanan"></iframe></div>
-<div class="frame" id="wf-alur-desktop"><div class="bar"><span>Wireframe Alur Pemesanan (Desktop)</span><a href="wf/pemesanan-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-alur-desktop"><div class="bar"><span>Wireframe Alur Pemesanan (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -7783,7 +7783,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-bayar" class="st">Wireframe Halaman Bayar</h3>
 <p>Layar transfer manual ke Bank Jago untuk langkah 6 sampai 7 alur pemesanan (aturan di <a href="#bayar">1.4</a>). 5 layar, versi mobile dan desktop. Nominal, kode unik, dan invoice memakai contoh paket Diamond (kasus P4). Nomor rekening masih placeholder.</p>
-<div class="frame"><div class="bar"><span>Wireframe Halaman Bayar (Mobile)</span><a href="wf/bayar.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Halaman Bayar (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Bayar (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -7869,7 +7869,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="bayar" style="height:1000px;width:100%" loading="lazy" title="Halaman Bayar Mobile"></iframe></div>
-<div class="frame" id="wf-bayar-desktop"><div class="bar"><span>Wireframe Halaman Bayar (Desktop)</span><a href="wf/bayar-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-bayar-desktop"><div class="bar"><span>Wireframe Halaman Bayar (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Halaman Bayar (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -8014,7 +8014,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <h3 id="wf-admin-dt" class="st">Wireframe Desktop View</h3>
 <p>Draft pertama halaman <code>momento.web.id/admin</code>, tampilan laptop, 10 layar. Contoh dilihat Senin, 5 April 2027 dengan pesanan dari case di bagian 4 (data rekaan). Terima barang dari client punya tampilan HP sendiri (di bawah), tambah riwayat (A2) memakai layar HP di <a href="#wf-client">7.1</a>.</p>
 
-<div class="frame"><div class="bar"><span>Wireframe Admin Page</span><a href="wf/admin.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Admin Page</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <details class="acc frame-notes"><summary>Spesifikasi layar</summary><div class="accb">
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
@@ -8444,7 +8444,7 @@ html body footer{font-size:14px;line-height:1.6}
         <div class=&quot;box&quot;>Total jatuh tempo April: <b>Rp1.129.000</b>. Ongkir yang diisi admin otomatis masuk ke sisa tagihan.</div>
       </div>
       <div id=&quot;py-in&quot; hidden><table class=&quot;t&quot;><tr><th>Tanggal</th><th>Invoice</th><th>Jenis</th><th>Cara</th><th class=&quot;r&quot;>Nominal</th></tr><tr><td>[tgl]</td><td class=&quot;mono&quot;>MMT-0214</td><td>DP</td><td>Transfer Jago</td><td class=&quot;r&quot;>150.000</td></tr><tr><td>[tgl]</td><td class=&quot;mono&quot;>MMT-0211</td><td>DP</td><td>Transfer Jago · dikonfirmasi</td><td class=&quot;r&quot;>400.000</td></tr><tr><td>[tgl]</td><td class=&quot;mono&quot;>MMT-0202</td><td>Pelunasan</td><td>Transfer manual · bukti</td><td class=&quot;r&quot;>165.000</td></tr></table></div>
-      <div id=&quot;py-ref&quot; hidden><div class=&quot;box&quot;>Batal sebelum lunas: DP hangus, tidak ada refund. Batal setelah lunas: nominal refund mengikuti aturan tiap produk (Seserahan 50% dari yang sudah dibayar, Mahar hangus maks. 50% harga, Undangan Digital bertingkat: 100%, 50%, atau tidak ada refund). Owner memutuskan nominal, admin mencatat rekening tujuan, nominal, tanggal transfer, dan bukti.</div><table class=&quot;t&quot;><tr><th>Invoice</th><th>Mempelai</th><th>Dibayar</th><th class=&quot;r&quot;>Nominal refund</th><th>Status</th></tr><tr><td colspan=&quot;5&quot; style=&quot;color:#888&quot;>Belum ada refund</td></tr></table></div>
+      <div id=&quot;py-ref&quot; hidden><div class=&quot;box&quot;>Batal sebelum lunas: DP hangus, tidak ada refund. Batal setelah lunas: nominal refund mengikuti aturan tiap produk (Seserahan 50% dari yang sudah dibayar, Mahar hangus maks. 50% harga, Undangan Digital bertingkat: 100%, 50%, atau tidak ada refund). Owner memutuskan nominal, admin mencatat rekening tujuan, nominal, tanggal transfer, dan bukti. Untuk undangan template, detail invoice menampilkan waktu bayar dikonfirmasi dan waktu Publish (atau Belum dipublish) supaya Owner cepat menilai.</div><table class=&quot;t&quot;><tr><th>Invoice</th><th>Mempelai</th><th>Dibayar</th><th class=&quot;r&quot;>Nominal refund</th><th>Status</th></tr><tr><td colspan=&quot;5&quot; style=&quot;color:#888&quot;>Belum ada refund</td></tr></table></div>
       <div id=&quot;py-par&quot; hidden><table class=&quot;t&quot;><tr><th>Acara</th><th>Invoice</th><th>Layanan</th><th>Partner</th><th class=&quot;r&quot;>Dibayar ke partner</th><th>Status</th></tr><tr><td>20 Mar</td><td class=&quot;mono&quot;>MMT-0209</td><td>MC Lamaran</td><td>@ay.guideyou</td><td class=&quot;r&quot;>450.000</td><td><span class=&quot;tag ok&quot;>Sudah · [tgl]</span></td></tr><tr><td>24 Apr</td><td class=&quot;mono&quot;>MMT-0211</td><td>MC (Paket Engagement)</td><td>@ay.guideyou</td><td class=&quot;r&quot;>450.000</td><td><span class=&quot;tag&quot;>Belum</span> <a class=&quot;btn sm&quot;>Tandai sudah</a></td></tr><tr><td>3 Jul</td><td class=&quot;mono&quot;>MMT-0210</td><td>WCC Wedding + 1 jam</td><td>@ay.guideyou</td><td class=&quot;r&quot;>[nominal]</td><td><span class=&quot;tag&quot;>Belum</span></td></tr></table><div class=&quot;box&quot;>Pembayaran ke partner tetap harga normal. Potongan paket ditanggung Momento, dan nominal ini tidak dihitung sebagai omzet Momento.</div></div>
     </div>
   </div></div>
@@ -8623,7 +8623,7 @@ if(location.hash){const c=document.getElementById(location.hash.slice(1));if(c&a
 <h3 id="wf-admin-hp" class="st">Wireframe Mobile View</h3>
 <p><b>Terima barang dari client.</b> Dipakai di workshop saat client datang mengantar barang seserahan. Admin mengecek barang di depan client sambil mengisi data dan memotret, dan Client Page di HP client ikut berubah saat itu juga. Contoh MMT-0209 Nadia &amp; Raka, barang diantar Selasa, 8 Juni 2027 (data rekaan). Menggantikan layar A1 di Client Page.</p>
 
-<div class="frame"><div class="bar"><span>Wireframe Admin versi HP: Terima Barang</span><a href="wf/admin-hp.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Admin versi HP: Terima Barang</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <details class="acc frame-notes"><summary>Spesifikasi layar</summary><div class="accb">
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
@@ -9071,7 +9071,7 @@ document.addEventListener('click',e=>{
 
 <h3 id="wf-admin-bayar" class="st">8.3 Wireframe Admin: Konfirmasi Pembayaran</h3>
 <p>Alur admin dari tagihan masuk sampai tanggal terkunci. 5 layar, versi mobile dan desktop. Menggantikan bagian konfirmasi di layar 7 (Pembayaran) pada wireframe Admin di atas. Nama dan angka hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Admin: Konfirmasi Pembayaran (Mobile)</span><a href="wf/admin-bayar.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Admin: Konfirmasi Pembayaran (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Konfirmasi Pembayaran (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -9157,7 +9157,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="admin-bayar" style="height:1000px;width:100%" loading="lazy" title="Admin Konfirmasi Pembayaran Mobile"></iframe></div>
-<div class="frame" id="wf-admin-bayar-desktop"><div class="bar"><span>Wireframe Admin: Konfirmasi Pembayaran (Desktop)</span><a href="wf/admin-bayar-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-admin-bayar-desktop"><div class="bar"><span>Wireframe Admin: Konfirmasi Pembayaran (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Konfirmasi Pembayaran (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -9268,7 +9268,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 <h3 id="wf-admin-refund" class="st">8.4 Wireframe Admin: Kelebihan Transfer dan Refund</h3>
 <p>Cara admin menangani transfer ganda (case U4) dan transfer setelah batas 6 jam (case S6) sampai pengembalian dicatat. 4 layar, versi mobile dan desktop.</p>
-<div class="frame"><div class="bar"><span>Wireframe Admin: Kelebihan dan Refund (Mobile)</span><a href="wf/admin-refund.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Admin: Kelebihan dan Refund (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Kelebihan Transfer dan Refund (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -9351,7 +9351,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="admin-refund" style="height:1000px;width:100%" loading="lazy" title="Admin Refund Mobile"></iframe></div>
-<div class="frame" id="wf-admin-refund-desktop"><div class="bar"><span>Wireframe Admin: Kelebihan dan Refund (Desktop)</span><a href="wf/admin-refund-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-admin-refund-desktop"><div class="bar"><span>Wireframe Admin: Kelebihan dan Refund (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Admin: Kelebihan Transfer dan Refund (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -9519,12 +9519,12 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <li>Tombol "Publish" mengarahkan ke halaman Pemesanan dengan undangan dan tema yang dicoba sudah terpilih.</li>
   <li>Saat client memesan, data yang sudah dicoba ikut terbawa, jadi tidak perlu isi ulang. Batas galeri lalu mengikuti tipe undangan yang dipesan.</li>
   <li>Draf yang tidak jadi dipesan dihapus otomatis 30 hari setelah terakhir diubah.</li>
-  <li>Undangan template tetap langsung aktif setelah data dikirim. Data baru bisa dikirim setelah pembayaran dikonfirmasi.</li>
+  <li>Undangan template tetap langsung aktif setelah client menekan Publish. Tombol Publish baru aktif setelah pembayaran dikonfirmasi.</li>
 </ul>
 <div class="note dev"><b>Notes for developer</b>Login Google (OAuth) untuk client dan admin. <code>/client</code> dan <code>/admin</code> tidak diindeks mesin pencari. Draf coba undangan dan fotonya disimpan terpisah dari undangan aktif supaya mudah dibersihkan, dan halaman pratinjau draf memakai tanda "Contoh" serta tidak bisa diakses tanpa login.</div>
 <h3 id="wf-client" class="st">Wireframe Client Page</h3>
 <p>10 layar client (layar 9 dan 10, daftar tamu, hanya untuk pesanan berisi undangan) + 1 layar admin A2 (bergaris putus-putus), contoh pesanan Diamond Nadia &amp; Raka dilihat tanggal 10 Juni 2027 (data rekaan). Tab bawah, filter riwayat, bagian barang, dan konfirmasi daftar barang bisa diklik. Lihat <a href="#portal">spesifikasi layar</a> di kotak ini.</p>
-<div class="frame"><div class="bar"><span>Wireframe Client Page (Mobile)</span><a href="wf/client.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Client Page (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <details class="acc frame-notes" id="portal"><summary>Spesifikasi layar</summary><div class="accb">
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
@@ -9887,7 +9887,7 @@ html body footer{font-size:14px;line-height:1.6}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Template detail</b>Semua produk memakai susunan yang sama: status bertanggal, info khusus produk, foto hasil (Mahar dan Seserahan), tombol lihat data.</div>
-    <div class=&quot;note&quot;><b>Info khusus produk</b>Undangan template: link undangan (langsung aktif setelah data dikirim), tombol ubah data, dan status add-on yang menyusul (ilustrasi AI 3 hari, Creator 7 hari, Add Yours Instagram dan Custom domain 3 hari). Undangan custom: tombol &quot;Lihat draft&quot; saat draft siap dicek dan &quot;Kirim revisi via WA&quot; (pesan terisi nomor invoice). Mahar: lihat desain, tanggal kirim/ambil, kurir. WCC/MC tidak punya halaman detail.</div>
+    <div class=&quot;note&quot;><b>Info khusus produk</b>Undangan template: link undangan (langsung aktif setelah Publish), tombol Publish selagi masih draft, tombol ubah data, dan status add-on yang menyusul (ilustrasi AI 3 hari, Creator 7 hari, Add Yours Instagram dan Custom domain 3 hari). Undangan custom: tombol &quot;Lihat draft&quot; saat draft siap dicek dan &quot;Kirim revisi via WA&quot; (pesan terisi nomor invoice). Mahar: lihat desain, tanggal kirim/ambil, kurir. WCC/MC tidak punya halaman detail.</div>
     <div class=&quot;note&quot;><b>Tanggal status</b>Tersimpan otomatis saat admin mengubah status. Langkah berikutnya menampilkan perkiraan tanggal dari jadwal.</div>
     <div class=&quot;note&quot;><b>Notifikasi WA</b>Seserahan: barang dari client diterima dan dicek, foto hasil siap (sebelum diserahkan), seserahan diserahkan (dikirim/diambil), box kembali diterima.</div>
     <div class=&quot;note&quot;><b>Foto hasil</b>Admin upload foto, client dapat WA berisi link foto. Di halaman ini client bisa unduh semua foto atau &quot;Bagikan ke WA&quot; (ke keluarga/grup) dengan link galeri yang bisa dibuka tanpa login, tanpa data pribadi.</div>
@@ -10072,7 +10072,7 @@ html body footer{font-size:14px;line-height:1.6}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Gabungan dengan form isi data</b>Tab ini adalah layar &quot;Daftar Form&quot; di wireframe 9.2. Sebelum batas isi: kartu membuka form (bisa diisi/diedit). Setelah dikirim dan lewat batas: hanya bisa dilihat.</div>
-    <div class=&quot;note&quot;><b>Status form</b>Belum diisi → Draft → Terkirim → Dikunci. Kalau ada form yang belum diisi, otomatis muncul di &quot;Perlu tindakanmu&quot; di Beranda.</div>
+    <div class=&quot;note&quot;><b>Status form</b>Belum diisi → Draft → Terkirim → Dikunci (undangan template: Dipublish). Kalau ada form yang belum diisi, otomatis muncul di &quot;Perlu tindakanmu&quot; di Beranda.</div>
     <div class=&quot;note&quot;><b>Tanda diubah admin</b>Field yang diubah admin setelah client kirim diberi label kecil &quot;diubah admin [tanggal]&quot;. Isi lamanya ada di Riwayat.</div>
     <div class=&quot;note&quot;><b>Contoh</b>Kartu Mahar dibuka untuk menunjukkan tampilan baca-saja. Kartu lain membuka tampilan yang sama.</div>
   </div>
@@ -10117,7 +10117,7 @@ html body footer{font-size:14px;line-height:1.6}
         <div class=&quot;att&quot;>screenshot</div>
         <div class=&quot;m&quot; style=&quot;margin-top:4px&quot;>Dicatat admin · dari chat WhatsApp</div></div>
       <div class=&quot;ev&quot; data-p=&quot;und&quot;><div class=&quot;m&quot;>22 Apr <span class=&quot;tag&quot;>Status</span><span class=&quot;tag&quot;>Undangan</span></div>
-        <div class=&quot;b&quot;>Data undangan dikirim. Undangan langsung aktif di nadiaraka.momento.web.id.</div></div>
+        <div class=&quot;b&quot;>Undangan dipublish. Langsung aktif di nadiaraka.momento.web.id.</div></div>
       <div class=&quot;day&quot;>Desember 2026</div>
       <div class=&quot;ev&quot; data-p=&quot;bay&quot;><div class=&quot;m&quot;>18 Des 2026 <span class=&quot;tag&quot;>Pembayaran</span></div>
         <div class=&quot;b&quot;>DP Rp1.200.000 diterima. Pesanan terkonfirmasi.</div></div>
@@ -10301,7 +10301,7 @@ document.addEventListener('click',e=>{
 </body>
 </html>
 " data-wf="client" style="height:1000px" loading="lazy" title="Client Page"></iframe></div>
-<div class="frame" id="wf-client-desktop"><div class="bar"><span>Wireframe Client Page (Desktop)</span><a href="wf/client-desktop.html?v=163" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-client-desktop"><div class="bar"><span>Wireframe Client Page (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -10707,7 +10707,7 @@ p.lead{font-size:16px}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Template detail</b>Semua produk memakai susunan yang sama: status bertanggal, info khusus produk, foto hasil (Mahar dan Seserahan), tombol lihat data.</div>
-    <div class=&quot;note&quot;><b>Info khusus produk</b>Undangan template: link undangan (langsung aktif setelah data dikirim), tombol ubah data, dan status add-on yang menyusul (ilustrasi AI 3 hari, Creator 7 hari, Add Yours Instagram dan Custom domain 3 hari). Undangan custom: tombol &quot;Lihat draft&quot; saat draft siap dicek dan &quot;Kirim revisi via WA&quot; (pesan terisi nomor invoice). Mahar: lihat desain, tanggal kirim/ambil, kurir. WCC/MC tidak punya halaman detail.</div>
+    <div class=&quot;note&quot;><b>Info khusus produk</b>Undangan template: link undangan (langsung aktif setelah Publish), tombol Publish selagi masih draft, tombol ubah data, dan status add-on yang menyusul (ilustrasi AI 3 hari, Creator 7 hari, Add Yours Instagram dan Custom domain 3 hari). Undangan custom: tombol &quot;Lihat draft&quot; saat draft siap dicek dan &quot;Kirim revisi via WA&quot; (pesan terisi nomor invoice). Mahar: lihat desain, tanggal kirim/ambil, kurir. WCC/MC tidak punya halaman detail.</div>
     <div class=&quot;note&quot;><b>Tanggal status</b>Tersimpan otomatis saat admin mengubah status. Langkah berikutnya menampilkan perkiraan tanggal dari jadwal.</div>
     <div class=&quot;note&quot;><b>Notifikasi WA</b>Seserahan: barang dari client diterima dan dicek, foto hasil siap (sebelum diserahkan), seserahan diserahkan (dikirim/diambil), box kembali diterima.</div>
     <div class=&quot;note&quot;><b>Foto hasil</b>Admin upload foto, client dapat WA berisi link foto. Di halaman ini client bisa unduh semua foto atau &quot;Bagikan ke WA&quot; (ke keluarga/grup) dengan link galeri yang bisa dibuka tanpa login, tanpa data pribadi.</div>
@@ -10892,7 +10892,7 @@ p.lead{font-size:16px}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Gabungan dengan form isi data</b>Tab ini adalah layar &quot;Daftar Form&quot; di wireframe 9.2. Sebelum batas isi: kartu membuka form (bisa diisi/diedit). Setelah dikirim dan lewat batas: hanya bisa dilihat.</div>
-    <div class=&quot;note&quot;><b>Status form</b>Belum diisi → Draft → Terkirim → Dikunci. Kalau ada form yang belum diisi, otomatis muncul di &quot;Perlu tindakanmu&quot; di Beranda.</div>
+    <div class=&quot;note&quot;><b>Status form</b>Belum diisi → Draft → Terkirim → Dikunci (undangan template: Dipublish). Kalau ada form yang belum diisi, otomatis muncul di &quot;Perlu tindakanmu&quot; di Beranda.</div>
     <div class=&quot;note&quot;><b>Tanda diubah admin</b>Field yang diubah admin setelah client kirim diberi label kecil &quot;diubah admin [tanggal]&quot;. Isi lamanya ada di Riwayat.</div>
     <div class=&quot;note&quot;><b>Contoh</b>Kartu Mahar dibuka untuk menunjukkan tampilan baca-saja. Kartu lain membuka tampilan yang sama.</div>
   </div>
@@ -10937,7 +10937,7 @@ p.lead{font-size:16px}
         <div class=&quot;att&quot;>screenshot</div>
         <div class=&quot;m&quot; style=&quot;margin-top:4px&quot;>Dicatat admin · dari chat WhatsApp</div></div>
       <div class=&quot;ev&quot; data-p=&quot;und&quot;><div class=&quot;m&quot;>22 Apr <span class=&quot;tag&quot;>Status</span><span class=&quot;tag&quot;>Undangan</span></div>
-        <div class=&quot;b&quot;>Data undangan dikirim. Undangan langsung aktif di nadiaraka.momento.web.id.</div></div>
+        <div class=&quot;b&quot;>Undangan dipublish. Langsung aktif di nadiaraka.momento.web.id.</div></div>
       <div class=&quot;day&quot;>Desember 2026</div>
       <div class=&quot;ev&quot; data-p=&quot;bay&quot;><div class=&quot;m&quot;>18 Des 2026 <span class=&quot;tag&quot;>Pembayaran</span></div>
         <div class=&quot;b&quot;>DP Rp1.200.000 diterima. Pesanan terkonfirmasi.</div></div>
@@ -11192,7 +11192,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-tracking" class="st">Wireframe Tracking Status Pesanan</h3>
 <p>Cara client memantau Seserahan dan Mahar: beranda pesanan dengan kartu status, progres tiap produk, persetujuan desain Mahar, dan foto hasil. Status mengikuti tabel <a href="#st-prod">Status produksi</a>. 4 layar, mobile dan desktop. Nama, tanggal, dan nominal hanya contoh.</p>
-<div class="frame"><div class="bar"><span>Wireframe Tracking Status Pesanan (Mobile)</span><a href="wf/tracking.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Tracking Status Pesanan (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Tracking Status Pesanan (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -11275,7 +11275,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="tracking" style="height:1000px;width:100%" loading="lazy" title="Wireframe Tracking Status Pesanan (Mobile)"></iframe></div>
-<div class="frame" id="wf-tracking-desktop"><div class="bar"><span>Wireframe Tracking Status Pesanan (Desktop)</span><a href="wf/tracking-desktop.html?v=173" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-tracking-desktop"><div class="bar"><span>Wireframe Tracking Status Pesanan (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Tracking Status Pesanan (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -11400,7 +11400,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <table><colgroup><col style="width:22%"><col></colgroup>
   <tr><th>Field</th><th>Isi</th></tr>
   <tr><td>Tema</td><td>Dipilih client dari tipe tema yang ikut tipenya: Amethyst Essential, Emerald Essential, Classic, atau Signature, Sapphire semua tipe (ditambah Premium). Lihat <a href="#tipe-tema">Tipe tema</a>.</td></tr>
-  <tr><td>Link undangan</td><td>Amethyst dan Emerald <code>momento.web.id/nama</code>, Sapphire <code>nama.momento.web.id</code>. Add-on Subdomain Momento mengubah link Amethyst/Emerald ke bentuk subdomain. Bisa diubah sampai form dikirim, setelah itu terkunci (ada peringatan dan pop-up konfirmasi).</td></tr>
+  <tr><td>Link undangan</td><td>Amethyst dan Emerald <code>momento.web.id/nama</code>, Sapphire <code>nama.momento.web.id</code>. Add-on Subdomain Momento mengubah link Amethyst/Emerald ke bentuk subdomain. Bisa diubah sampai Publish, setelah itu terkunci (ada peringatan dan pop-up konfirmasi).</td></tr>
   <tr><td>Lagu &amp; foto</td><td>Lagu, foto sampul, galeri (Amethyst dan Emerald 10 foto, Sapphire 15 foto).</td></tr>
   <tr><td>Video</td><td>Upload atau link YouTube.</td></tr>
   <tr><td>Kutipan / quotes pembuka</td><td>Teks kutipan pembuka undangan (opsional).</td></tr>
@@ -11431,15 +11431,15 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 </table>
 <div class="note">Aturan penting juga tampil di field terkait: denda telat Rp50.000/hari di tanggal kembali (paling lambat H+2), batas barang susulan dan "di luar daftar tidak ditanggung" di daftar barang.</div>
 <div class="note dev"><b>Aturan umum form</b><ul>
-  <li><b>Daftar form:</b> progres, kartu Data General, kartu per produk dengan status (Belum diisi, Draft, Terkirim, Dikunci) dan tenggat. WCC/MC tampil "Cukup Data General".</li>
+  <li><b>Daftar form:</b> progres, kartu Data General, kartu per produk dengan status (Belum diisi, Draft, Terkirim, Dikunci; undangan template memakai Dipublish sebagai ganti Terkirim) dan tenggat. WCC/MC tampil "Cukup Data General".</li>
   <li><b>Setelah dikirim:</b> Konfirmasi, bisa diedit sampai tenggat (kecuali link undangan), setelah itu dikunci dan perubahan lewat admin.</li>
-  <li><b>Batas isi data:</b> ke client ditulis "Isi sebelum [tanggal]", bukan "tenggat". Seserahan H-3 sebelum tanggal barang diantar. Mahar: isi data H-45, desain fix H-30. Undangan template tanpa tenggat, langsung jadi saat data dikirim. Undangan custom: desain fix H-30. Rincian di <a href="#waktu">Aturan Waktu Pengerjaan</a>. Pengingat WA H-7 dan di hari tenggat.</li>
+  <li><b>Batas isi data:</b> ke client ditulis "Isi sebelum [tanggal]", bukan "tenggat". Seserahan H-3 sebelum tanggal barang diantar. Mahar: isi data H-45, desain fix H-30. Undangan template tanpa tenggat, langsung jadi saat client menekan Publish. Undangan custom: desain fix H-30. Rincian di <a href="#waktu">Aturan Waktu Pengerjaan</a>. Pengingat WA H-7 dan di hari tenggat.</li>
   <li><b>Standar foto:</b> upload langsung, JPG/PNG/HEIC maks. 20 MB per foto. Sistem mengecilkan otomatis ke 2560 px sisi panjang, JPG 85% (±0,6 sampai 1,5 MB), tetap tajam di-zoom di HP. Foto di bawah 1200 px sisi pendek ditolak. Sampul potret 3:4. Video: upload MP4/MOV maks. 100 MB (dikompres ke 1080p) atau link YouTube. Dokumen love story PDF/DOC/DOCX maks. 10 MB.</li>
   <li><b>Yang mengubah harga</b> (ganti model, ukuran, tambah box, replika berbayar) tidak bisa diubah di form, harus lewat admin supaya tagihan pelunasan ikut berubah.</li>
 </ul></div>
 <h3 id="wf-isidata" class="st">Wireframe Form Isi Data</h3>
-<p>10 layar (form undangan 3 versi, plus layar S&amp;K seserahan: Amethyst, Emerald, Sapphire), contoh pesanan Diamond Nadia &amp; Raka (data rekaan). Ada versi mobile dan desktop dengan isi yang sama. Pilihan dan ceklis bisa diklik untuk melihat field yang muncul atau hilang. Klik tombol Kirim di tiap form untuk melihat status berubah. Spesifikasinya di atas.</p>
-<div class="frame"><div class="bar"><span>Wireframe Isi Data Pesanan (Mobile)</span><a href="wf/isi-data.html?v=156" target="_blank">Buka layar penuh ↗</a></div>
+<p>10 layar (form undangan 3 versi, plus layar S&amp;K seserahan: Amethyst, Emerald, Sapphire), contoh pesanan Diamond Nadia &amp; Raka (data rekaan). Ada versi mobile dan desktop dengan isi yang sama. Pilihan dan ceklis bisa diklik untuk melihat field yang muncul atau hilang. Klik tombol Kirim (undangan: Publish) di tiap form untuk melihat status berubah. Spesifikasinya di atas.</p>
+<div class="frame"><div class="bar"><span>Wireframe Isi Data Pesanan (Mobile)</span><a href="#" class="wf-full">Buka layar penuh ↗</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -11660,7 +11660,7 @@ html body footer{font-size:14px;line-height:1.6}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Isi daftar</b>Hanya produk yang ada di invoice yang tampil. Pesanan satuan Mahar saja hanya menampilkan Data Bersama + Mahar.</div>
-    <div class=&quot;note&quot;><b>Status</b>Belum diisi → Draft (tersimpan sebagian) → Terkirim → Dikunci (lewat tenggat). Admin melihat status yang sama di web admin.</div>
+    <div class=&quot;note&quot;><b>Status</b>Belum diisi → Draft (tersimpan sebagian) → Terkirim → Dikunci (lewat tenggat). Undangan template: Terkirim bernama Dipublish. Admin melihat status yang sama di web admin.</div>
     <div class=&quot;note&quot;><b>Batas isi</b>Ditulis ke client sebagai &quot;Isi sebelum [tanggal]&quot;, bukan &quot;tenggat&quot;. Seserahan: H-3 sebelum tanggal barang diantar. Mahar: isi data H-45, desain fix H-30. Undangan template tanpa tenggat, langsung jadi saat dikirim; undangan custom desain fix H-30. Rincian di bagian Aturan Waktu Pengerjaan PRD.</div>
     <div class=&quot;note&quot;><b>Pengingat WA</b>H-7 sebelum tenggat dan di hari tenggat, hanya untuk produk yang belum Terkirim.</div>
     <div class=&quot;note&quot;><b>Tombol utama</b>Selalu mengarah ke produk berikutnya yang belum Terkirim, urut tenggat terdekat.</div>
@@ -11756,7 +11756,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;><span class=&quot;sfx&quot;>momento.web.id/</span>nadiaraka</div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -11779,13 +11779,13 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Beda Amethyst</b>Tema hanya dari tipe Essential. Galeri 10 slot. Link berbentuk <b>momento.web.id/nama</b>.</div>
     <div class=&quot;note&quot;><b>Link undangan</b>Client mengetik bagian nama saja (huruf kecil, angka, tanpa spasi). Dicek langsung apakah sudah dipakai orang lain. Isi awal dari nama panggilan: nadiaraka.</div>
-    <div class=&quot;note&quot;><b>Link dikunci setelah Kirim</b>Saat tombol Kirim ditekan, muncul pop-up &quot;Link undanganmu: momento.web.id/nadiaraka. Sudah benar? Link tidak bisa diubah lagi.&quot; Field lain tetap bisa diedit sampai tenggat; hanya link yang terkunci.</div>
+    <div class=&quot;note&quot;><b>Link dikunci setelah Publish</b>Saat tombol Publish ditekan, muncul pop-up &quot;Link undanganmu: momento.web.id/nadiaraka. Sudah benar? Link tidak bisa diubah lagi. Setelah Publish, undangan langsung aktif dan tidak ada refund.&quot; Field lain tetap bisa diedit sampai tenggat; hanya link yang terkunci.</div>
     <div class=&quot;note&quot;><b>Add-on Subdomain Momento</b>Kalau Amethyst/Emerald membeli add-on ini, field link berubah jadi bentuk subdomain seperti Sapphire (nama.momento.web.id).</div>
   </div>
   </div>
@@ -11805,7 +11805,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;><span class=&quot;sfx&quot;>momento.web.id/</span>nadiaraka</div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -11831,7 +11831,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
@@ -11857,7 +11857,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;>nadiaraka<span class=&quot;sfx&quot;>.momento.web.id</span></div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -11883,7 +11883,7 @@ html body footer{font-size:14px;line-height:1.6}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
@@ -12066,7 +12066,7 @@ html body footer{font-size:14px;line-height:1.6}
       <div class=&quot;sumrow&quot;><span>Pesanan</span><b>MMT-0123</b></div>
       <div class=&quot;sumrow&quot;><span>Terkirim</span><b id=&quot;donecount&quot;>2 dari 4</b></div>
       <div class=&quot;sumrow&quot;><span>Masih bisa diubah</span><b>sampai tanggal &quot;isi sebelum&quot;</b></div>
-      <div class=&quot;box&quot;>Setelah lewat tanggal tersebut, data dikunci. Perubahan setelahnya lewat WhatsApp admin. Link undangan sudah terkunci sejak dikirim.</div>
+      <div class=&quot;box&quot;>Setelah lewat tanggal tersebut, data dikunci. Perubahan setelahnya lewat WhatsApp admin. Link undangan sudah terkunci sejak dipublish.</div>
     </div>
     <div class=&quot;foot&quot;>
       <div class=&quot;btn pri&quot; data-go=&quot;pesanan&quot;>Kembali ke daftar</div>
@@ -12076,6 +12076,7 @@ html body footer{font-size:14px;line-height:1.6}
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Notifikasi</b>Admin dapat notifikasi per produk yang terkirim. Client dapat WA konfirmasi berisi link yang sama.</div>
     <div class=&quot;note&quot;><b>Edit</b>Produk Terkirim tetap bisa dibuka dan diubah sampai tenggat, kecuali link undangan. Setiap perubahan tercatat di web admin.</div>
+    <div class=&quot;note&quot;><b>Undangan template</b>Tombol Kirim berganti Publish. Layar ini untuk undangan menampilkan judul &quot;Undangan dipublish&quot; dan link aktif. Setelah Publish tidak ada refund (S&amp;K 1.6).</div>
   </div>
   </div>
 </div>
@@ -12116,7 +12117,7 @@ cal.innerHTML=h;})();
 </body>
 </html>
 " data-wf="isi-data" style="height:1000px" loading="lazy" title="Isi Data Pesanan"></iframe></div>
-<div class="frame" id="wf-isidata-desktop"><div class="bar"><span>Wireframe Form Isi Data (Desktop)</span><a href="wf/isi-data-desktop.html?v=165" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-isidata-desktop"><div class="bar"><span>Wireframe Form Isi Data (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html>
 <html lang=&quot;id&quot;>
 <head>
@@ -12384,7 +12385,7 @@ p.lead{font-size:16px}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Isi daftar</b>Hanya produk yang ada di invoice yang tampil. Pesanan satuan Mahar saja hanya menampilkan Data Bersama + Mahar.</div>
-    <div class=&quot;note&quot;><b>Status</b>Belum diisi → Draft (tersimpan sebagian) → Terkirim → Dikunci (lewat tenggat). Admin melihat status yang sama di web admin.</div>
+    <div class=&quot;note&quot;><b>Status</b>Belum diisi → Draft (tersimpan sebagian) → Terkirim → Dikunci (lewat tenggat). Undangan template: Terkirim bernama Dipublish. Admin melihat status yang sama di web admin.</div>
     <div class=&quot;note&quot;><b>Batas isi</b>Ditulis ke client sebagai &quot;Isi sebelum [tanggal]&quot;, bukan &quot;tenggat&quot;. Seserahan: H-3 sebelum tanggal barang diantar. Mahar: isi data H-45, desain fix H-30. Undangan template tanpa tenggat, langsung jadi saat dikirim; undangan custom desain fix H-30. Rincian di bagian Aturan Waktu Pengerjaan PRD.</div>
     <div class=&quot;note&quot;><b>Pengingat WA</b>H-7 sebelum tenggat dan di hari tenggat, hanya untuk produk yang belum Terkirim.</div>
     <div class=&quot;note&quot;><b>Tombol utama</b>Selalu mengarah ke produk berikutnya yang belum Terkirim, urut tenggat terdekat.</div>
@@ -12480,7 +12481,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;><span class=&quot;sfx&quot;>momento.web.id/</span>nadiaraka</div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -12503,13 +12504,13 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Beda Amethyst</b>Tema hanya dari tipe Essential. Galeri 10 slot. Link berbentuk <b>momento.web.id/nama</b>.</div>
     <div class=&quot;note&quot;><b>Link undangan</b>Client mengetik bagian nama saja (huruf kecil, angka, tanpa spasi). Dicek langsung apakah sudah dipakai orang lain. Isi awal dari nama panggilan: nadiaraka.</div>
-    <div class=&quot;note&quot;><b>Link dikunci setelah Kirim</b>Saat tombol Kirim ditekan, muncul pop-up &quot;Link undanganmu: momento.web.id/nadiaraka. Sudah benar? Link tidak bisa diubah lagi.&quot; Field lain tetap bisa diedit sampai tenggat; hanya link yang terkunci.</div>
+    <div class=&quot;note&quot;><b>Link dikunci setelah Publish</b>Saat tombol Publish ditekan, muncul pop-up &quot;Link undanganmu: momento.web.id/nadiaraka. Sudah benar? Link tidak bisa diubah lagi. Setelah Publish, undangan langsung aktif dan tidak ada refund.&quot; Field lain tetap bisa diedit sampai tenggat; hanya link yang terkunci.</div>
     <div class=&quot;note&quot;><b>Add-on Subdomain Momento</b>Kalau Amethyst/Emerald membeli add-on ini, field link berubah jadi bentuk subdomain seperti Sapphire (nama.momento.web.id).</div>
   </div>
   </div>
@@ -12529,7 +12530,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;><span class=&quot;sfx&quot;>momento.web.id/</span>nadiaraka</div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -12555,7 +12556,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
@@ -12581,7 +12582,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Link undangan</label>
       <div class=&quot;in val&quot;>nadiaraka<span class=&quot;sfx&quot;>.momento.web.id</span></div>
       <div class=&quot;ok&quot;>Tersedia</div>
-      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah dikirim, link tidak bisa diubah lagi.</b></div></div>
+      <div class=&quot;warn&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M12 3l10 18H2z&quot;/><path d=&quot;M12 10v5M12 18v.5&quot;/></svg><div>Cek ejaan baik-baik. <b>Setelah Publish, link tidak bisa diubah lagi.</b></div></div>
       <label class=&quot;f&quot;>Lagu <small>(judul + penyanyi, atau link YouTube)</small></label><div class=&quot;in&quot;>Contoh: Perfect · Ed Sheeran</div>
       <h3>Foto</h3>
       <label class=&quot;f&quot;>Foto sampul <small>(1, potret)</small></label>
@@ -12607,7 +12608,7 @@ p.lead{font-size:16px}
       <label class=&quot;f&quot;>Catatan / quotes penutup <small>(opsional)</small></label><div class=&quot;in tall&quot;>Contoh: Terima kasih atas doa dan kehadiran Bapak/Ibu/Saudara/i.</div>
     </div>
     <div class=&quot;foot&quot;>
-      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Kirim</div></div>
+      <div class=&quot;row2&quot;><div class=&quot;btn sec&quot; data-go=&quot;pesanan&quot;>Simpan draft</div><div class=&quot;btn pri&quot; data-go=&quot;review&quot; data-done=&quot;und&quot;>Publish</div></div>
     </div>
   </div>
   <div class=&quot;notes&quot;>
@@ -12790,7 +12791,7 @@ p.lead{font-size:16px}
       <div class=&quot;sumrow&quot;><span>Pesanan</span><b>MMT-0123</b></div>
       <div class=&quot;sumrow&quot;><span>Terkirim</span><b id=&quot;donecount&quot;>2 dari 4</b></div>
       <div class=&quot;sumrow&quot;><span>Masih bisa diubah</span><b>sampai tanggal &quot;isi sebelum&quot;</b></div>
-      <div class=&quot;box&quot;>Setelah lewat tanggal tersebut, data dikunci. Perubahan setelahnya lewat WhatsApp admin. Link undangan sudah terkunci sejak dikirim.</div>
+      <div class=&quot;box&quot;>Setelah lewat tanggal tersebut, data dikunci. Perubahan setelahnya lewat WhatsApp admin. Link undangan sudah terkunci sejak dipublish.</div>
     </div>
     <div class=&quot;foot&quot;>
       <div class=&quot;btn pri&quot; data-go=&quot;pesanan&quot;>Kembali ke daftar</div>
@@ -12800,6 +12801,7 @@ p.lead{font-size:16px}
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Notifikasi</b>Admin dapat notifikasi per produk yang terkirim. Client dapat WA konfirmasi berisi link yang sama.</div>
     <div class=&quot;note&quot;><b>Edit</b>Produk Terkirim tetap bisa dibuka dan diubah sampai tenggat, kecuali link undangan. Setiap perubahan tercatat di web admin.</div>
+    <div class=&quot;note&quot;><b>Undangan template</b>Tombol Kirim berganti Publish. Layar ini untuk undangan menampilkan judul &quot;Undangan dipublish&quot; dan link aktif. Setelah Publish tidak ada refund (S&amp;K 1.6).</div>
   </div>
   </div>
 </div>
@@ -12915,7 +12917,7 @@ html body details.nt .notes li{margin-bottom:3px}
 
 <h3 id="wf-tamu" class="st">10.3 Wireframe Undangan untuk Tamu</h3>
 <p>Yang dilihat tamu saat membuka link undangan. 5 layar, versi mobile dan desktop, dengan contoh Nadia &amp; Raka. Desain akhir mengikuti tema yang dipilih client, jadi wireframe ini hanya menyepakati urutan dan isi bagian.</p>
-<div class="frame"><div class="bar"><span>Wireframe Undangan untuk Tamu (Mobile)</span><a href="wf/undangan-tamu.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Undangan untuk Tamu (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan untuk Tamu (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -13001,7 +13003,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="undangan-tamu" style="height:1000px;width:100%" loading="lazy" title="Undangan untuk Tamu Mobile"></iframe></div>
-<div class="frame" id="wf-tamu-desktop"><div class="bar"><span>Wireframe Undangan untuk Tamu (Desktop)</span><a href="wf/undangan-tamu-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-tamu-desktop"><div class="bar"><span>Wireframe Undangan untuk Tamu (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan untuk Tamu (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -13110,7 +13112,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 </ul></div>
 <h3 id="wf-habis" class="st">10.4 Wireframe Undangan: Masa Aktif Habis</h3>
 <p>Aturannya ada di <a href="#masa-habis">Setelah masa aktif habis</a> (keputusan 45). 4 layar, versi mobile dan desktop, contoh Emerald Kirana &amp; Zaki (case U4).</p>
-<div class="frame"><div class="bar"><span>Wireframe Masa Aktif Habis (Mobile)</span><a href="wf/undangan-habis.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame"><div class="bar"><span>Wireframe Masa Aktif Habis (Mobile)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan: Masa Aktif Habis (Mobile)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -13193,7 +13195,7 @@ const cols=[...document.querySelectorAll('.col')],stp=document.getElementById('s
 function go(id){const c=document.getElementById(id);if(!c)return;c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});cols.forEach(x=>x.classList.remove('flash'));c.classList.add('flash');[...stp.children].forEach(a=>a.classList.toggle('on',a.dataset.goto===id));setTimeout(()=>c.classList.remove('flash'),900);}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go],.stepper a');if(!g)return;const id=g.dataset.goto||g.dataset.go;if(id){e.preventDefault();go(id);}});
 </script></body></html>" data-wf="undangan-habis" style="height:1000px;width:100%" loading="lazy" title="Masa Aktif Habis Mobile"></iframe></div>
-<div class="frame" id="wf-habis-desktop"><div class="bar"><span>Wireframe Masa Aktif Habis (Desktop)</span><a href="wf/undangan-habis-desktop.html?v=172" target="_blank" rel="noopener">Buka layar penuh &#8599;</a></div>
+<div class="frame" id="wf-habis-desktop"><div class="bar"><span>Wireframe Masa Aktif Habis (Desktop)</span><a href="#" class="wf-full">Buka layar penuh &#8599;</a></div>
 <iframe srcdoc="<!DOCTYPE html><html lang=&quot;id&quot;><head><meta charset=&quot;UTF-8&quot;><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;><title>Momento · Wireframe Undangan: Masa Aktif Habis (Desktop)</title><style>*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;background:#f2f2f0;color:#333}
 header.top{padding:20px 28px 6px}header.top h1{margin:0 0 4px;font-size:20px}header.top p{margin:0;color:#666;font-size:13px;max-width:1050px;line-height:1.5}
@@ -13337,5 +13339,5 @@ addEventListener('scroll',()=>{const p=pages.find(x=>x.classList.contains('act')
  if(!cur)cur=links.find(a=>{const t=document.getElementById(a.getAttribute('href').slice(1));return t&&p.contains(t);});
  links.forEach(a=>a.classList.toggle('on',a===cur));},{passive:true});
 </script>
-<script>(function(){document.querySelectorAll('main table').forEach(function(t){if(t.closest('.xstrip,.xph,.frame'))return;var h=t.querySelector('tr');var ths=h?h.querySelectorAll('th'):[];if(!ths.length||ths.length!==h.children.length){t.classList.add('scr');return}var L=[].map.call(ths,function(x){return x.textContent.trim()});var ok=true;t.querySelectorAll('tr').forEach(function(tr){var tds=tr.querySelectorAll('td');if(!tds.length)return;if(tds.length!==L.length||[].some.call(tds,function(c){return c.colSpan>1}))ok=false});if(!ok){t.classList.add('scr');return}t.querySelectorAll('tr').forEach(function(tr){tr.querySelectorAll('td').forEach(function(c,i){if(L[i])c.setAttribute('data-label',L[i])})});t.classList.add('stk')})})();</script></body>
+<script>(function(){document.querySelectorAll('main table').forEach(function(t){if(t.closest('.xstrip,.xph,.frame'))return;var h=t.querySelector('tr');var ths=h?h.querySelectorAll('th'):[];if(!ths.length||ths.length!==h.children.length){t.classList.add('scr');return}var L=[].map.call(ths,function(x){return x.textContent.trim()});var ok=true;t.querySelectorAll('tr').forEach(function(tr){var tds=tr.querySelectorAll('td');if(!tds.length)return;if(tds.length!==L.length||[].some.call(tds,function(c){return c.colSpan>1}))ok=false});if(!ok){t.classList.add('scr');return}t.querySelectorAll('tr').forEach(function(tr){tr.querySelectorAll('td').forEach(function(c,i){if(L[i])c.setAttribute('data-label',L[i])})});t.classList.add('stk')})})();</script><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.wf-full");if(!a)return;e.preventDefault();var f=a.closest(".frame");var i=f&&f.querySelector("iframe");if(!i)return;var h=i.getAttribute("srcdoc");if(!h)return;var u=URL.createObjectURL(new Blob([h],{type:"text/html"}));window.open(u,"_blank")});</script></body>
 </html>
