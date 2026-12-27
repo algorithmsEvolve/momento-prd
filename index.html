@@ -376,6 +376,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p class="muted">Catatan perkembangan pembangunan. Yang terbaru di atas. Status tiap rilis ada di <a href="#rl-tahap">3.1</a>.</p>
 <table>
   <tr><th>Tanggal</th><th>Catatan</th></tr>
+  <tr><td>27 Des 2026</td><td><b>Tambahan: RSVP dari link grup.</b> Pilihan Grup dibuat jelas saat tambah tamu, pengisi RSVP wajib menulis nama di semua tema, dan client bisa melihat daftar nama per grup. <b>Maomao, tolong dicek:</b> <a href="#rsvp-grup">10.2 RSVP dari link grup</a>.</td></tr>
   <tr><td>26 Des 2026</td><td><b>Rilis 1 sampai 3 sudah tayang.</b> Rilis 1 (Pesan online) tayang 24 Des, Rilis 2 (Client Page) tayang 25 Des, Rilis 2b (Tambahan Admin Page) dan Rilis 3 (Undangan di sistem baru) tayang 26 Des.</td></tr>
   <tr><td>22 Des 2026</td><td><b>v1.77 Aturan refund Undangan Digital.</b> Template: Momento refund 100% bila diminta maksimal 3 hari setelah bayar, acara lebih dari 7 hari lagi, dan undangan belum dipublish; Momento refund 50% bila belum dipublish tetapi syarat 100% tidak terpenuhi; tidak ada refund bila undangan sudah dipublish (client sudah menekan Publish) atau acara sudah lewat. Custom: 50% sebelum desain fix, setelah itu seperti Mahar. Dasar hitung tanpa kode unik. Ditulis di S&amp;K 1.6, ada contoh hitungan di case U6, dan Admin Refund memakai kolom Nominal refund yang diisi Owner.</td></tr>
   <tr><td>21 Des 2026</td><td><b>v1.76 Sinkronisasi PRD, wireframe, dan prototype.</b> Add-on Tambah crew 300rb dihapus dari semua daftar harga dan kalkulator WCC (wireframe dan prototype), IG takeover jadi urutan pertama. Next Idea dipindah dari 3.3 ke section 12 (nomor 10 sudah dipakai Digital Invitation). Halaman 9.2 Form Pesanan berganti nama jadi Form Isi Data, supaya tidak tertukar dengan halaman Pemesanan. Prototype: tiap web tampil satu layar, menu Produk jadi dropdown, layar yang belum tersambung tampil sebagai chip di atas, dan 11. Wireframe berganti nama jadi 11. Prototype.</td></tr>
@@ -12976,6 +12977,21 @@ html body details.nt .notes li{margin-bottom:3px}
 <li>Undangan lama dari web sebelumnya yang memakai nama di link (<code>?to=Nama+Tamu</code>): kalau isinya tidak cocok dengan kode mana pun, tampilkan sapaan umum tanpa nama.</li>
 <li>Kode tidak dikenal juga tampil dengan sapaan umum, tanpa error.</li>
 </ul></div>
+
+<h4 id="rsvp-grup">RSVP dari link grup</h4>
+<p>Untuk undangan atas nama grup (misal grup kantor): satu link dibagikan ke banyak orang, dan client bisa melihat siapa saja yang mengisi RSVP. Ditambahkan 27 Des 2026.</p>
+<table><colgroup><col style="width:24%"><col></colgroup>
+  <tr><th>Bagian</th><th>Aturan</th></tr>
+  <tr><td>Tambah tamu</td><td>Pertanyaan <b>"Undangan untuk"</b> tampil jelas dengan dua pilihan: <b>Satu orang / keluarga</b> (awal terpilih) atau <b>Grup</b>. Tidak disembunyikan di isian tambahan. Tempel banyak dan unggah Excel juga bisa menandai grup.</td></tr>
+  <tr><td>Form RSVP di undangan</td><td>Di link grup, nama pengisi <b>wajib diisi</b>, di <b>semua tema</b>. Tiap orang tercatat sebagai satu baris, tidak menimpa isian orang lain.</td></tr>
+  <tr><td>Tab Tamu</td><td>Baris grup menampilkan ringkasan (misal "6 isi RSVP: 4 hadir (5 orang), 2 tidak hadir"). Diketuk, terbuka daftar nama pengisi dengan status hadir dan jumlah orang.</td></tr>
+  <tr><td>Daftar yang belum isi</td><td>Tidak dibuat, karena client harus mengetik semua anggota grup dulu. Kalau perlu, kirim link satu per satu.</td></tr>
+</table>
+<div class="note dev"><b>Notes for developer</b>Hasil baca kode aplikasi 26 Des (belum dicoba langsung), mohon dicek:<ul>
+<li>Opsi "Link untuk grup WA" sudah ada di "Isian lain", tetapi tempel banyak dan Excel selalu menyimpan tamu sebagai bukan grup.</li>
+<li>Tema Aizen Midgreen, Aozora, Bara, dan Yonaka tampaknya belum punya isian nama anggota, sehingga RSVP dari link grup masuk atas nama grup.</li>
+<li>Tamu yang tidak ditandai grup hanya menyimpan satu RSVP (isian baru menimpa yang lama). Itu tetap berlaku untuk tamu satu orang / keluarga.</li>
+<li>Wireframe belum diubah. Yang berlaku tabel di atas.</li></ul></div>
 
 <h3 id="wf-tamu" class="st">10.3 Wireframe Undangan untuk Tamu</h3>
 <p>Yang dilihat tamu saat membuka link undangan. 5 layar, versi mobile dan desktop, dengan contoh Nadia &amp; Raka. Desain akhir mengikuti tema yang dipilih client, jadi wireframe ini hanya menyepakati <b>isi</b> bagian. Urutan bagian dan susunan desktop boleh berbeda di tiap tema.</p>
