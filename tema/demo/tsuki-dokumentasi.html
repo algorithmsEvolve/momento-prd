@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Tsuki | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style></head><body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Tsuki</h1>
+<p class="muted">Tipe Essential (mengikuti daftar ide). Diminta Vira masuk PRD 28 Des 2026, nama ide asalnya Malam Tenang. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="tsuki.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="tsuki.html" download="tsuki.html">Unduh code jadi</a><a class="btn" href="tsuki-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p><code>tsuki.html</code> adalah satu file berisi HTML, CSS, JavaScript, font, foto, video, dan musik (sekitar 3,8 MB). Tanpa library, cukup dibuka di browser. Untuk mengubah, pakai sumbernya, bukan file jadi:</p>
+<div class="scr"><table><tr><th>Isi zip</th><th>Keterangan</th></tr><tr><td><code>build/tsuki.src.html</code></td><td>Sumber yang dibaca dan diubah. Media ditulis sebagai <code>{{img:...}}</code>, <code>{{vid:...}}</code>, <code>{{aud:...}}</code>, <code>{{svg:...}}</code>, <code>{{font:...}}</code></td></tr><tr><td><code>build/_build.js</code></td><td>Menyatukan sumber dan media menjadi <code>tsuki.html</code></td></tr><tr><td><code>build/media/</code>, <code>fonts/</code></td><td>Foto, video, musik, gambar kado, bintang, logo, font</td></tr><tr><td><code>foto/sumber.json</code></td><td>Sumber foto mempelai dan galeri (CC0). Gambar kado <code>k-*.jpg</code> contoh dari Unsplash, ganti dengan barang client</td></tr></table></div>
+<pre><code>node build/_build.js</code></pre>
+<p>Di sistem asli, jangan tanam media sebagai base64. Sajikan foto, video, dan musik sebagai file terpisah supaya halaman cepat terbuka.</p>
+
+<h2>2. Alur tamu</h2>
+<div class="scr"><table><tr><th>Bagian</th><th>id</th><th>Isi</th></tr><tr><td>Cover</td><td><code>sampul</code></td><td>Nama di dalam cincin bulan emas dengan pantulan air, nama tamu. Tamu mengetuk bulan (tombol <code>buka</code>) untuk membuka</td></tr><tr><td>Opening</td><td><code>pembuka</code></td><td>Foto, sapaan, pesan suara (add-on) lalu musik, hitung mundur</td></tr><tr><td>Mempelai</td><td><code>mempelai</code></td><td>Foto dibelah jadi dua bulan separuh, masuk dari kiri dan kanan. Perempuan dulu</td></tr><tr><td>Acara</td><td><code>acara</code></td><td>Purnama naik di garis lengkung dari jam akad ke jam resepsi (diulang tiap terlihat lagi), Google Maps, simpan tanggal</td></tr><tr><td>Galeri dan video</td><td><code>galeriRuang</code></td><td>10 foto di 6 tempat, berganti tiap 3 detik (ketuk untuk memperbesar), video landscape yang diputar saat ditekan</td></tr><tr><td>Love story</td><td><code>cerita</code></td><td>Empat momen bertahun dengan fase bulan</td></tr><tr><td>RSVP dan ucapan</td><td><code>tamu</code></td><td>Konfirmasi hadir, jumlah tamu, ucapan</td></tr><tr><td>Hadiah</td><td><code>hadiah</code></td><td>Amplop digital, online wedding gift (add-on), Add Yours (add-on), dresscode (add-on)</td></tr><tr><td>Penutup</td><td><code>penutup</code></td><td>Ucapan terima kasih, footer logo dan link Momento</td></tr></table></div>
+<p>Pada HP dengan pengaturan "kurangi gerakan", mempelai tampil langsung dan purnama diam di posisi resepsi.</p>
+
+<h2>3. Peta code (<code>tsuki.src.html</code>)</h2>
+<div class="scr"><table><tr><th>Baris</th><th>Isi</th></tr><tr><td>7 - 181</td><td>Seluruh CSS. Batas layar: 700px, ditambah aturan HP miring untuk cover</td></tr><tr><td>186 - 366</td><td>HTML semua bagian, tombol musik, foto besar, musik</td></tr><tr><td>368 - 391</td><td>Nama tamu, pesan suara, daftar kado <code>KADO</code>, saklar add-on</td></tr><tr><td>392 - 443</td><td>Musik, pesan suara, tombol masuk</td></tr><tr><td>444 - 451</td><td>Hitung mundur</td></tr><tr><td>452 - 484</td><td>Galeri bergantian dan video</td></tr><tr><td>485 - 506</td><td>RSVP dan ucapan</td></tr><tr><td>507 - 518</td><td>Amplop, tombol salin, efek muncul saat digulir</td></tr><tr><td>521 - 526</td><td>Belahan bulan dan nama masuk dari kiri dan kanan</td></tr><tr><td>527 - 537</td><td>Animasi purnama naik</td></tr></table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Semua nama, alamat, dan nomor rekening di dalamnya rekaan. Selain <code>KADO</code>, <code>PESAN</code>, <code>REKAMAN</code>, dan daftar foto <code>karya</code>, data masih ditulis langsung di HTML.</p>
+<div class="scr"><table><tr><th>Data</th><th>Ada di</th><th>Catatan</th></tr><tr><td>Nama mempelai</td><td>Judul halaman, cover, pesan suara, mempelai, amplop, alamat kado, penutup, link kalender</td><td>Ganti semua tempat</td></tr><tr><td>Nama lengkap, anak ke-, orang tua</td><td><code>#mempelai</code></td><td>Perempuan dulu. Tanpa kota dan tahun lahir</td></tr><tr><td>Tanggal dan jam</td><td>Cover, <code>#acara</code> termasuk jam di gambar lengkung, link kalender, <code>const H</code> (baris 444)</td><td><code>H</code> pakai zona waktu, dipakai hitung mundur</td></tr><tr><td>Lokasi dan link Maps</td><td><code>#acara</code></td><td>Link sekarang hanya mencari "Bandung"</td></tr><tr><td>Kalimat pembuka, love story, penutup</td><td><code>#pembuka</code>, <code>#cerita</code>, <code>#penutup</code></td><td>Teks bebas</td></tr><tr><td>Foto</td><td><code>{{img:...}}</code> dan <code>const karya</code></td><td>6 foto pertama di HTML galeri, sisanya di <code>karya</code>. Foto opening <code>kota.jpg</code></td></tr><tr><td>Video</td><td><code>{{vid:galeri.mp4}}</code>, poster <code>{{img:poster.jpg}}</code></td><td>Landscape</td></tr><tr><td>Rekaman suara</td><td><code>const REKAMAN</code> dan <code>PESAN</code></td><td>Kalau <code>REKAMAN</code> kosong, suara bawaan HP membacakan <code>PESAN</code> (hanya contoh)</td></tr><tr><td>Barang kado</td><td><code>const KADO</code>: <code>nama, gambar, link</code></td><td>2 sampai 6 barang. Code hanya membatasi maksimal 6, minimal 2 harus dijaga di form</td></tr><tr><td>Amplop</td><td><code>#amplop</code> dan <code>data-salin</code></td><td>Nomor ditulis dua kali: tampilan dan tombol salin</td></tr><tr><td>Alamat kirim kado</td><td><code>#hadiah</code></td><td>Sama: tampilan dan <code>data-salin</code></td></tr><tr><td>Add Yours, dresscode</td><td><code>#hadiah</code></td><td>Link Instagram masih umum</td></tr></table></div>
+
+<h2>5. Parameter link</h2>
+<pre><code>tsuki.html?to=Nama+Tamu</code></pre>
+<p>Nama tamu maksimal 60 karakter, sekaligus mengisi nama di RSVP dan ucapan. Tanpa <code>to</code> tampil nama contoh "Kak Dinda &amp; Partner".</p>
+<pre><code>tsuki.html?addon=0</code></pre>
+<p>Versi tanpa add-on: pesan suara, gift, Add Yours, dan dresscode hilang. Amplop tetap ada.</p>
+
+<h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<div class="scr"><table><tr><th>Kekurangan</th><th>Yang perlu dilakukan</th></tr><tr><td>RSVP dan ucapan tersimpan di <code>localStorage</code> (kunci <code>rsvp-tsuki</code> dan <code>ucapan-tsuki</code>), hanya terlihat di HP pengirim</td><td>Sambung ke server, termasuk aturan <a href="../../index.html#rsvp-grup">RSVP dari link grup</a>. Pakai kunci per undangan</td></tr><tr><td>Add-on hanya bisa dinyalakan atau dimatikan semuanya</td><td>Buat saklar per add-on sesuai pesanan client</td></tr><tr><td>Add-on video cover belum ada di tema ini (cover berupa cincin bulan)</td><td>Kalau mau dijual di tema ini, buat slot videonya</td></tr><tr><td>Jumlah foto galeri tetap 10, tulisan "10 foto" ditulis manual</td><td>Isi <code>karya</code> sesuai batas client: Amethyst 10, Emerald 15, Sapphire 25, dan hitung tulisannya otomatis</td></tr><tr><td>Data masih ditulis langsung di HTML</td><td>Ambil dari Form Isi Data (bagian 4)</td></tr><tr><td>Gambar lengkung disetel untuk 16.00 akad, 19.00 resepsi, 21.00 selesai</td><td>Isi jam dari data client. Tema ini hanya cocok untuk acara sore atau malam</td></tr><tr><td>Nama tamu bawaan "Kak Dinda &amp; Partner"</td><td>Ganti dengan "Tamu Undangan"</td></tr></table></div>
+
+<h2>7. Uji setelah dipasang</h2>
+<ul>
+<li>HP, HP miring, tablet, laptop: tidak ada geser ke samping, cover muat satu layar, footer di tengah.</li>
+<li>Buka Undangan, mempelai masuk dari dua sisi, purnama naik, pesan suara, lewati, musik nyala dan mati, video menghentikan musik.</li>
+<li>Link dengan dan tanpa <code>?to=</code>, dan <code>?addon=0</code>.</li>
+<li>Kirim RSVP dan ucapan, buka dari HP lain, datanya harus terlihat.</li>
+<li>Semua link kado, Maps, kalender, dan tombol salin.</li>
+<li>Nama panjang dan barang kado 2 buah.</li>
+</ul>
+</body></html>
