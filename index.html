@@ -821,6 +821,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris setiap ada perubahan di web yang menyentuh isi PRD, sekaligus menyebut bagian PRD yang sudah disesuaikan. Halaman ini hanya catatan. Pertanyaan tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
 <table>
   <tr><th>Tanggal</th><th>Bagian web</th><th>Perubahan di web</th><th>Yang disesuaikan di PRD</th><th>Status</th></tr>
+  <tr><td>27 Des 2026</td><td>Halaman Pemesanan (<code>/pesan</code>), kartu Frame Mahar</td><td>Keterangan replika di bawah pilihan model sekarang berbunyi "Sudah termasuk replika rupiah kertas maks. 10 lembar, kardus &amp; bubblewrap." (sebelumnya "Termasuk ..."). Permintaan Bar saat uji manual di production.</td><td><a href="#wf-pemesanan">Wireframe Pemesanan</a>: teks yang sama di desktop dan HP.</td><td>Tayang 27 Des 2026 (commit <code>b82fe49</code>)</td></tr>
   <tr><td>27 Des 2026</td><td>Halaman Pemesanan (<code>/pesan</code>), langkah atur pesanan</td><td>Teks "default" dihapus dari pilihan Tipe box, pilihan dan judul kartu Frame Mahar, serta judul kartu Undangan Digital. Pilihan bawaan paket tampil tanpa tambahan harga (Undangan tetap "termasuk"), yang menambah biaya tetap menulis tambahannya. Harga tidak berubah. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-pemesanan">Wireframe Pemesanan</a> (HP dan laptop): label "default" dihapus. Pilihan bawaan di kartu Undangan Digital dan WCC ditulis "termasuk", sama seperti di web.</td><td>Tayang 27 Des 2026 (commit <code>193952f</code>)</td></tr>
   <tr><td>27 Des 2026</td><td>Halaman masuk client (<code>/client/masuk</code>)</td><td>"Lupa password?" dipindah ke baris sendiri di bawah "Belum punya akun? Daftar", di HP dan laptop. Sebelumnya sebaris. Jarak kedua tautan dirapatkan. Fungsinya tidak berubah: tetap membuka WhatsApp admin. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-masuk">Wireframe Masuk dengan Google</a> (HP dan laptop) beserta baris "1 · Halaman masuk" di tabel layarnya, dan layar masuk di <a href="#wf-client">Wireframe Client Page</a></td><td>Tayang 27 Des 2026 (commit <code>8443cc0</code>)</td></tr>
 </table>
@@ -6410,7 +6411,7 @@ function renderS2() {
     });
     h += `</div>`;
     if (!paket) h += `<div class=&quot;sub&quot;>Custom Mahar <span class=&quot;muted&quot;>· by request, hubungi admin</span></div>`;
-    h += `<div class=&quot;info&quot;>Termasuk replika rupiah kertas maks. 10 lembar, kardus &amp;amp; bubblewrap.</div>`;
+    h += `<div class=&quot;info&quot;>Sudah termasuk replika rupiah kertas maks. 10 lembar, kardus &amp;amp; bubblewrap.</div>`;
     h += `<div class=&quot;sub&quot;>Replika tambahan ${paket ? '<span class=&quot;tag free&quot;>Gratis s/d 50rb</span>' : ''}</div>`;
     REPLIKA.forEach(x => { h += `<div class=&quot;row&quot;><span>${x.n} <span class=&quot;muted&quot;>${k(x.p)}/${x.u}</span></span>${qty('rep', x.id, S.rep[x.id] || 0)}</div>`; });
     h += `</div></div>`;
@@ -7604,7 +7605,7 @@ function renderS2() {
     });
     h += `</div>`;
     if (!paket) h += `<div class=&quot;sub&quot;>Custom Mahar <span class=&quot;muted&quot;>· by request, hubungi admin</span></div>`;
-    h += `<div class=&quot;info&quot;>Termasuk replika rupiah kertas maks. 10 lembar, kardus &amp;amp; bubblewrap.</div>`;
+    h += `<div class=&quot;info&quot;>Sudah termasuk replika rupiah kertas maks. 10 lembar, kardus &amp;amp; bubblewrap.</div>`;
     h += `<div class=&quot;sub&quot;>Replika tambahan ${paket ? '<span class=&quot;tag free&quot;>Gratis s/d 50rb</span>' : ''}</div>`;
     REPLIKA.forEach(x => { h += `<div class=&quot;row&quot;><span>${x.n} <span class=&quot;muted&quot;>${k(x.p)}/${x.u}</span></span>${qty('rep', x.id, S.rep[x.id] || 0)}</div>`; });
     h += `</div></div>`;
