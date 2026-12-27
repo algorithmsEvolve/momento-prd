@@ -835,6 +835,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td><b>Akses kedua untuk pasangan</b></td><td>Satu pesanan bisa dibuka dua akun (mempelai dan pasangan/keluarga). Belum ada di web, sekarang satu akun per pesanan</td><td><a href="#login">9.2</a></td></tr>
   <tr><td><b>WA otomatis</b></td><td>Butuh WhatsApp resmi berbayar per pesan. Untuk sekarang WA dikirim manual pakai template</td><td><a href="#rl-tahap">3.1</a></td></tr>
   <tr><td><b>Atur ulang password lewat email</b></td><td>Pengiriman email otomatis belum ada. Dikerjakan setelah layanan email dipilih. Untuk sekarang client menghubungi admin lewat WhatsApp</td><td><a href="#login">9.2</a></td></tr>
+  <tr><td><b>Inventori box &amp; ringbox</b></td><td>Stok per tipe dan kalender sudah ada. Pelacakan barang yang sedang keluar dibahas lagi nanti</td><td><a href="#ni-inventori">3.4.2</a></td></tr>
 </table>
 <h4 id="ni-cek">Hasil cek kelengkapan 26 Des 2026</h4>
 <p class="muted">Yang belum ada setelah PRD dicocokkan dengan web yang sudah tayang. Urutan prioritas usulan Levi. Aturan dan caranya belum diputuskan, jadi belum perlu dikerjakan developer.</p>
@@ -894,6 +895,16 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <li><b>Penarikan otomatis harian ke Jago</b>, supaya saldo tidak mengendap di Xendit.</li>
 </ol>
 </div></details>
+<h4 id="ni-inventori">3.4.2 Inventori box dan ringbox</h4>
+<p class="muted">Usulan Levi (27 Des 2026), belum diputuskan. Menjawab: barang mana sedang di siapa, berapa, dan kapan kembali. Usulan letak: tab di Kalender ketersediaan Admin Page. Dihitung per tipe, box tidak diberi nomor satu per satu.</p>
+<table>
+  <tr><th>Bagian</th><th>Isi</th></tr>
+  <tr><td>Ringkasan per tipe</td><td>Total, sedang dihias, sedang disewa, perbaikan, tersedia</td></tr>
+  <tr><td>Sedang keluar</td><td>Client, nomor invoice, tipe, jumlah box, ringbox, tanggal ambil, batas kembali (H+2), tombol WA</td></tr>
+  <tr><td>Terlambat</td><td>Tampil paling atas, denda Rp50.000 per hari dihitung otomatis</td></tr>
+  <tr><td>Cek saat kembali</td><td>Lengkap, rusak, atau hilang, dengan foto dan catatan</td></tr>
+  <tr><td>Riwayat masalah</td><td>Kerusakan per tipe dan status pembayaran ganti rugi</td></tr>
+</table>
 </section>
 <section class="pg"><h2 id="cases">4. Example Case</h2>
 <p>Satu case = satu cerita pembelian dari awal sampai Client Page, dengan angka yang sudah dihitung. Tujuannya supaya developer bisa mencocokkan hasil sistem dengan angka di sini, dan tahu aturan mana yang diuji di tiap case. Wireframe di sini sengaja sederhana dan tidak bisa diklik; tampilan detail tiap layar ada di wireframe bagian 5 sampai 10.</p>
