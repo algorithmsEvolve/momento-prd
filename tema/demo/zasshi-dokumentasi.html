@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Zasshi | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style></head><body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Zasshi</h1>
+<p class="muted">Tipe Essential (mengikuti daftar ide asalnya, "Editorial"). Disetujui Vira 27 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="zasshi.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="zasshi.html" download="zasshi.html">Unduh code jadi</a><a class="btn" href="zasshi-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p><code>zasshi.html</code> adalah satu file berisi HTML, CSS, JavaScript, font, foto, video, dan musik (sekitar 3,3 MB). Tanpa library, cukup dibuka di browser. Untuk mengubah, pakai sumbernya, bukan file jadi:</p>
+<div class="scr"><table><tr><th>Isi zip</th><th>Keterangan</th></tr><tr><td><code>build/zasshi.src.html</code></td><td>Sumber yang dibaca dan diubah. Media ditulis sebagai <code>{{img:...}}</code>, <code>{{vid:...}}</code>, <code>{{aud:...}}</code>, <code>{{svg:...}}</code>, <code>{{font:...}}</code></td></tr><tr><td><code>build/_build.js</code></td><td>Menyatukan sumber dan media menjadi <code>zasshi.html</code></td></tr><tr><td><code>build/media.js</code></td><td>Membuat ulang foto ringkas, musik, video pembuka, video galeri (butuh <code>npm install</code>)</td></tr><tr><td><code>build/media/</code>, <code>fonts/</code></td><td>Foto, video, musik, gambar kado, logo, font</td></tr><tr><td><code>foto/sumber.json</code></td><td>Asal foto contoh (semua CC0)</td></tr></table></div>
+<pre><code>node build/_build.js</code></pre>
+<p>Di sistem asli, jangan tanam media sebagai base64. Sajikan foto, video, dan musik sebagai file terpisah supaya halaman cepat terbuka.</p>
+
+<h2>2. Alur tamu</h2>
+<div class="scr"><table><tr><th>Bagian</th><th>id</th><th>Isi</th></tr><tr><td>Cover</td><td><code>sampul</code></td><td>Foto atau video pembuka (add-on), nama mempelai, nama tamu, tombol <b>Buka Undangan</b></td></tr><tr><td>Opening</td><td><code>pembuka</code></td><td>Foto, pesan suara (add-on) lalu musik, hitung mundur</td></tr><tr><td>Mempelai</td><td><code>mempelai</code></td><td>Perempuan lalu laki-laki, foto potrait, orang tua</td></tr><tr><td>Acara</td><td><code>acara</code></td><td>Akad, resepsi, lokasi, Google Maps</td></tr><tr><td>Galeri dan video</td><td><code>galeri</code></td><td>6 foto (ketuk untuk memperbesar), video landscape yang diputar saat ditekan. Musik berhenti selama video main</td></tr><tr><td>Love story</td><td><code>cerita</code></td><td>Bentuk wawancara: satu kutipan besar dan 3 tanya jawab</td></tr><tr><td>RSVP dan ucapan</td><td><code>tamu</code></td><td>Kehadiran, jumlah tamu, ucapan</td></tr><tr><td>Tanda kasih</td><td><code>hadiah</code></td><td>Amplop digital, online wedding gift (add-on), Add Yours (add-on), dresscode (add-on)</td></tr><tr><td>Penutup</td><td><code>penutup</code></td><td>Ucapan terima kasih, footer logo dan link Momento</td></tr></table></div>
+
+<h2>3. Peta code (<code>zasshi.src.html</code>)</h2>
+<div class="scr"><table><tr><th>Baris</th><th>Isi</th></tr><tr><td>7 - 305</td><td>Seluruh CSS. Batas layar: 700px (tablet), 1024px (laptop), potrait dan landscape untuk cover</td></tr><tr><td>309 - 489</td><td>HTML semua bagian, tombol musik, foto besar, musik</td></tr><tr><td>492 - 514</td><td>Nama tamu, pesan suara, daftar kado <code>KADO</code>, saklar add-on</td></tr><tr><td>516 - 565</td><td>Musik, pesan suara, tombol Buka Undangan</td></tr><tr><td>567 - 574</td><td>Hitung mundur</td></tr><tr><td>576 - 588</td><td>Galeri dan video</td></tr><tr><td>590 - 611</td><td>RSVP dan ucapan</td></tr><tr><td>613 - 623</td><td>Amplop, tombol salin, efek muncul saat digulir</td></tr></table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Semua nama, alamat, dan nomor rekening di dalamnya rekaan. Selain <code>KADO</code>, <code>PESAN</code>, dan <code>REKAMAN</code>, data masih ditulis langsung di HTML.</p>
+<div class="scr"><table><tr><th>Data</th><th>Ada di</th><th>Catatan</th></tr><tr><td>Nama mempelai</td><td>Judul halaman, cover, pesan suara, mempelai, love story, amplop, alamat kado, penutup</td><td>Ganti semua tempat, termasuk inisial "A &amp; R"</td></tr><tr><td>Nama lengkap, anak ke-, orang tua</td><td><code>#mempelai</code></td><td>Perempuan dulu</td></tr><tr><td>Tanggal dan jam</td><td>Cover (kop), <code>#acara</code>, <code>const H</code> (baris 568)</td><td><code>H</code> pakai zona waktu, dipakai hitung mundur</td></tr><tr><td>Lokasi dan link Maps</td><td><code>#acara</code></td><td>Link sekarang hanya mencari "Bandung"</td></tr><tr><td>Quotes pembuka dan penutup</td><td><code>#pembuka</code>, <code>#penutup</code></td><td>Teks bebas</td></tr><tr><td>Foto dan video</td><td><code>{{img:...}}</code>, <code>{{vid:...}}</code></td><td>Foto mempelai potrait, video landscape</td></tr><tr><td>Rekaman suara</td><td><code>const REKAMAN</code> dan <code>PESAN</code></td><td>Kalau <code>REKAMAN</code> kosong, suara bawaan HP membacakan <code>PESAN</code> (hanya contoh)</td></tr><tr><td>Barang kado</td><td><code>const KADO</code>: <code>nama, gambar, link</code></td><td>2 sampai 6 barang. Code hanya membatasi maksimal 6, minimal 2 harus dijaga di form</td></tr><tr><td>Amplop</td><td><code>#amplop</code> dan <code>data-salin</code></td><td>Nomor ditulis dua kali: tampilan dan tombol salin</td></tr><tr><td>Alamat kirim kado</td><td><code>#hadiah</code></td><td>Sama: tampilan dan <code>data-salin</code></td></tr><tr><td>Add Yours, dresscode</td><td><code>#hadiah</code></td><td>Link Instagram masih umum</td></tr></table></div>
+
+<h2>5. Parameter link</h2>
+<pre><code>zasshi.html?to=Nama+Tamu</code></pre>
+<p>Nama tamu maksimal 60 karakter, sekaligus mengisi nama di RSVP dan ucapan. Tanpa <code>to</code> tampil nama contoh "Kak Dinda &amp; Partner".</p>
+<pre><code>zasshi.html?addon=0</code></pre>
+<p>Versi tanpa add-on: video pembuka, pesan suara, gift, Add Yours, dan dresscode hilang. Amplop tetap ada.</p>
+
+<h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<div class="scr"><table><tr><th>Kekurangan</th><th>Yang perlu dilakukan</th></tr><tr><td>RSVP dan ucapan tersimpan di <code>localStorage</code> (kunci <code>rsvp</code> dan <code>ucapan</code>), hanya terlihat di HP pengirim</td><td>Sambung ke server, termasuk aturan <a href="../../index.html#rsvp-grup">RSVP dari link grup</a>. Pakai kunci per undangan</td></tr><tr><td>Add-on hanya bisa dinyalakan atau dimatikan semuanya</td><td>Buat saklar per add-on sesuai pesanan client</td></tr><tr><td>Galeri pas untuk 6 foto</td><td>Batas client: Amethyst 10, Emerald 15, Sapphire 25. Atur susunan untuk jumlah itu</td></tr><tr><td>Data masih ditulis langsung di HTML</td><td>Ambil dari Form Isi Data (bagian 4)</td></tr><tr><td>Tulisan "Halaman pembuka" di atas foto opening</td><td>Ganti atau hapus sesuai keputusan Vira</td></tr><tr><td>Nama tamu bawaan "Kak Dinda &amp; Partner"</td><td>Ganti dengan "Tamu Undangan"</td></tr></table></div>
+
+<h2>7. Uji setelah dipasang</h2>
+<ul>
+<li>HP, tablet, laptop: tidak ada geser ke samping.</li>
+<li>Buka Undangan, pesan suara, lewati, musik nyala dan mati, video menghentikan musik.</li>
+<li>Link dengan dan tanpa <code>?to=</code>, dan <code>?addon=0</code>.</li>
+<li>Kirim RSVP dan ucapan, buka dari HP lain, datanya harus terlihat.</li>
+<li>Semua link kado, Maps, dan tombol salin.</li>
+<li>Nama panjang dan barang kado 2 buah.</li>
+</ul>
+</body></html>
