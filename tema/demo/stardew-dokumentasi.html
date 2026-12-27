@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Stardew | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style></head><body>
+<p><a href="../../index.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Stardew</h1>
+<p class="muted">Tipe Classic (keputusan Vira, 25 Des 2026). Dicatat 27 Des 2026 untuk Maomao.</p>
+<p><a class="btn" href="stardew.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="stardew.html" download="stardew.html">Unduh code</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu file HTML berisi CSS dan JavaScript, tanpa library, tanpa proses build, tanpa file gambar atau audio. Semua gambar digambar lewat <code>canvas</code>, musik dibuat lewat Web Audio. Satu-satunya yang diambil dari luar adalah Google Fonts. Cukup dibuka di browser.</p>
+
+<h2>2. Alur tamu</h2>
+<ol>
+<li>Layar pembuka: nama mempelai, tanggal, "Kepada Yth.", tombol <b>Mulai Berjalan</b>. Musik mulai setelah tombol ini ditekan.</li>
+<li>Tamu berjalan di desa: panah atau WASD, tombol layar, atau ketuk tempat tujuan.</li>
+<li>Buka benda: tombol E atau Spasi, tombol A, atau ketuk bendanya.</li>
+</ol>
+<div class="scr"><table><tr><th>Benda di desa</th><th>id</th><th>Isi popup</th></tr><tr><td>Papan Pembuka</td><td><code>pembuka</code></td><td>Nama, tanggal, quotes pembuka</td></tr><tr><td>Pasangan di pelaminan</td><td><code>mempelai</code></td><td>Data kedua mempelai</td></tr><tr><td>Gerbang</td><td><code>acara</code></td><td>Akad, resepsi, lokasi, Maps</td></tr><tr><td>Papan Galeri</td><td><code>galeri</code></td><td>Foto (sekarang gambar contoh)</td></tr><tr><td>Buku Cerita</td><td><code>love</code></td><td>Love story</td></tr><tr><td>Kotak Ucapan</td><td><code>ucapan</code></td><td>Form ucapan dan daftar ucapan</td></tr><tr><td>Peti Amplop</td><td><code>amplop</code></td><td>Rekening dan tombol salin</td></tr><tr><td>Papan Momento</td><td><code>momento</code></td><td>Link website dan Instagram Momento</td></tr><tr><td>Tamu desa (8)</td><td><code>tamu0</code> - <code>tamu7</code></td><td>Satu ucapan per tamu</td></tr></table></div>
+
+<h2>3. Peta code</h2>
+<div class="scr"><table><tr><th>Baris</th><th>Isi</th></tr><tr><td>1 - 7</td><td>Kepala halaman, judul, font Google (Great Vibes, Nunito, Playfair Display)</td></tr><tr><td>8 - 87</td><td>Seluruh CSS: layar pembuka, panel, tombol layar, popup, galeri</td></tr><tr><td>88 - 110</td><td>HTML: layar pembuka, kanvas dunia, hitung mundur, tombol musik, d-pad, popup</td></tr><tr><td>113 - 147</td><td><code>DATA</code>: semua isi undangan</td></tr><tr><td>148 - 436</td><td>Gambar pixel: alat gambar, penghalusan Scale2x, benda, karakter, dunia 512 x 384</td></tr><tr><td>437 - 475</td><td>Benda interaktif (<code>add(...)</code>) dan nama tamu dari link</td></tr><tr><td>476 - 489</td><td>Tamu desa: 8 kursi berisi ucapan</td></tr><tr><td>490 - 545</td><td>Pemain, tabrakan, pencari jalan, panah kuning</td></tr><tr><td>546 - 588</td><td>Kamera dan loop animasi, ukuran layar</td></tr><tr><td>589 - 612</td><td>Keyboard, d-pad, sentuh, klik</td></tr><tr><td>613 - 666</td><td>Popup dan isinya (<code>VIEWS</code>)</td></tr><tr><td>667 - 707</td><td>Musik domain publik, dibunyikan langsung oleh browser</td></tr><tr><td>708 - 737</td><td>Hitung mundur, hiasan bunga, tombol Mulai</td></tr></table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Ganti isi <code>const DATA</code> dengan data pesanan. Semua nama, alamat, dan nomor di dalamnya rekaan.</p>
+<div class="scr"><table><tr><th>Field</th><th>Bentuk</th><th>Isi</th></tr><tr><td><code>quotesPembuka</code>, <code>quotesSumber</code></td><td>teks</td><td>Quotes pembuka dan sumbernya</td></tr><tr><td><code>mempelai[2]</code></td><td><code>lengkap, panggilan, anakKe, ayah[sapaan, nama], ibu[sapaan, nama], peran</code></td><td>Urutan: perempuan lalu laki-laki</td></tr><tr><td><code>acara[]</code></td><td><code>nama, tanggal, jam, gedung, alamat, maps</code></td><td>Lokasi yang sama persis ditampilkan sekali</td></tr><tr><td><code>tanggalHariH</code></td><td><code>Date</code> dengan zona waktu</td><td>Hitung mundur</td></tr><tr><td><code>loveStory[]</code></td><td>daftar paragraf</td><td>Cerita</td></tr><tr><td><code>amplop[]</code></td><td><code>bank, no, nama</code></td><td>Amplop digital</td></tr><tr><td><code>ucapanAktif</code></td><td>true / false</td><td>Mematikan ucapan</td></tr><tr><td><code>tamu[]</code></td><td><code>n, rel, t</code></td><td>Ucapan contoh. Di sistem asli dikosongkan, diisi ucapan yang masuk</td></tr><tr><td><code>ucapan[]</code></td><td><code>n, t</code></td><td>Ucapan baru</td></tr></table></div>
+
+<h2>5. Nama tamu dari link</h2>
+<pre><code>stardew.html?to=Nama+Tamu</code></pre>
+<p>Maksimal 60 karakter. Tanpa <code>to</code> tampil "Tamu Undangan".</p>
+
+<h2>6. Ucapan</h2>
+<p>Ucapan baru disimpan di <code>localStorage</code> kunci <code>stardew-ucapan</code>, jadi hanya terlihat di HP pengirim. Ganti dengan ambil dan kirim ke server. Desa hanya punya 8 tamu: ucapan terbaru menempati kursi ucapan paling lama (<code>kursi()</code>), semua ucapan tetap ada di Kotak Ucapan.</p>
+
+<h2>7. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<div class="scr"><table><tr><th>Kekurangan</th><th>Yang perlu dilakukan</th></tr><tr><td>Belum ada RSVP, hanya ucapan</td><td>Tambah RSVP, termasuk aturan <a href="../../index.html#rsvp-grup">RSVP dari link grup</a></td></tr><tr><td>Ucapan belum tersimpan di server</td><td>Sambung ke server (bagian 6)</td></tr><tr><td>Galeri masih gambar contoh</td><td>Pakai foto client. Batas: Amethyst 10, Emerald 15, Sapphire 25</td></tr><tr><td>Video dan add-on belum ada</td><td>Video, video pembuka, rekaman suara, gift, dresscode, Add Yours Instagram</td></tr><tr><td><code>quotesPenutup</code> ada di data tetapi tidak ditampilkan</td><td>Tampilkan sebagai penutup</td></tr><tr><td>Nama "Rani" dan "Dimas" masih ditulis langsung</td><td>Di judul halaman, nama benda mempelai (baris 460), dan teks tamu saat ucapan mati (baris 628). Ambil dari <code>DATA.mempelai</code></td></tr><tr><td>Teks "Foto contoh (...)" di galeri</td><td>Hapus</td></tr><tr><td><code>window.__dbg</code> di baris akhir</td><td>Hapus, hanya untuk uji coba</td></tr><tr><td>Zoom layar dikunci di <code>viewport</code></td><td>Cek kenyamanan baca di HP</td></tr></table></div>
+
+<h2>8. Uji setelah dipasang</h2>
+<ul>
+<li>HP dan laptop: jalan, buka semua benda, musik nyala dan mati.</li>
+<li>Link dengan dan tanpa <code>?to=</code>.</li>
+<li>Kirim ucapan, buka dari HP lain, ucapan harus terlihat.</li>
+<li>Nama panjang, akad dan resepsi beda lokasi, ucapan dimatikan.</li>
+</ul>
+</body></html>
