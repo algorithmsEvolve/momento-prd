@@ -821,6 +821,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris setiap ada perubahan di web yang menyentuh isi PRD, sekaligus menyebut bagian PRD yang sudah disesuaikan. Halaman ini hanya catatan. Pertanyaan tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
 <table>
   <tr><th>Tanggal</th><th>Bagian web</th><th>Perubahan di web</th><th>Yang disesuaikan di PRD</th><th>Status</th></tr>
+  <tr><td>27 Des 2026</td><td>Halaman Pemesanan (<code>/pesan</code>), langkah atur pesanan</td><td>Teks "default" dihapus dari pilihan Tipe box, pilihan dan judul kartu Frame Mahar, serta judul kartu Undangan Digital. Pilihan bawaan paket tampil tanpa tambahan harga (Undangan tetap "termasuk"), yang menambah biaya tetap menulis tambahannya. Harga tidak berubah. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-pemesanan">Wireframe Pemesanan</a> (HP dan laptop): label "default" dihapus. Pilihan bawaan di kartu Undangan Digital dan WCC ditulis "termasuk", sama seperti di web.</td><td>Tayang 27 Des 2026 (commit <code>193952f</code>)</td></tr>
   <tr><td>27 Des 2026</td><td>Halaman masuk client (<code>/client/masuk</code>)</td><td>"Lupa password?" dipindah ke baris sendiri di bawah "Belum punya akun? Daftar", di HP dan laptop. Sebelumnya sebaris. Jarak kedua tautan dirapatkan. Fungsinya tidak berubah: tetap membuka WhatsApp admin. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-masuk">Wireframe Masuk dengan Google</a> (HP dan laptop) beserta baris "1 · Halaman masuk" di tabel layarnya, dan layar masuk di <a href="#wf-client">Wireframe Client Page</a></td><td>Tayang 27 Des 2026 (commit <code>8443cc0</code>)</td></tr>
 </table>
 
@@ -6371,7 +6372,7 @@ function renderS2() {
     STD_NAMES.map(n => [n, n, 'std']).concat([['suisho', 'Suisho', 'suisho'], ['kagayaki', 'Kagayaki', 'kagayaki']]).forEach(([v, label, key]) => {
       const x = SES[key];
       const dif = (x.p[b] - SES.std.p[b]) * (fullStd(paket) ? 0.5 : 1);
-      const ex = paket ? (dif ? '+' + k(dif) : 'default') : '';
+      const ex = paket ? (dif ? '+' + k(dif) : '') : '';
       h += chip('sesType', v, label, cur === v, ex);
     });
     h += `</div>`;
@@ -6400,11 +6401,11 @@ function renderS2() {
   }
 
   if (x === 'mahar') {
-    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Frame Mahar <span class=&quot;muted&quot;>${paket ? 'default 30x40' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
+    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Frame Mahar <span class=&quot;muted&quot;>${paket ? '' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
     h += `<div class=&quot;sub&quot;>Model &amp;amp; ukuran</div><div class=&quot;chips&quot;>`;
     const list = paket ? Object.keys(PAKET_MAHAR).map(id => MAHAR_BY[id]) : MAHAR;
     list.forEach(m => {
-      const ex = paket ? (PAKET_MAHAR[m.id] ? '+' + k(PAKET_MAHAR[m.id]) : 'default') : k(m.p);
+      const ex = paket ? (PAKET_MAHAR[m.id] ? '+' + k(PAKET_MAHAR[m.id]) : '') : k(m.p);
       h += chip('mahar', m.id, `${m.m} ${m.s}`, S.mahar === m.id, ex);
     });
     h += `</div>`;
@@ -6416,11 +6417,11 @@ function renderS2() {
   }
 
   if (x === 'und') {
-    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Undangan Digital <span class=&quot;muted&quot;>${paket ? 'default Emerald' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
+    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Undangan Digital <span class=&quot;muted&quot;>${paket ? '' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
     h += `<div class=&quot;sub&quot;>Tipe</div>`;
     const tipes = paket ? ['emerald', 'sapphire'] : ['amethyst', 'emerald', 'sapphire'];
     tipes.forEach(t => {
-      const u = UND[t]; const ex = paket ? (t === 'sapphire' ? '+140rb' : 'default') : k(u.p);
+      const u = UND[t]; const ex = paket ? (t === 'sapphire' ? '+140rb' : 'termasuk') : k(u.p);
       h += chipFull('und', t, u.n, u.d, S.und.tipe === t, ex);
     });
     h += `<div class=&quot;info&quot;>Semua tipe: unlimited tamu, RSVP, lagu, countdown, kotak ucapan, amplop digital, love story, autoplay video, nama link bebas.</div>`;
@@ -6434,7 +6435,7 @@ function renderS2() {
     h += `<div class=&quot;sub&quot;>Paket WCC</div>`;
     const tipes = paket ? ['intimate', 'wedding'] : ['pre', 'intimate', 'wedding'];
     tipes.forEach(t => {
-      const w = WCC[t]; const ex = paket ? (t === 'wedding' ? '+150rb' : 'default') : k(w.p);
+      const w = WCC[t]; const ex = paket ? (t === 'wedding' ? '+150rb' : 'termasuk') : k(w.p);
       h += chipFull('wcc', t, w.n, w.d, S.wcc.tipe === t, ex);
     });
     h += `<div class=&quot;info&quot;><b>Semua tipe sudah termasuk:</b> online meeting konsep, 1 crew, takeover 1 akun IG, unlimited raw HD.<br><b>Gratis:</b> transport area Tangerang. Di luar Tangerang ${paket ? 'ditanggung 50rb, lebihnya ' : ''}dibahas dengan @ay.guideyou.</div>`;
@@ -7565,7 +7566,7 @@ function renderS2() {
     STD_NAMES.map(n => [n, n, 'std']).concat([['suisho', 'Suisho', 'suisho'], ['kagayaki', 'Kagayaki', 'kagayaki']]).forEach(([v, label, key]) => {
       const x = SES[key];
       const dif = (x.p[b] - SES.std.p[b]) * (fullStd(paket) ? 0.5 : 1);
-      const ex = paket ? (dif ? '+' + k(dif) : 'default') : '';
+      const ex = paket ? (dif ? '+' + k(dif) : '') : '';
       h += chip('sesType', v, label, cur === v, ex);
     });
     h += `</div>`;
@@ -7594,11 +7595,11 @@ function renderS2() {
   }
 
   if (x === 'mahar') {
-    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Frame Mahar <span class=&quot;muted&quot;>${paket ? 'default 30x40' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
+    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Frame Mahar <span class=&quot;muted&quot;>${paket ? '' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
     h += `<div class=&quot;sub&quot;>Model &amp;amp; ukuran</div><div class=&quot;chips&quot;>`;
     const list = paket ? Object.keys(PAKET_MAHAR).map(id => MAHAR_BY[id]) : MAHAR;
     list.forEach(m => {
-      const ex = paket ? (PAKET_MAHAR[m.id] ? '+' + k(PAKET_MAHAR[m.id]) : 'default') : k(m.p);
+      const ex = paket ? (PAKET_MAHAR[m.id] ? '+' + k(PAKET_MAHAR[m.id]) : '') : k(m.p);
       h += chip('mahar', m.id, `${m.m} ${m.s}`, S.mahar === m.id, ex);
     });
     h += `</div>`;
@@ -7610,11 +7611,11 @@ function renderS2() {
   }
 
   if (x === 'und') {
-    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Undangan Digital <span class=&quot;muted&quot;>${paket ? 'default Emerald' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
+    h += `<div class=&quot;block&quot;><div class=&quot;head&quot;>Undangan Digital <span class=&quot;muted&quot;>${paket ? '' : 'satuan'}</span></div><div class=&quot;body&quot;>`;
     h += `<div class=&quot;sub&quot;>Tipe</div>`;
     const tipes = paket ? ['emerald', 'sapphire'] : ['amethyst', 'emerald', 'sapphire'];
     tipes.forEach(t => {
-      const u = UND[t]; const ex = paket ? (t === 'sapphire' ? '+140rb' : 'default') : k(u.p);
+      const u = UND[t]; const ex = paket ? (t === 'sapphire' ? '+140rb' : 'termasuk') : k(u.p);
       h += chipFull('und', t, u.n, u.d, S.und.tipe === t, ex);
     });
     h += `<div class=&quot;info&quot;>Semua tipe: unlimited tamu, RSVP, lagu, countdown, kotak ucapan, amplop digital, love story, autoplay video, nama link bebas.</div>`;
@@ -7628,7 +7629,7 @@ function renderS2() {
     h += `<div class=&quot;sub&quot;>Paket WCC</div>`;
     const tipes = paket ? ['intimate', 'wedding'] : ['pre', 'intimate', 'wedding'];
     tipes.forEach(t => {
-      const w = WCC[t]; const ex = paket ? (t === 'wedding' ? '+150rb' : 'default') : k(w.p);
+      const w = WCC[t]; const ex = paket ? (t === 'wedding' ? '+150rb' : 'termasuk') : k(w.p);
       h += chipFull('wcc', t, w.n, w.d, S.wcc.tipe === t, ex);
     });
     h += `<div class=&quot;info&quot;><b>Semua tipe sudah termasuk:</b> online meeting konsep, 1 crew, takeover 1 akun IG, unlimited raw HD.<br><b>Gratis:</b> transport area Tangerang. Di luar Tangerang ${paket ? 'ditanggung 50rb, lebihnya ' : ''}dibahas dengan @ay.guideyou.</div>`;
