@@ -750,6 +750,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
   <tr><td><b>Tamu & ucapan</b></td><td>Undangan, kode tamu (untuk link <code>?tamu=</code>), nama, grup, nomor WA, RSVP, ucapan (bisa disembunyikan/dihapus client)</td><td>Client Page, undangan</td></tr>
   <tr><td><b>Riwayat</b></td><td>Siapa mengubah apa dan kapan, di pesanan, pembayaran, dan barang. Client melihat versi ringkas di Client Page</td><td>Client Page, admin</td></tr>
   <tr><td><b>Akun admin</b></td><td>Nama, email, peran (Owner atau Admin)</td><td>Admin</td></tr>
+  <tr><td><b>Notifikasi</b></td><td>Penerima (satu client atau satu admin), pesanan, judul, isi, tautan, waktu, kapan dibaca</td><td>Client Page, admin</td></tr>
   <tr><td><b>Konten web</b></td><td>Isi landing page, FAQ, S&amp;K, template pesan WA</td><td>Landing Page, admin</td></tr>
 </table>
 <div class="note"><b>Aturan umum.</b> Harga di item pesanan dan pembayaran disimpan sebagai angka saat pesan, bukan diambil ulang dari katalog. Jadi kalau harga katalog berubah, pesanan lama tidak ikut berubah. Data yang dihapus admin hanya ditandai terhapus, tidak benar-benar hilang, supaya riwayat dan laporan tetap utuh.</div>
@@ -821,6 +822,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris setiap ada perubahan di web yang menyentuh isi PRD, sekaligus menyebut bagian PRD yang sudah disesuaikan. Halaman ini hanya catatan. Pertanyaan tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
 <table>
   <tr><th>Tanggal</th><th>Bagian web</th><th>Perubahan di web</th><th>Yang disesuaikan di PRD</th><th>Status</th></tr>
+  <tr><td>27 Des 2026</td><td>Client Page dan Admin Page, bilah atas</td><td><b>Notifikasi di dalam web.</b> Ikon lonceng dengan jumlah belum dibaca di client dan admin. Aksi admin memberi tahu client pemilik pesanan (status, pembayaran, tagihan, produksi, cek barang, undangan, catatan untuk client). Aksi client memberi tahu semua admin aktif (pesanan baru, bukti transfer, data form, persetujuan desain, konfirmasi barang, undangan). Client mendapat pop-up sekali per notifikasi saat membuka dashboard. Tombol "Panduan" di HP client tinggal ikon. Tidak memicu notifikasi: catatan internal admin, draf form yang belum dikirim, client mengubah daftar tamu, RSVP dan ucapan tamu, proses otomatis. Belum mengirim WA atau notifikasi ke HP, dan aksi sebelum tayang tidak dibuatkan notifikasi. Database bertambah satu tabel, data lama tidak berubah. Permintaan Bar.</td><td><a href="#st-customer">9.1</a> dan <a href="#st-admin">8.1</a>: baris Notifikasi. <a href="#data">2.2</a>: data Notifikasi. <a href="#wf-client">Wireframe Client Page</a> (HP dan laptop) dan <a href="#wf-admin">Wireframe Admin</a> (Beranda laptop): ikon lonceng. <a href="#next">3.4</a>: catatan di baris notifikasi HP admin.</td><td>Selesai dikerjakan, <b>belum tayang</b></td></tr>
   <tr><td>27 Des 2026</td><td>Halaman Pemesanan (<code>/pesan</code>), kartu Frame Mahar</td><td>Keterangan replika di bawah pilihan model sekarang berbunyi "Sudah termasuk replika rupiah kertas maks. 10 lembar, kardus &amp; bubblewrap." (sebelumnya "Termasuk ..."). Permintaan Bar saat uji manual di production.</td><td><a href="#wf-pemesanan">Wireframe Pemesanan</a>: teks yang sama di desktop dan HP.</td><td>Tayang 27 Des 2026 (commit <code>b82fe49</code>)</td></tr>
   <tr><td>27 Des 2026</td><td>Halaman Pemesanan (<code>/pesan</code>), langkah atur pesanan</td><td>Teks "default" dihapus dari pilihan Tipe box, pilihan dan judul kartu Frame Mahar, serta judul kartu Undangan Digital. Pilihan bawaan paket tampil tanpa tambahan harga (Undangan tetap "termasuk"), yang menambah biaya tetap menulis tambahannya. Harga tidak berubah. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-pemesanan">Wireframe Pemesanan</a> (HP dan laptop): label "default" dihapus. Pilihan bawaan di kartu Undangan Digital dan WCC ditulis "termasuk", sama seperti di web.</td><td>Tayang 27 Des 2026 (commit <code>193952f</code>)</td></tr>
   <tr><td>27 Des 2026</td><td>Halaman masuk client (<code>/client/masuk</code>)</td><td>"Lupa password?" dipindah ke baris sendiri di bawah "Belum punya akun? Daftar", di HP dan laptop. Sebelumnya sebaris. Jarak kedua tautan dirapatkan. Fungsinya tidak berubah: tetap membuka WhatsApp admin. Permintaan Bar saat uji manual di production.</td><td><a href="#wf-masuk">Wireframe Masuk dengan Google</a> (HP dan laptop) beserta baris "1 · Halaman masuk" di tabel layarnya, dan layar masuk di <a href="#wf-client">Wireframe Client Page</a></td><td>Tayang 27 Des 2026 (commit <code>8443cc0</code>)</td></tr>
@@ -842,7 +844,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <p><b>Dibereskan sebelum promosi besar</b></p>
 <table>
   <tr><th>Yang kurang</th><th>Kenapa penting</th><th>Detail</th></tr>
-  <tr><td><b>Notifikasi ke HP admin saat ada pesanan atau bukti transfer masuk</b></td><td>Sekarang admin harus membuka Admin Page sendiri, padahal konfirmasi dijanjikan maks. 1x24 jam. Usulan: Telegram atau email, tanpa biaya</td><td><a href="#transfer">1.4</a></td></tr>
+  <tr><td><b>Notifikasi ke HP admin saat ada pesanan atau bukti transfer masuk</b></td><td>Sekarang admin harus membuka Admin Page sendiri, padahal konfirmasi dijanjikan maks. 1x24 jam. Usulan: Telegram atau email, tanpa biaya. Lonceng di dalam Admin Page sudah dibuat (belum tayang), tapi tidak mengirim apa pun ke HP</td><td><a href="#transfer">1.4</a></td></tr>
   <tr><td><b>Cara menagih ganti rugi box rusak atau hilang</b></td><td>Nominalnya sudah diputuskan (27 Des 2026): tidak ada tarif tetap, mengikuti barang yang rusak atau hilang, sama seperti S&amp;K. Yang belum ada: cara menagihnya, karena client sudah lunas dan tidak ada deposit</td><td><a href="#snk-ses">1.6</a></td></tr>
   <tr><td><b>Aturan kalau kendala dari pihak Momento</b></td><td>Misalnya tim berhalangan atau bencana. Untuk seserahan dan mahar belum ditetapkan</td><td><a href="#snk">1.6</a></td></tr>
   <tr><td><b>Isi S&amp;K WCC &amp; MC</b></td><td>Mengikuti aturan @ay.guideyou, tapi teksnya belum ada di PRD. Padahal client membayar ke Momento</td><td><a href="#snk">1.6</a></td></tr>
@@ -8062,6 +8064,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>Pembayaran</td><td>DP, pelunasan, ongkir, tagihan</td><td>Ya</td><td>Lihat status dan <b>konfirmasi bayar</b> (cek mutasi Jago lewat HP)</td></tr>
   <tr><td>Laporan keuangan</td><td>Pemasukan per bulan dan per produk</td><td>Ya</td><td>Tidak</td></tr>
   <tr><td>Undangan web lama</td><td>Daftar undangan client dari web lama yang tidak dihidupkan (disimpan, soft delete). Admin bisa mengaktifkan lagi kalau client meminta</td><td>Ya</td><td>Tidak</td></tr>
+  <tr><td>Notifikasi</td><td>Lonceng di bilah atas: pesanan baru, bukti transfer masuk, data form dari client, persetujuan desain, konfirmasi barang, undangan diterbitkan atau diubah. Semua admin aktif menerima, status sudah dibaca per akun. Hanya di dalam web. <span class="muted">Belum tayang.</span></td><td>Ya</td><td>Ya</td></tr>
   <tr><td>Pesanan manual</td><td>Input pesanan dari WA/offline</td><td>Ya</td><td>Tidak, formnya panjang</td></tr>
   <tr><td>Daftar tamu admin</td><td>Lihat dan bantu isi daftar tamu client</td><td>Ya</td><td>Tidak, tabelnya lebar</td></tr>
   <tr><td>Akun client</td><td>Akses masuk Client Page per client: tambah, edit, hapus/nonaktifkan, atur ulang password</td><td>Ya</td><td>Tidak</td></tr>
@@ -8254,7 +8257,7 @@ html body footer{font-size:14px;line-height:1.6}
   <div class=&quot;desk&quot;><div class=&quot;app&quot;>
     <div class=&quot;side&quot; data-on=&quot;beranda&quot;></div>
     <div class=&quot;main&quot;>
-      <div class=&quot;ph&quot;><div><h2>Selamat sore, Vira</h2><div class=&quot;s&quot;>Senin, 5 Apr 2027 · 7 hal perlu ditindaklanjuti</div></div><div class=&quot;r&quot;><a class=&quot;btn&quot; data-go=&quot;manual&quot;>+ Pesanan manual</a></div></div>
+      <div class=&quot;ph&quot;><div><h2>Selamat sore, Vira</h2><div class=&quot;s&quot;>Senin, 5 Apr 2027 · 7 hal perlu ditindaklanjuti</div></div><div class=&quot;r&quot; style=&quot;display:flex;align-items:center;gap:12px&quot;><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div><a class=&quot;btn&quot; data-go=&quot;manual&quot;>+ Pesanan manual</a></div></div>
       <div class=&quot;grid g4&quot; style=&quot;margin-bottom:14px&quot;>
         <div class=&quot;stat&quot;><div class=&quot;k&quot;>Pesanan aktif</div><div class=&quot;v&quot;>[angka]</div><div class=&quot;d&quot;>DP masuk, acara belum lewat</div></div>
         <div class=&quot;stat&quot;><div class=&quot;k&quot;>DP masuk bulan ini</div><div class=&quot;v&quot;>Rp[angka]</div><div class=&quot;d&quot;>hanya bagian Momento</div></div>
@@ -9535,6 +9538,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>Daftar Tamu</td><td>Hanya kalau ada undangan: tambah tamu, kirim WA, dibuka dan RSVP, ucapan tamu.</td><td>Kosong, ajakan pesan undangan.</td></tr>
   <tr><td>Invoice</td><td>Total, sudah dibayar, sisa, batas pelunasan, riwayat pembayaran, unduh PDF.</td><td>Kosong.</td></tr>
   <tr><td>History Pesanan</td><td>Revisi, perubahan, dan request client (dari WA, telepon, atau datang langsung) yang dicatat admin, plus catatan otomatis (status, pembayaran, form dikirim).</td><td>Kosong.</td></tr>
+  <tr><td>Notifikasi</td><td>Lonceng di semua halaman dashboard. Setiap aksi admin pada pesanan memberi tahu client, dengan tautan ke halaman terkait. Saat dashboard dibuka, tiap notifikasi yang belum dibaca muncul sebagai pop-up <b>sekali saja</b>: setelah ditutup, atau daftarnya sudah dibuka lewat lonceng, tidak muncul lagi. Catatan internal admin tidak pernah dikirim. <span class="muted">Belum tayang.</span></td><td>Lonceng tetap ada, daftarnya kosong.</td></tr>
 </table>
 <div class="note">Tombol Pesan dari Client Page membuka halaman Pemesanan. Pesanan tambahan tampil sebagai invoice terpisah di akun yang sama.</div>
 
@@ -9837,7 +9841,7 @@ html body footer{font-size:14px;line-height:1.6}
   <div class=&quot;flabel&quot;><span>2</span>Daftar pesanan (nomor WA sama)</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div class=&quot;r&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div><div class=&quot;r&quot; style=&quot;margin-left:0;display:flex;align-items:center&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
     <div class=&quot;scroll&quot;>
       <h2 style=&quot;font-size:22px&quot;>Halo, Nadia</h2>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan dengan nomor WhatsApp ini.</p>
@@ -9870,7 +9874,7 @@ html body footer{font-size:14px;line-height:1.6}
   <div class=&quot;flabel&quot;><span>3</span>Beranda pesanan: status tiap produk</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;back&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M15 5l-7 7 7 7&quot;/></svg></div><div><div class=&quot;t&quot;>MMT-0123</div><div class=&quot;s&quot;>Paket Diamond</div></div></div>
+    <div class=&quot;nav&quot;><div class=&quot;back&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M15 5l-7 7 7 7&quot;/></svg></div><div><div class=&quot;t&quot;>MMT-0123</div><div class=&quot;s&quot;>Paket Diamond</div></div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div></div>
     <div class=&quot;scroll&quot;>
       <div class=&quot;hero&quot;><div class=&quot;n&quot;>Nadia &amp;amp; Raka</div><div class=&quot;d&quot;>Sabtu, 19 Juni 2027 · Jakarta Selatan</div><span class=&quot;cd&quot;>9 hari lagi</span></div>
       <h3>Perlu tindakanmu</h3>
@@ -10657,7 +10661,7 @@ p.lead{font-size:16px}
   <div class=&quot;flabel&quot;><span>2</span>Daftar pesanan (nomor WA sama)</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div class=&quot;r&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
+    <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div><div class=&quot;r&quot; style=&quot;margin-left:0;display:flex;align-items:center&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
     <div class=&quot;scroll&quot;>
       <h2 style=&quot;font-size:22px&quot;>Halo, Nadia</h2>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan dengan nomor WhatsApp ini.</p>
@@ -10690,7 +10694,7 @@ p.lead{font-size:16px}
   <div class=&quot;flabel&quot;><span>3</span>Beranda pesanan: status tiap produk</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
-    <div class=&quot;nav&quot;><div class=&quot;back&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M15 5l-7 7 7 7&quot;/></svg></div><div><div class=&quot;t&quot;>MMT-0123</div><div class=&quot;s&quot;>Paket Diamond</div></div></div>
+    <div class=&quot;nav&quot;><div class=&quot;back&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M15 5l-7 7 7 7&quot;/></svg></div><div><div class=&quot;t&quot;>MMT-0123</div><div class=&quot;s&quot;>Paket Diamond</div></div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div></div>
     <div class=&quot;scroll&quot;>
       <div class=&quot;hero&quot;><div class=&quot;n&quot;>Nadia &amp;amp; Raka</div><div class=&quot;d&quot;>Sabtu, 19 Juni 2027 · Jakarta Selatan</div><span class=&quot;cd&quot;>9 hari lagi</span></div>
       <h3>Perlu tindakanmu</h3>
