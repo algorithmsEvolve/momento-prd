@@ -588,5 +588,45 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 $$('.muncul').forEach(e => io.observe(e));
 
 </script>
+<style id="desktop">
+/* desktop: isi selebar layar (HP dan tablet tidak berubah) */
+@media(min-width:1000px){
+  #sampul .dalam{grid-template-columns:minmax(0,520px) auto;column-gap:8vw}
+  #sampul h1{font-size:clamp(52px,min(5.4vw,11svh),96px)}
+  .surat-wadah{width:min(46vw,94svh,720px)}
+  .ruang{max-width:none;padding:104px max(56px,6vw)}
+  h2{font-size:clamp(52px,5vw,78px);margin-bottom:28px}
+  .pengantar{font-size:18px}
+  #pembuka{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:6vw;align-content:center;align-items:center;min-height:100svh}
+  #pembuka>.foto{grid-column:1;grid-row:1/span 3;width:min(100%,500px);justify-self:end;margin:0}
+  #pembuka>:not(.foto){grid-column:2;width:100%;max-width:700px;margin-left:0}
+  #pembuka .lembar{padding:48px 44px;font-size:18px}
+  #pembuka .blok-hitung{margin-top:40px}
+  #pembuka .hitung{max-width:700px;gap:18px}
+  #pembuka .hitung b{font-size:48px}
+  .pasangan{max-width:1280px;gap:56px}
+  .orang{padding:56px 40px 44px}
+  .orang .foto{width:min(100%,430px)}
+  .orang h3{font-size:64px}
+  .orang b{font-size:20px}
+  #mempelai .lembar{max-width:820px}
+  #acara .telegram{max-width:1200px;padding:48px 56px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  #acara .telegram>*{grid-column:1/-1}
+  #acara .telegram>.strip{grid-column:auto;align-content:flex-start}
+  #acara .telegram h3{font-size:72px}
+  #acara .strip span{font-size:19px}
+  .galeri{max-width:1280px;gap:40px}
+  .galeri button{aspect-ratio:5/4}
+  .film{max-width:1280px}
+  .cerita{grid-template-columns:repeat(3,1fr);max-width:1400px;gap:40px}
+  .cerita li{padding:44px 36px;font-size:18px}
+  .cerita h3{font-size:30px}
+  .dua{max-width:1280px}
+  .dua>*{padding:44px}
+  .meja{max-width:1280px;gap:36px}
+  body:not(.tanpa-addon) .barang{grid-template-columns:repeat(6,1fr)}
+  #penutup .lembar{max-width:820px;padding:56px;font-size:18px}
+}
+</style>
 </body>
 </html>

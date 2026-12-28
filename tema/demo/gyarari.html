@@ -690,5 +690,51 @@ $("#rMasuk").onclick = () => masuk($(".peta a[aria-current]").getAttribute("href
 $$(".lain a").forEach(a => a.onclick = e => { e.preventDefault(); masuk(a.getAttribute("href")); });
 addEventListener("keydown", e => { if (e.key === "Escape") tutupDenah(); });
 </script>
+<style id="desktop">
+/* desktop: isi selebar layar (HP dan tablet tidak berubah) */
+@media(min-width:1000px){
+  .ruang{padding:100px max(56px,6vw) 108px}
+  .wadah{max-width:1400px}
+  .ruang h2{font-size:clamp(64px,6vw,96px)}
+  .nomor{font-size:14px}
+  .pengantar{font-size:18px}
+  #pembuka{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:6vw;align-content:center;align-items:center;min-height:100svh;padding-bottom:0}
+  #pembuka>.bingkai{grid-column:1;grid-row:1/span 5;width:min(100%,520px);justify-self:end;margin:0}
+  #pembuka>:not(.bingkai){grid-column:2;justify-self:stretch}
+  #pembuka .kata{font-size:clamp(46px,4.2vw,68px);margin:0 0 32px}
+  #pembuka .suara{justify-self:center;width:100%;max-width:600px}
+  #pembuka .blok-hitung{grid-column:1/-1;margin:80px calc(-1 * max(56px,6vw)) 0}
+  #pembuka .hitung{gap:28px}
+  #pembuka .hitung div{width:170px}
+  #pembuka .hitung b{font-size:68px}
+  #mempelai .wadah{max-width:1400px;padding:80px max(56px,6vw) 64px}
+  #mempelai .nomor{font-size:14px;text-align:center}
+  #mempelai h2{font-size:clamp(64px,6vw,96px);text-align:center;margin-bottom:44px}
+  .pasangan{gap:5vw}
+  .orang{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;gap:24px;align-items:end}
+  .orang .isi-bingkai{aspect-ratio:.6!important}
+  .orang .label{padding:22px 22px 26px;font-size:16px}
+  .orang h3{font-size:56px}
+  .orang .label b{font-size:17px}
+  .orang .titik{font-size:14px}
+  .catatan{font-size:22px}
+  .dua{max-width:1280px;gap:48px}
+  .karya{padding:56px 32px}
+  .karya h3{font-size:48px}
+  .karya .jam{font-size:88px}
+  .lokasi{max-width:1280px;margin-top:56px}
+  .lokasi h3{font-size:46px}
+  .film{max-width:1280px}
+  .cerita{max-width:1400px;gap:36px}
+  .cerita li{padding:48px 40px}
+  .cerita b{font-size:76px}
+  .cerita h3{font-size:34px}
+  .cerita p{font-size:18px}
+  .buku,.meja{max-width:1280px;gap:48px}
+  .kertas,.kotak{padding:40px}
+  #penutup .bingkai{width:min(40%,420px)}
+  #penutup .nama{font-size:72px}
+}
+</style>
 </body>
 </html>
