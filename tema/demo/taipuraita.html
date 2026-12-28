@@ -179,6 +179,7 @@ footer a{line-height:1.4}
 body.tanpa-addon .meja{grid-template-columns:1fr;max-width:520px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.muncul{opacity:1;transform:none}}
+.galeri button:nth-child(n+5){display:none}.galeri button>span{position:relative}.galeri button>span img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}@media (min-width:700px){.galeri{grid-template-columns:repeat(4,1fr)}}
 </style>
 <style>footer{display:flex;flex-direction:column;align-items:center;gap:10px}footer p.alamat-web{margin:0;font-size:13px;line-height:1.4;text-align:center;text-decoration:none}</style>
 </head>
@@ -498,11 +499,29 @@ tik(); setInterval(tik, 1000);
 
 /* galeri & video */
 $$('.galeri button').forEach(b => b.onclick = () => {
-  const i = b.querySelector('img'), g = $('#besar img');
+  const i = b.isi || b.querySelector('img'), g = $('#besar img');
   g.src = i.src; g.alt = i.alt; $('#besar').classList.add('buka'); $('#besar button').focus();
 });
 $('#besar').onclick = () => $('#besar').classList.remove('buka');
 addEventListener('keydown', e => { if (e.key === 'Escape') $('#besar').classList.remove('buka'); });
+// 4 bingkai, 10 foto: tiap 5 detik berganti berurutan dari kiri atas, foto baru terdorong naik seperti kertas di mesin ketik
+const tombolGaleri = $$('.galeri button'), bingkai = tombolGaleri.slice(0, 4), semuaFoto = tombolGaleri.map(b => b.querySelector('img').cloneNode());
+let giliran = 0, galeriTampak = false;
+function geserGaleri() {
+  giliran++;
+  bingkai.forEach((b, n) => setTimeout(() => {
+    const kotak = b.firstElementChild, lama = b.isi || kotak.querySelector('img'), baru = semuaFoto[(giliran + n) % semuaFoto.length].cloneNode();
+    b.isi = baru;
+    kotak.append(baru);
+    const atur = {duration: 700, easing: 'steps(10, end)', fill: 'both'};
+    lama.animate({transform: ['translateY(0)', 'translateY(-100%)']}, atur);
+    baru.animate({transform: ['translateY(100%)', 'translateY(0)']}, atur).onfinish = () => lama.remove();
+  }, n * 2300 / 3));
+}
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  new IntersectionObserver(([e]) => galeriTampak = e.isIntersecting).observe($('.galeri'));
+  setInterval(() => { if (galeriTampak && !document.hidden) geserGaleri(); }, 5000);
+}
 const v = $('#vGaleri'); let musikTadi = false;
 $('#putarVideo').onclick = () => v.play();
 v.onclick = () => v.paused ? v.play() : v.pause();

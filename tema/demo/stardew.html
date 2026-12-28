@@ -48,7 +48,7 @@ html,body{margin:0;height:100%;background:#1d3a22;overflow:hidden;font-family:'N
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .gal canvas,.pc{border:3px solid #8a4a1c;background:#bfe6a0}
 .gal canvas{width:100%}
-.gal figure{margin:0;text-align:center;font-size:15px}
+.gal figure{margin:0;text-align:center;font-size:15px}@media (min-width:700px){.gal{grid-template-columns:repeat(3,1fr)}}
 .wish{border-left:4px solid #f0b94a;padding:2px 8px;margin:8px 0;background:#fff6dc}
 .wish b{color:#b53a2c}.wish small{color:#8a4a1c;font-size:14px}
 .rt{text-align:right}
@@ -646,6 +646,17 @@ const VIEWS={
       q.fillStyle=sky[i%5][0];q.fillRect(0,0,64,48);q.fillStyle=sky[i%5][1];q.beginPath();q.ellipse(32,50,52,19,0,0,7);q.fill();ell(q,14+i*4,10,7,2,'#fff');ell(q,16+i*4,8,4,3,'#fff');
       q.drawImage(halus(chr(LB,'down',0)),14,15,22,30);q.drawImage(halus(chr(LG,'down',0)),31,15,22,30);
       f.appendChild(k);const p=document.createElement('div');p.textContent=c;f.appendChild(p);gl.appendChild(f)});
+    /* 6 bingkai, 10 foto: tiap 5 detik berganti, digambar ulang baris demi baris ala piksel */
+    const semua=[...gl.children],petak=semua.slice(0,6),isi=semua.map(f=>{const k=document.createElement('canvas');k.width=384;k.height=288;k.getContext('2d').drawImage(f.firstChild,0,0);return k});
+    semua.slice(6).forEach(f=>f.remove());
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    let giliran=0;const jam=setInterval(()=>{
+      if(!modalOpen||!gl.isConnected){clearInterval(jam);return}
+      giliran++;
+      petak.forEach((f,n)=>setTimeout(()=>{const j=(giliran+n)%10,q=f.firstChild.getContext('2d');let y=0;q.setTransform(1,0,0,1,0,0);
+        const sapu=setInterval(()=>{q.drawImage(isi[j],0,y,384,36,0,y,384,36);y+=36;if(y>=288)clearInterval(sapu)},60);
+        f.lastChild.textContent=cap[j]},n*460));
+    },5000);
   }}),
   love:()=>({t:'Cerita Kami',h:DATA.loveStory.map(p=>`<p style="margin:8px 0">${esc(p)}</p>`).join('')}),
   ucapan:()=>{
