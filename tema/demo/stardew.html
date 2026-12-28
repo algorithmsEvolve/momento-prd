@@ -137,7 +137,9 @@ const DATA={
     {n:'Oma Tini',rel:'Nenek Rani',t:'Oma doakan kalian rukun sampai jadi kakek dan nenek ya, Nak.'},
     {n:'Budi',rel:'Sahabat Dimas',t:'Akhirnya hari ini datang juga! Barakallah, Bro. Jangan lupa traktir bakso.'},
     {n:'Kak Dito',rel:'Kakak Dimas',t:'Adikku sudah dewasa. Jagain Rani ya, kalau nakal lapor ke Kakak.'},
-    {n:'Pak Rahmat',rel:'Rekan kerja Dimas',t:'Selamat, Dimas. Kerja tetap semangat, rumah tangga lebih semangat.'}
+    {n:'Pak Rahmat',rel:'Rekan kerja Dimas',t:'Selamat, Dimas. Kerja tetap semangat, rumah tangga lebih semangat.'},
+    {n:'Bu Lestari',rel:'Tetangga Rani',t:'Selamat, Nak. Semoga rumahnya selalu hangat dan penuh rezeki.'},
+    {n:'Fira',rel:'Teman kantor Rani',t:'Akhirnya sah juga! Semoga kompak terus, ya.'}
   ],
   ucapan:[],
   quotesPenutup:'Terima kasih sudah berkunjung ke desa kecil kami. Kehadiran dan doa restumu adalah hadiah terbaik.',
@@ -638,10 +640,10 @@ const VIEWS={
     init:()=>{const a=portrait(LB),b=portrait(LG);a.style.width=b.style.width='96px';$('cp').append(a,b)}}),
   acara:acaraView,
   galeri:()=>({t:'Galeri',h:'<p style="margin-top:0">Foto contoh (di undangan asli diganti foto mempelai, maks. 10 foto untuk tipe Amethyst, 15 untuk Emerald, 25 untuk Sapphire).</p><div class="gal" id="gal"></div>',init:()=>{
-    const cap=['Pertemuan pertama','Jalan sore','Lamaran','Foto keluarga','Menuju hari H'];
+    const cap=['Pertemuan pertama','Jalan sore','Lamaran','Foto keluarga','Menuju hari H','Kencan pertama','Liburan','Kenalan keluarga','Cincin','Undangan disebar'];
     const gl=$('gal'),sky=[['#8ed1f0','#7ccf5a'],['#f6c58a','#5aa83c'],['#cdb4f0','#7ccf5a'],['#a6e0c0','#6cbf4a'],['#f2a9c2','#7ccf5a']];
     cap.forEach((c,i)=>{const f=document.createElement('figure'),k=document.createElement('canvas');k.width=384;k.height=288;const q=k.getContext('2d');q.scale(6,6);
-      q.fillStyle=sky[i][0];q.fillRect(0,0,64,48);q.fillStyle=sky[i][1];q.beginPath();q.ellipse(32,50,52,19,0,0,7);q.fill();ell(q,14+i*4,10,7,2,'#fff');ell(q,16+i*4,8,4,3,'#fff');
+      q.fillStyle=sky[i%5][0];q.fillRect(0,0,64,48);q.fillStyle=sky[i%5][1];q.beginPath();q.ellipse(32,50,52,19,0,0,7);q.fill();ell(q,14+i*4,10,7,2,'#fff');ell(q,16+i*4,8,4,3,'#fff');
       q.drawImage(halus(chr(LB,'down',0)),14,15,22,30);q.drawImage(halus(chr(LG,'down',0)),31,15,22,30);
       f.appendChild(k);const p=document.createElement('div');p.textContent=c;f.appendChild(p);gl.appendChild(f)});
   }}),
@@ -660,9 +662,12 @@ const VIEWS={
     mb.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{const v=b.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).catch(()=>{const t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}).finally(()=>{b.textContent='Tersalin';setTimeout(()=>b.textContent='Salin nomor',1500)})});
   }}),
 };
+/* Google Calendar: mulai dari tanggalHariH, selesai 6 jam kemudian */
+function linkKalender(){const f=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,''),a=DATA.tanggalHariH,A=DATA.acara[0];
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Pernikahan '+DATA.mempelai.map(m=>m.panggilan).join(' & '))+'&dates='+f(a)+'/'+f(new Date(+a+6*36e5))+'&location='+encodeURIComponent(A.gedung+', '+A.alamat)}
 function acaraView(){const A=DATA.acara,k=a=>a.gedung+'|'+a.alamat+'|'+a.maps,satu=A.every(a=>k(a)===k(A[0]));
   const lok=a=>`<h3>Lokasi</h3><p style="margin:0"><b>${esc(a.gedung)}</b><br>${esc(a.alamat)}</p><a href="${esc(a.maps)}" target="_blank" rel="noopener"><button class="btn sm">Buka Google Maps</button></a>`;
-  return{t:A.map(a=>a.nama).join(' & '),h:A.map(a=>`<div class="card" style="margin-bottom:10px"><div class="big">${esc(a.nama)}</div><p style="text-align:center;margin:0">${esc(a.tanggal)}<br>${esc(a.jam)}</p></div>${satu?'':lok(a)}`).join('')+(satu?lok(A[0]):'')}}
+  return{t:A.map(a=>a.nama).join(' & '),h:A.map(a=>`<div class="card" style="margin-bottom:10px"><div class="big">${esc(a.nama)}</div><p style="text-align:center;margin:0">${esc(a.tanggal)}<br>${esc(a.jam)}</p></div>${satu?'':lok(a)}`).join('')+(satu?lok(A[0]):'')+'<a href="'+esc(linkKalender())+'" target="_blank" rel="noopener"><button class="btn sm">Simpan tanggal</button></a>'}}
 
 /* ============ MUSIK ============ */
 /* Melodi domain publik, dimainkan langsung oleh browser: piano, senar lembut, gema aula. Satuan waktu = ketukan (1/4) */
