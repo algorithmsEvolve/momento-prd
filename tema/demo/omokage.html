@@ -394,12 +394,13 @@ $$('[data-pasangan]').forEach(e => e.textContent = PASANGAN);
 $('#hp').addEventListener('scroll', e => { if (e.target.id === 'hp') e.target.scrollTop = e.target.scrollLeft = 0; });
 const NS = 'http://www.w3.org/2000/svg';
 const URUT = ['galeri','mempelai','tanggal','rsvp','cerita','kopi','ucapan','hadiah','lokasi'];
-// [x, y, skala] di meja lebar 1280x800
-const LEBAR = {galeri:[215,270,1.15], mempelai:[465,262,1.3], tanggal:[672,262,1.3], rsvp:[905,268,1.25], kopi:[1125,262,1.35],
-  cerita:[290,512,1.28], ucapan:[525,515,1.18], hadiah:[770,515,1.45], lokasi:[1010,512,1.35]};
-// HP: disebar santai seperti di meja beneran, [x, posisi tinggi 0..1, skala, miring]
-const HP = {galeri:[112,.09,.64,-4], kopi:[322,.04,.92,0], mempelai:[270,.25,.9,9], tanggal:[86,.36,.9,-7], rsvp:[270,.47,.72,6],
-  cerita:[118,.61,.74,-5], hadiah:[298,.70,.95,5], ucapan:[70,.86,.8,-7], lokasi:[200,.87,.88,7]};
+// susunan rapi pilihan Vira (28 Des 2026). Posisi ditulis menurut titik tengah label tiap benda.
+// meja lebar 1280x800: [x, y label, skala]
+const LEBAR = {galeri:[339,372,1.15], mempelai:[685,280,1.3], tanggal:[1137,619,1.3], rsvp:[609,508,1.25], kopi:[1060,247,1.35],
+  cerita:[143,564,1.28], ucapan:[396,644,1.18], hadiah:[914,411,1.45], lokasi:[830,604,1.35]};
+// HP: [x, y label 0..1 dari ruang meja, skala, miring]
+const HP = {galeri:[225,.433,.64,-4], kopi:[327,.175,.92,0], mempelai:[188,.682,.9,9], tanggal:[62,.599,.9,-7], rsvp:[77,.243,.72,6],
+  cerita:[323,.644,.74,-5], hadiah:[310,.927,.95,5], ucapan:[79,.958,.8,-7], lokasi:[197,.966,.88,7]};
 function atur() {
   const lebar = innerWidth >= 600 && innerWidth > innerHeight * 1.15;
   document.body.classList.toggle('lebar', lebar);
@@ -426,15 +427,15 @@ function atur() {
   const atas = 118, bawah = H - 130;
   for (const id of URUT) {
     const b = $(`.benda[data-buka=${id}]`), seni = b.querySelector('.seni'), bb = seni.querySelector('.angkat').getBBox();
-    let x, y, k, miring = 0;
-    if (lebar) [x, y, k] = LEBAR[id];
+    let x, yLabel, k, miring = 0;
+    if (lebar) [x, yLabel, k] = LEBAR[id];
     else {
       const [hx, tinggi, s, putar] = HP[id]; k = s * Math.min(1, (bawah - atas - 150) / 370);
-      x = hx; y = atas + (bawah - atas) * tinggi; miring = putar;
+      x = hx; yLabel = atas + (bawah - atas) * tinggi; miring = putar;
     }
+    const jarak = id === 'galeri' ? 1 : 8, ly = yLabel - 12 * (lebar ? 1.3 : 1), y = ly - jarak - bb.height * k / 2;
     seni.setAttribute('transform', `translate(${x} ${y}) rotate(${miring}) scale(${k}) translate(${-(bb.x + bb.width / 2)} ${-(bb.y + bb.height / 2)})`);
     const lb = b.querySelector('.label'), t = lb.querySelector('text'), r = lb.querySelector('rect'), w = t.getComputedTextLength() + 24;
-    const ly = y + bb.height * k / 2 + (id === 'galeri' ? 1 : 8);
     lb.setAttribute('transform', `translate(${x} ${ly}) scale(${lebar ? 1.3 : 1})`);
     r.setAttribute('x', -w / 2); r.setAttribute('width', w);
   }
