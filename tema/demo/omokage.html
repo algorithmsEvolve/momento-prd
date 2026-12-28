@@ -565,22 +565,32 @@ async function bukaKotak() {
     z = {x: (hp.width - w) / 2, y: hp.height * .36, w, h: t};
     if (z.y + z.h > hp.height - 74) z.y = hp.height - 74 - z.h;
   }
+  // kopi tidak ikut masuk kotak: ia bergeser dari tempatnya di sampul (kanan atas)
+  const kopiSampul = $('#sCover [data-lebar^="336 86"]'), ks = kopiSampul.getBoundingClientRect();
+  kopiSampul.style.visibility = 'hidden';
   meja.classList.add('diKotak', 'aktif');
   $('#sCover').classList.add('keluar'); $('#sCover').classList.remove('aktif');
   // benda ditaruh di dalam kotak, bertumpuk tiga baris
-  const putar = [-9, 7, -4, 11, -7, 5, -11, 8, -5], urutIsi = ['galeri','kopi','cerita','rsvp','mempelai','tanggal','ucapan','hadiah','lokasi'];
-  const isi = URUT.map(id => {
+  const putar = [-9, 7, -4, 11, -7, 5, -11, 8, -5], urutIsi = ['galeri','cerita','rsvp','mempelai','tanggal','ucapan','hadiah','lokasi'];
+  const isi = URUT.filter(id => id !== 'kopi').map(id => {
     const el = $(`.benda[data-buka=${id}]`), art = el.querySelector('.seni');
     el.style.transform = '';
     const r = art.querySelector('.angkat').getBoundingClientRect(), m = el.getScreenCTM();
     const i = urutIsi.indexOf(id), kol = i % 3, br = Math.floor(i / 3);
-    const tx = hp.x + z.x + z.w * (.2 + .3 * kol), ty = hp.y + z.y + z.h * (.2 + .3 * br);
+    const tx = hp.x + z.x + z.w * (.2 + .3 * kol + (br === 2 ? .15 : 0)), ty = hp.y + z.y + z.h * (.2 + .3 * br);
     const s = Math.min(z.w * .32 / r.width, z.h * .31 / r.height, 1.15);
     const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
     return {el, m, cx, cy, tx, ty, s, p: putar[i], awal: pindahMatriks(el, m, cx, cy, tx, ty, s, putar[i])};
   });
   isi.forEach(o => o.el.style.transform = o.awal);
   const px = v => v + 'px', ke = r => ({left: px(r.x), top: px(r.y), width: px(r.w), height: px(r.h)});
+  const kopi = $('.benda[data-buka=kopi]'), kr = kopi.querySelector('.angkat').getBoundingClientRect(), km = kopi.getScreenCTM();
+  const kx = kr.x + kr.width / 2, ky = kr.y + kr.height / 2;
+  const geser = gerak(kopi, [
+    {transform: pindahMatriks(kopi, km, kx, ky, ks.x + ks.width / 2, ks.y + ks.height / 2, ks.width / kr.width, 0)},
+    {transform: pindahMatriks(kopi, km, kx, ky, kx, ky, 1, 0)}
+  ], {duration: 1600, delay: 150, easing: 'cubic-bezier(.45,.05,.25,1)'});
+  geser.finished.then(() => geser.cancel());
   // 1. kotak diangkat ke tengah
   const naik = {duration: 750, easing: 'cubic-bezier(.45,.05,.25,1)'};
   gerak(dasar, [ke(a), ke(z)], naik); await gerak(penutup, [ke(a), ke(z)], naik).finished;
@@ -606,6 +616,7 @@ async function bukaKotak() {
   gerak(dasar, [{opacity: 1, transform: 'none'}, {opacity: 0, transform: 'translateY(40px) scale(.92)'}], hilang);
   await Promise.all(terbang);
   meja.classList.remove('diKotak');
+  kopiSampul.style.visibility = '';
   bereskan();
 }
 function bereskan() {
