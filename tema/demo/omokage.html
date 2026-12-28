@@ -223,6 +223,11 @@ body:not(.lebar) #l-cerita .pemisah{margin-top:16px}
 body:not(.lebar) #l-cerita .badan h3{margin-top:14px}
 body:not(.lebar) #l-cerita .linimasa{margin-left:0;border-left:0;padding-left:8px;scrollbar-width:none;background:repeating-linear-gradient(#C4533B 0 6px,transparent 6px 10px) 7px 0/2px 100% no-repeat local}
 body:not(.lebar) #l-cerita .linimasa::-webkit-scrollbar{display:none}
+#sMeja{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.benda{cursor:grab}
+#rapikan{position:absolute;z-index:4;left:60%;top:calc(98px + env(safe-area-inset-top));transform:translateX(-50%);height:30px;padding:0 14px;border-radius:15px;border:0;background:#F7EEDC;color:#2E241F;font:600 13px 'Hanken Grotesk',sans-serif;box-shadow:0 3px 8px rgba(0,0,0,.35);cursor:pointer}
+body.lebar #rapikan{left:auto;right:16px;top:16px;transform:none;height:36px;border-radius:18px;font-size:14px}
+#rapikan[hidden],#hp:has(.lembar.ada) #rapikan,#hp:has(#sMempelai.aktif) #rapikan{display:none}
 </style>
 </head>
 <body>
@@ -436,7 +441,7 @@ function atur() {
   $('#judul').setAttribute('transform', lebar ? 'translate(640 66) scale(1.2)' : 'translate(200 58)');
   $('#suratPos').setAttribute('transform', lebar ? 'translate(640 712) scale(1.15) translate(-195 -767)' : `translate(0 ${H - 828})`);
 }
-addEventListener('resize', atur); atur(); document.fonts.ready.then(atur);
+addEventListener('resize', () => { rapikan(false); atur(); }); atur(); document.fonts.ready.then(atur);
 
 const ketuk = (el, fn) => { el.addEventListener('click', fn); el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(e); } }); };
 let tPesan; const pesan = t => { $('#pesan').textContent = t; $('#pesan').classList.add('ada'); clearTimeout(tPesan); tPesan = setTimeout(() => $('#pesan').classList.remove('ada'), 2200); };
@@ -677,6 +682,53 @@ $$('.flip').forEach(f => {
 $$('.lembar .tutupBtn').forEach(b => b.onclick = tutup);
 $('#tirai').onclick = tutup;
 addEventListener('keydown', e => { if (e.key !== 'Escape') return; if ($('#besar').classList.contains('ada')) $('#besar').classList.remove('ada'); else tutup(); });
+
+/* ---------- benda bisa digeser; tombol Rapikan mengembalikan ke susunan awal ---------- */
+const semuaBenda = $$('.benda'), sesudahBenda = semuaBenda[semuaBenda.length - 1].nextSibling, indukBenda = semuaBenda[0].parentNode;
+const tombolRapikan = document.createElement('button');
+tombolRapikan.id = 'rapikan'; tombolRapikan.type = 'button'; tombolRapikan.textContent = 'Rapikan'; tombolRapikan.hidden = true;
+$('#hp').append(tombolRapikan);
+const letak = new Map(); let seret = null, habisGeser = false;
+semuaBenda.forEach(b => b.addEventListener('pointerdown', e => {
+  habisGeser = false;
+  if (!selesaiBuka || seret || e.button > 0) return;
+  seret = {b, id: e.pointerId, x: e.clientX, y: e.clientY, jalan: false};
+}));
+addEventListener('pointermove', e => {
+  if (!seret || e.pointerId !== seret.id) return;
+  let dx = e.clientX - seret.x, dy = e.clientY - seret.y;
+  const {b} = seret;
+  if (!seret.jalan) {
+    if (Math.hypot(dx, dy) < 8) return;
+    seret.jalan = true;
+    indukBenda.insertBefore(b, sesudahBenda); // yang digeser naik ke paling atas
+    // benda beserta labelnya tetap utuh di layar dan tidak tertimpa surat
+    const r = b.getBoundingClientRect(), hp = $('#hp').getBoundingClientRect(), surat = $('#suratPos').getBoundingClientRect();
+    const dasarMeja = surat.height && surat.left < hp.right ? surat.top : hp.bottom;
+    seret.batas = [Math.min(0, hp.left + 4 - r.left), Math.max(0, hp.right - 4 - r.right), Math.min(0, hp.top + 4 - r.top), Math.max(0, dasarMeja - 4 - r.bottom)];
+    seret.awal = letak.get(b) || [0, 0];
+    seret.skala = indukBenda.getScreenCTM().a;
+  }
+  const [x0, x1, y0, y1] = seret.batas;
+  dx = Math.max(x0, Math.min(x1, dx)); dy = Math.max(y0, Math.min(y1, dy));
+  const p = [seret.awal[0] + dx / seret.skala, seret.awal[1] + dy / seret.skala];
+  letak.set(b, p); b.setAttribute('transform', `translate(${p[0]} ${p[1]})`);
+  tombolRapikan.hidden = false;
+});
+const lepas = e => { if (!seret || e.pointerId !== seret.id) return; habisGeser = seret.jalan; seret = null; };
+addEventListener('pointerup', lepas); addEventListener('pointercancel', lepas);
+// sehabis digeser, lepasan jari tidak dihitung sebagai ketukan
+meja.addEventListener('click', e => { if (habisGeser) { habisGeser = false; e.stopPropagation(); } }, true);
+function rapikan(halus = true) {
+  if (typeof letak === 'undefined') return;
+  for (const [b, [x, y]] of letak) {
+    b.removeAttribute('transform');
+    if (halus) b.animate({transform: [`translate(${x}px, ${y}px)`, 'translate(0px, 0px)']}, {duration: 500, easing: 'cubic-bezier(.3,.7,.3,1)'});
+  }
+  letak.clear(); seret = null; tombolRapikan.hidden = true;
+  semuaBenda.forEach(b => indukBenda.insertBefore(b, sesudahBenda));
+}
+tombolRapikan.onclick = () => rapikan();
 
 /* ---------- galeri: 10 foto di 6 slot, berganti tiap 3 detik ---------- */
 const SLOT = 6;
