@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Omokage | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Omokage</h1>
+<p class="muted">Tipe Classic (konsep Meja Kenangan). Disetujui Vira 28 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="omokage.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="omokage.html" download>Unduh code jadi</a><a class="btn" href="omokage-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 4,5 MB, gambar, musik, dan video sudah tertanam). Sumbernya di zip:</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>omokage/src.html</code></td><td>Gaya, cover, latar meja, gambar benda.</td></tr>
+<tr><td><code>omokage/isi.html</code></td><td>Isi lembar yang terbuka dari tiap benda.</td></tr>
+<tr><td><code>omokage/tambah.css</code></td><td>Gaya kotak, meja, lembar, dan tampilan desktop.</td></tr>
+<tr><td><code>omokage/app.js</code></td><td>Data contoh dan semua gerak.</td></tr>
+<tr><td><code>omokage/assets.json</code>, <code>ess/gy.json</code></td><td>Media tertanam (base64).</td></tr>
+<tr><td><code>omokage/build.js</code></td><td>Menyatukan semuanya menjadi <code>out.html</code>.</td></tr>
+</table></div>
+<pre><code>node omokage/build.js</code></pre>
+<p><code>build.js</code> mengambil bagian <code>src.html</code> lewat nomor baris. Menambah atau menghapus baris di <code>src.html</code> bisa merusak hasil susunan.</p>
+
+<h2>2. Alur tamu</h2>
+<div class="scr"><table>
+<tr><th>Bagian</th><th>id</th><th>Isi</th></tr>
+<tr><td>Cover</td><td><code>#sCover</code></td><td>Kotak di meja, nama tamu, tombol "Buka kotaknya".</td></tr>
+<tr><td>Buka kotak</td><td><code>#dasarKotak</code>, <code>#tutupKotak</code></td><td>Tutup terbuka, benda keluar ke posisinya. Pesan suara diputar otomatis, lalu musik.</td></tr>
+<tr><td>Meja</td><td><code>#sMeja</code></td><td>9 benda (<code>data-buka</code>) dan surat rahasia yang terbuka setelah semuanya dibuka.</td></tr>
+<tr><td>Galeri</td><td><code>#l-galeri</code></td><td>10 foto di 6 slot, ganti tiap 3 detik, dan video landscape (tidak autoplay).</td></tr>
+<tr><td>Alya &amp; Raka (cincin)</td><td><code>#sMempelai</code></td><td>Foto, nama, orang tua, kutipan. Kartu bisa dibalik.</td></tr>
+<tr><td>Info Acara</td><td><code>#l-tanggal</code></td><td>Hitung mundur, kalender, jadwal, Google Maps, Simpan tanggal.</td></tr>
+<tr><td>RSVP</td><td><code>#l-rsvp</code></td><td>Form kehadiran.</td></tr>
+<tr><td>Memori</td><td><code>#l-cerita</code></td><td>Pemutar pesan suara mempelai, lalu cerita.</td></tr>
+<tr><td>Diingat ya!</td><td><code>#l-kopi</code></td><td>Add Yours dan dresscode.</td></tr>
+<tr><td>Para Tamu</td><td><code>#l-ucapan</code></td><td>Daftar ucapan dan form.</td></tr>
+<tr><td>Kirim Hadiah</td><td><code>#l-hadiah</code></td><td>Amplop digital, online wedding gift (6 barang), alamat kirim.</td></tr>
+<tr><td>Lokasi</td><td><code>#l-lokasi</code></td><td>Tempat acara dan peta.</td></tr>
+<tr><td>Surat rahasia</td><td><code>#l-surat</code></td><td>Penutup.</td></tr>
+</table></div>
+<p>Layar melebar (lebar minimal 600 px dan lebar lebih dari 1,15 kali tinggi) mendapat class <code>lebar</code> di <code>body</code> dan memakai tata letak desktop penuh. Penentuannya di skrip pendek setelah cover, supaya tidak sempat tampil versi HP.</p>
+
+<h2>3. Peta code (app.js)</h2>
+<div class="scr"><table>
+<tr><th>Fungsi / data</th><th>Tugas</th></tr>
+<tr><td><code>PASANGAN</code>, <code>GALERI</code>, <code>ACARA</code>, <code>KADO</code>, <code>UCAPAN</code>, <code>PESAN</code></td><td>Data contoh.</td></tr>
+<tr><td><code>bukaKotak()</code></td><td>Animasi kotak dan benda.</td></tr>
+<tr><td><code>buka(id)</code>, <code>tutup()</code></td><td>Buka dan tutup lembar.</td></tr>
+<tr><td><code>segarkan()</code></td><td>Hitungan benda yang sudah dibuka.</td></tr>
+<tr><td><code>mulaiSuara()</code>, <code>mulaiMemo()</code>, <code>hentiMemo()</code></td><td>Pesan suara; musik berhenti lalu lanjut.</td></tr>
+<tr><td><code>tik()</code></td><td>Hitung mundur ke acara pertama.</td></tr>
+</table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan nama lengkap, orang tua, foto dan kutipan mempelai, 10 foto galeri beserta labelnya, video, daftar acara (tanggal, jam, nama), lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik.</p>
+<p>Sebagian masih ditulis langsung di <code>isi.html</code> dan <code>src.html</code> (nama, tanggal di cover, rekening, alamat, lokasi), belum semuanya lewat <code>app.js</code>. Kalender dan hitung mundur sudah mengikuti <code>ACARA</code>.</p>
+
+<h2>5. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di cover (maksimal 60 karakter, nama panjang dipecah beberapa baris).</p>
+
+<h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP dan ucapan hanya tersimpan di HP tamu (<code>localStorage</code>: <code>mk-rsvp</code>, <code>mk-ucapan</code>). Harus disambung ke server.</li>
+<li>Pesan suara masih suara bawaan HP yang membaca <code>PESAN</code>. Ganti dengan rekaman asli mempelai.</li>
+<li>Nama, alamat, rekening, ucapan, dan foto adalah contoh. Ganti semuanya, dan pastikan hak pakai foto, musik, dan video.</li>
+<li>Tautan hadiah masih pencarian Tokopedia, ganti dengan tautan barang dari client.</li>
+<li>Media tertanam membuat berkas besar. Pindahkan ke hosting media supaya cepat dibuka.</li>
+<li>Belum diuji di HP asli.</li>
+</ul>
+
+<h2>7. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Buka kotak: pesan suara lalu musik.</li>
+<li>Buka 9 benda, surat rahasia terbuka.</li>
+<li>RSVP dan ucapan masuk ke server.</li>
+<li>Video, salin rekening, tautan peta, Simpan tanggal.</li>
+</ul>
+<p><b>Footer:</b> hanya logo yang bisa diklik (ke momento.web.id). Di bawahnya teks biasa <code>momento.web.id | @momentoprjct</code>, tanpa garis bawah dan tanpa link.</p>
+</body>
+</html>
