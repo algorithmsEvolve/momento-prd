@@ -566,8 +566,8 @@ async function bukaKotak() {
   kotakRect(dasar, a); kotakRect(penutup, a);
   // ukuran kotak setelah diangkat ke tengah
   let z = a; // HP: tetap seukuran dan di tempat sampulnya
-  if (lebar) {
-    const w = Math.min(hp.width * .52, hp.height * .66 * 1.2), t = Math.min(w / 1.2, hp.height * .6);
+  if (lebar) { // diperbesar sama rata supaya bentuk kotaknya tidak berubah
+    const k = Math.min(hp.width * .52 / a.w, hp.height * .58 / a.h), w = a.w * k, t = a.h * k;
     z = {x: (hp.width - w) / 2, y: hp.height * .36, w, h: t};
     if (z.y + z.h > hp.height - 74) z.y = hp.height - 74 - z.h;
   }
@@ -600,12 +600,16 @@ async function bukaKotak() {
   // 1. kotak diangkat ke tengah
   const naik = {duration: 750, easing: 'cubic-bezier(.45,.05,.25,1)'};
   gerak(dasar, [ke(a), ke(z)], naik); await gerak(penutup, [ke(a), ke(z)], naik).finished;
-  // 2. digoyang sedikit, lalu tutupnya diangkat
-  await gerak(engsel, [{transform: 'rotateX(0)'}, {transform: 'rotateX(7deg)', offset: .35}, {transform: 'rotateX(0)', offset: .6}, {transform: 'rotateX(4deg)', offset: .8}, {transform: 'rotateX(0)'}], {duration: 520}).finished;
+  // 2. digoyang sedikit, lalu tutupnya diangkat utuh dan digeser ke atas
+  await gerak(engsel, [{transform: 'rotate(0deg)'}, {transform: 'rotate(-2deg)', offset: .25}, {transform: 'rotate(2deg)', offset: .55}, {transform: 'rotate(-1deg)', offset: .8}, {transform: 'rotate(0deg)'}], {duration: 520}).finished;
   gerak(dasar.querySelector('.sinar'), [{opacity: 0}, {opacity: 1, offset: .5}, {opacity: .5}], {duration: 1500, delay: 250});
-  await gerak(engsel, [{transform: 'rotateX(0deg)'}, {transform: 'rotateX(24deg)', offset: .22}, {transform: 'rotateX(126deg)', offset: .85}, {transform: 'rotateX(116deg)'}], {duration: 1300, easing: 'cubic-bezier(.45,.05,.35,1)'}).finished;
-  gerak(penutup, [{opacity: 1}, {opacity: 0}], {duration: 700, delay: 500});
-  await tunggu(800);
+  gerak(penutup, [{opacity: 1}, {opacity: 0}], {duration: 500, delay: 800});
+  await gerak(engsel, [
+    {transform: 'translate(0%,0%) rotate(0deg) scale(1)', filter: 'drop-shadow(0 0 0 rgba(0,0,0,0))'},
+    {transform: 'translate(0%,-14%) rotate(-2deg) scale(1.05)', filter: 'drop-shadow(0 30px 18px rgba(0,0,0,.45))', offset: .35},
+    {transform: 'translate(22%,-108%) rotate(13deg) scale(1.05)', filter: 'drop-shadow(0 36px 22px rgba(0,0,0,.35))'}
+  ], {duration: 1300, easing: 'cubic-bezier(.45,.05,.35,1)'}).finished;
+  await tunggu(200);
   // 3. isi kotak keluar satu per satu menuju tempatnya
   const urutKeluar = isi.slice().sort((x, y) => urutIsi.indexOf(x.el.dataset.buka) - urutIsi.indexOf(y.el.dataset.buka));
   const terbang = urutKeluar.map((o, i) => {
