@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Heisei | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Heisei</h1>
+<p class="muted">Tipe Classic (konsep Desktop 2000-an). Disetujui Vira 28 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="heisei.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="heisei.html" download>Unduh code jadi</a><a class="btn" href="heisei-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 2,8 MB; gambar, musik, video, dan huruf sudah tertanam). Sumbernya di zip:</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>heisei/src.html</code></td><td>Gaya, layar login, desktop, dan isi semua jendela.</td></tr>
+<tr><td><code>heisei/app.js</code></td><td>Data contoh, gambar ikon piksel, dan semua gerak.</td></tr>
+<tr><td><code>v2/assets.json</code>, <code>ess/gy.json</code>, <code>fontunduh/</code></td><td>Media tertanam (base64) dan huruf Pixelify Sans, VT323, Hanken Grotesk.</td></tr>
+<tr><td><code>heisei/build.js</code></td><td>Menyatukan semuanya menjadi <code>heisei/out.html</code>.</td></tr>
+</table></div>
+<pre><code>node heisei/build.js</code></pre>
+
+<h2>2. Alur tamu</h2>
+<div class="scr"><table>
+<tr><th>Bagian</th><th>id</th><th>Isi</th></tr>
+<tr><td>Login</td><td><code>#masuk</code></td><td>Layar "KomputerKita", foto mempelai, nama tamu, tombol masuk, loading bar.</td></tr>
+<tr><td>Desktop</td><td><code>#desktop</code></td><td>7 ikon (<code>#ikon</code>) dan 3 jendela tetap. Tidak ada geser benda.</td></tr>
+<tr><td>Obrolan (RSVP)</td><td><code>#obrol</code></td><td>Balasan cepat: hadir atau tidak, lalu 1 atau 2 orang.</td></tr>
+<tr><td>lagu_kita.mp3</td><td><code>#pemutar</code></td><td>Pemutar musik.</td></tr>
+<tr><td>ucapan.txt</td><td><code>#teksUcap</code></td><td>Ucapan berganti dan tombol Tulis.</td></tr>
+<tr><td>Alya &amp; Raka</td><td><code>#j-mempelai</code></td><td>Foto, nama, orang tua, status.</td></tr>
+<tr><td>Acara</td><td><code>#j-acara</code></td><td>Hitung mundur, kalender, jadwal, Simpan tanggal, dresscode, Add Yours.</td></tr>
+<tr><td>Galeri</td><td><code>#j-galeri</code></td><td>10 foto di 6 slot dan video landscape (tidak autoplay). Diam 3 detik, lalu keenam slot berganti satu per satu tanpa jeda, begitu seterusnya.</td></tr>
+<tr><td>Cerita</td><td><code>#j-cerita</code></td><td>Pemutar pesan suara, lalu linimasa cerita.</td></tr>
+<tr><td>Ucapan</td><td><code>#j-ucapan</code></td><td>Form dan daftar ucapan.</td></tr>
+<tr><td>Hadiah</td><td><code>#j-hadiah</code></td><td>Amplop digital, online wedding gift (6 barang), alamat kirim.</td></tr>
+<tr><td>Lokasi</td><td><code>#j-lokasi</code></td><td>Denah, alamat, Google Maps.</td></tr>
+</table></div>
+<p>Pesan suara diputar otomatis setelah masuk (bisa dilewati), lalu musik. Layar melebar (lebar minimal 720 px dan lebar lebih dari 1,1 kali tinggi) mendapat class <code>lebar</code> di <code>body</code> dan memakai desktop penuh. Di HP hanya satu jendela terbuka.</p>
+
+<h2>3. Peta code (app.js)</h2>
+<div class="scr"><table>
+<tr><th>Fungsi / data</th><th>Tugas</th></tr>
+<tr><td><code>GALERI</code>, <code>ACARA</code>, <code>KADO</code>, <code>UCAPAN</code>, <code>PESAN</code></td><td>Data contoh.</td></tr>
+<tr><td><code>buka(id)</code>, <code>tutup(id)</code>, <code>segarTab()</code></td><td>Jendela dan tab di taskbar.</td></tr>
+<tr><td><code>atur()</code></td><td>Menentukan tampilan HP atau desktop.</td></tr>
+<tr><td><code>mulaiObrolan()</code>, <code>tanyaHadir()</code>, <code>tanyaJumlah()</code>, <code>catat()</code></td><td>RSVP lewat obrolan.</td></tr>
+<tr><td><code>mulaiSuara()</code>, <code>mulaiMemo()</code>, <code>hentiMemo()</code></td><td>Pesan suara; musik berhenti lalu lanjut.</td></tr>
+<tr><td><code>ganti(n)</code>, <code>tungguRonde()</code></td><td>Pergantian foto galeri per ronde.</td></tr>
+<tr><td><code>tik()</code></td><td>Hitung mundur ke acara pertama.</td></tr>
+</table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai, status, sapaan obrolan, 10 foto galeri beserta labelnya, video, daftar acara, lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik.</p>
+<p>Sebagian masih ditulis langsung di <code>src.html</code> (nama, orang tua, cerita, rekening, alamat, lokasi), belum semuanya lewat <code>app.js</code>.</p>
+
+<h2>5. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di layar login (maksimal 60 karakter).</p>
+
+<h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP dan ucapan hanya tersimpan di HP tamu (<code>localStorage</code>: <code>d2k-rsvp</code>, <code>d2k-ucapan</code>). Harus disambung ke server.</li>
+<li>Pesan suara masih suara bawaan HP yang membaca <code>PESAN</code>. Ganti dengan rekaman asli mempelai.</li>
+<li>Nama, alamat, rekening, ucapan, dan foto adalah contoh. Ganti semuanya, dan pastikan hak pakai foto, musik, dan video.</li>
+<li>Tautan hadiah masih pencarian Tokopedia, ganti dengan tautan barang dari client.</li>
+<li>Huruf piksel bisa sulit dibaca tamu yang sudah berumur. Uji keterbacaannya.</li>
+<li>Belum diuji di HP asli.</li>
+</ul>
+
+<h2>7. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Masuk: pesan suara lalu musik.</li>
+<li>Buka 7 ikon, balas RSVP, kirim ucapan, pastikan masuk ke server.</li>
+<li>Galeri, video, salin rekening, tautan peta, Simpan tanggal.</li>
+</ul>
+<p><b>Footer:</b> hanya logo yang bisa diklik (ke momento.web.id). Di bawahnya teks biasa <code>momento.web.id | @momentoprjct</code>, tanpa garis bawah dan tanpa link.</p>
+</body>
+</html>
