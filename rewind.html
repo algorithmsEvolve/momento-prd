@@ -21,10 +21,6 @@ h2{font-size:clamp(30px,4.5vw,56px);line-height:1.15;margin-bottom:28px}
 .wish{break-inside:avoid;background:var(--cream);color:var(--ink);border-radius:6px;padding:20px;margin-bottom:18px;line-height:1.55}
 .wish span{display:block;margin-top:10px;font-weight:600;color:var(--red)}
 .note{font-size:13px;opacity:.75;margin-top:18px}
-.board{display:grid;grid-template-columns:1fr 1.45fr;grid-template-rows:auto auto;gap:14px}
-.board img{width:100%;height:100%;object-fit:cover;border-radius:6px;min-height:0}
-.board .m{grid-row:span 2;height:min(56vh,520px)}
-.board .s{height:calc((min(56vh,520px) - 14px)/2)}
 .pal{display:grid;grid-template-columns:repeat(5,1fr);margin-top:18px;gap:8px}
 .pal div{font-size:13px;text-align:center}
 .pal i{display:block;height:52px;border-radius:6px;margin-bottom:6px;border:1px solid #0002}
@@ -60,8 +56,6 @@ section.past{transform:translateY(-60px) scale(.98)}
 .on h1.a{animation-name:pop;animation-duration:1.1s}
 .on .wish.a,.on .pal div.a{animation-name:pop}
 .on .tv.a{animation-name:flip}
-.on .board img.a{animation:pop .9s var(--d) both,drift 7s var(--d) ease-out}
-.board img{clip-path:inset(0 round 6px)}
 @keyframes up{from{opacity:0;transform:translateY(34px)}}
 @keyframes pop{0%{opacity:0;transform:scale(.6) rotate(-3deg)}70%{opacity:1;transform:scale(1.04) rotate(.5deg)}}
 @keyframes flip{from{opacity:0;transform:perspective(700px) rotateX(-80deg)}}
@@ -69,13 +63,12 @@ section.past{transform:translateY(-60px) scale(.98)}
 .petal{position:absolute;top:-24px;width:12px;height:18px;border-radius:12px 0 12px 0;opacity:.75;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
 .cover{overflow:hidden}
-@media(prefers-reduced-motion:reduce){.on .a,.on .board img.a,.petal{animation:none}.petal{display:none}}
+@media(prefers-reduced-motion:reduce){.on .a,.petal{animation:none}.petal{display:none}}
 @media(max-width:720px){
 section{padding:44px 24px 64px}
 .stats,.trivia{grid-template-columns:1fr;gap:10px}
 .stat{padding:12px}.tv{padding:16px}
 h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;line-height:1.45}.wish span{margin-top:4px}
-.board{grid-template-columns:1fr 1fr}.board .m{grid-row:auto;grid-column:span 2;height:40vh}.board .s{height:18vh}
 .pal{gap:5px}.pal div{font-size:10px}
 .ask .card{grid-template-columns:1fr;gap:18px}
 }
@@ -90,12 +83,30 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 #shut{position:sticky;top:0;background:var(--cream);color:var(--red)}
 #top{position:fixed;top:20px;left:10px;z-index:3;display:flex;gap:6px}
 #top button{background:#000a;border:0;font-size:12px;padding:6px 12px}
-#hint{position:fixed;bottom:58px;left:50%;transform:translateX(-50%);z-index:4;background:#000c;color:#fff;font-size:13px;padding:8px 16px;border-radius:99px;white-space:nowrap;pointer-events:none}
+#hint{position:fixed;top:56px;left:50%;transform:translateX(-50%);z-index:4;background:#000c;color:#fff;font-size:13px;padding:8px 16px;border-radius:99px;white-space:nowrap;pointer-events:none}
 #hint[hidden]{display:none}
 .wishes .wish.alt{background:#a52f2c;color:#fbf1df;border-color:#c9605a}
 .wishes .wish.alt span{color:#f0cf90}
 #list .wishes{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-content:start}
 #list .wish{margin:0}
+.mh{display:grid;grid-template-columns:1fr 1fr;gap:14px 36px;max-width:900px;margin:auto;align-items:center}
+.mh figure{margin:0;text-align:center}
+.mh .foto{grid-row:span 3}
+.mh .foto img{height:62vh;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.mh svg{height:24vh;max-width:100%;border-radius:6px;box-shadow:0 2px 10px #0002}
+.mh figcaption{font-size:12px;opacity:.7;margin-top:4px}
+.mh .story{margin:0;font:italic 17px/1.5 Georgia,serif}
+.mh .pal{margin:0}.mh .pal i{height:34px}
+.run{overflow:hidden;width:100vw;margin-left:calc(50% - 50vw)}
+.rail{display:flex;width:max-content;animation:run 18s linear infinite}
+.rail img{height:32vh;width:auto;margin-right:12px;border-radius:8px}
+@keyframes run{to{transform:translateX(-50%)}}
+.run+.pal{max-width:560px;margin:16px auto 0}.run+.pal i{height:34px}
+.chips{list-style:none;padding:0;margin:16px auto 0;max-width:720px;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.chips li{background:var(--cream);color:var(--red);border-radius:99px;padding:5px 13px;font-size:13px}
+@media(max-width:700px){.mh{grid-template-columns:1fr;gap:10px;justify-items:center}.mh .foto{grid-row:auto}.mh .foto img{height:30vh}.mh svg{height:21vh}.mh .story{font-size:14px;text-align:center}.mh .pal{width:100%}.pal div{line-height:1.2}}
+@media(max-width:700px) and (max-height:720px){.mh{gap:7px}.mh .foto img{height:27vh}.mh svg{height:19vh}.mh .story{font-size:13px;line-height:1.4}.mh .pal i{height:24px}}
+@media(prefers-reduced-motion:reduce){.rail{animation:none}.run{overflow-x:auto}}
 </style></head><body>
 <div class="tag">Contoh, data karangan</div>
 <main id="track">
@@ -223,19 +234,35 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 </div></section>
 
 <section class="cream"><div class="in">
-<h2 class="center">Warna hari kalian</h2>
-<div class="board">
-<img class="m" src="https://momento.web.id/images/mahar-items/mahar-6.png" alt="Mahar">
-<img class="s" src="https://momento.web.id/images/seserahan-items/seserahan-3.png" alt="Seserahan">
-<img class="s" src="https://momento.web.id/images/seserahan-items/seserahan-5.png" alt="Seserahan">
-</div>
+<h2 class="center">Mahar kalian</h2>
+<div class="mh">
+<figure class="foto"><img src="https://momento.web.id/images/mahar-items/mahar-12.png" alt="Mahar"></figure>
+<p class="story">Alya minta maharnya serba merah marun, bunganya penuh di sekeliling, dan nama kalian ditulis sambung. Titipan Raka cuma satu: logam mulianya harus kelihatan jelas di tengah.</p>
+<figure class="desain"><svg viewBox="0 0 300 340" role="img" aria-label="Preview desain mahar"><rect width="300" height="340" fill="#fff"/><rect x="14" y="14" width="272" height="312" rx="4" fill="#fbf6ee" stroke="#c29a58" stroke-width="7"/><path d="M70 270V135a80 80 0 0 1 160 0v135z" fill="#671a1b"/><circle cx="75" cy="70" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="69" cy="81" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="56" cy="81" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="49" cy="70" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="55" cy="59" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="69" cy="59" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="62" cy="70" r="7" fill="#c29a58"/><circle cx="108" cy="52" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="102" cy="63" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="89" cy="63" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="82" cy="52" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="89" cy="41" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="102" cy="41" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="95" cy="52" r="7" fill="#c29a58"/><circle cx="61" cy="108" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="55" cy="119" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="42" cy="119" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="35" cy="108" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="41" cy="97" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="55" cy="97" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="48" cy="108" r="7" fill="#c29a58"/><circle cx="251" cy="262" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="245" cy="273" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="232" cy="273" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="225" cy="262" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="232" cy="251" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="245" cy="251" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="238" cy="262" r="7" fill="#c29a58"/><circle cx="218" cy="280" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="212" cy="291" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="199" cy="291" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="192" cy="280" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="199" cy="269" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="212" cy="269" r="12" fill="#a3302a" stroke="#671a1b33"/><circle cx="205" cy="280" r="7" fill="#c29a58"/><circle cx="265" cy="225" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="259" cy="236" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="246" cy="236" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="239" cy="225" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="246" cy="214" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="259" cy="214" r="12" fill="#671a1b" stroke="#671a1b33"/><circle cx="252" cy="225" r="7" fill="#c29a58"/><circle cx="79" cy="268" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="73" cy="279" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="60" cy="279" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="53" cy="268" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="59" cy="257" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="73" cy="257" r="12" fill="#f5ecdc" stroke="#671a1b33"/><circle cx="66" cy="268" r="7" fill="#c29a58"/><circle cx="253" cy="62" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="247" cy="73" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="234" cy="73" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="227" cy="62" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="234" cy="51" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="247" cy="51" r="12" fill="#c9605a" stroke="#671a1b33"/><circle cx="240" cy="62" r="7" fill="#c29a58"/><g text-anchor="middle" fill="#f5ecdc" font-family="Georgia,serif"><text x="150" y="128" font-size="30" font-style="italic">Alya</text><text x="150" y="152" font-size="20">&amp;</text><text x="150" y="182" font-size="30" font-style="italic">Raka</text><text x="150" y="206" font-size="11">12 . 06 . 2027</text><text x="150" y="254" font-size="10">Logam mulia 5 gram</text></g><rect x="134" y="215" width="32" height="22" rx="3" fill="#c29a58"/></svg><figcaption>Preview desain yang kalian setujui</figcaption></figure>
 <div class="pal">
-<div><i style="background:#a3302a"></i>Merah bata</div>
 <div><i style="background:#671a1b"></i>Marun</div>
+<div><i style="background:#a3302a"></i>Merah bata</div>
 <div><i style="background:#f5ecdc"></i>Gading</div>
 <div><i style="background:#c29a58"></i>Emas</div>
-<div><i style="background:#6b7b55"></i>Hijau daun</div>
+<div><i style="background:#4a2a22"></i>Cokelat</div>
+</div>
 </div></div></section>
+<section class="dark center"><div class="in">
+<h2>Seserahan kalian</h2>
+<div class="run"><div class="rail">
+<img src="https://momento.web.id/images/seserahan-items/seserahan-3.png" alt="Seserahan">
+<img src="https://momento.web.id/images/seserahan-items/seserahan-5.png" alt="Seserahan">
+<img src="https://momento.web.id/images/seserahan-items/seserahan-7.png" alt="Seserahan">
+</div></div>
+<div class="pal">
+<div><i style="background:#a3302a"></i>Merah bata</div>
+<div><i style="background:#d98c74"></i>Koral</div>
+<div><i style="background:#f5ecdc"></i>Gading</div>
+<div><i style="background:#b98b5e"></i>Kayu</div>
+<div><i style="background:#6b7b55"></i>Hijau daun</div>
+</div>
+<ul class="chips"><li>Seperangkat alat salat</li><li>Al-Qur’an</li><li>Perawatan kulit</li><li>Riasan</li><li>Parfum</li><li>Tas</li><li>Sepatu</li><li>Kain dan baju</li><li>Handuk</li><li>Perhiasan</li></ul>
+</div></section>
 
 <section class="red center"><div class="in">
 <h2>Tahukah kalian?</h2>
@@ -275,14 +302,14 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 </main>
 <div id="bars"></div>
 <div id="hint" hidden>Sentuh layar untuk menyalakan musik</div>
-<div id="top"><button id="snd">Suara: nyala</button><button id="song"></button></div>
+<div id="top"><button id="snd">Suara: nyala</button></div>
 <div id="list" hidden><button id="shut">Tutup</button><div class="wishes"></div></div>
 <footer><a href="https://momento.web.id" target="_blank" rel="noopener">Momento</a><br>momento.web.id | @momentoprjct</footer>
 <script>
 const t=document.getElementById('track'),S=[...t.children],n=S.length,bars=document.getElementById('bars');
 bars.innerHTML='<i><b></b></i>'.repeat(n);
-const fill=[...bars.querySelectorAll('b')],dur=[5,6,18,8,9,0];
-S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.board img,.pal div,.tv,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+i*.22)+'s')}));
+const fill=[...bars.querySelectorAll('b')],dur=[5,6,18,11,12,9,0];
+S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.mh figure,.story,.run,.pal div,.chips li,.tv,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+Math.min(i,12)*.18)+'s')}));
 const cols=['#f5ecdc','#c29a58','#671a1b'];
 for(let i=0;i<22;i++){const p=document.createElement('span');p.className='petal';p.style.cssText='left:'+(i*4.6)+'%;background:'+cols[i%3]+';animation-duration:'+(5+i%5)+'s;animation-delay:-'+(i*1.7%7)+'s';S[0].appendChild(p)}
 let c=0,el=0,last=null,held=false;
@@ -305,28 +332,7 @@ snare:(x,o,t,m,d,v)=>hit(x,o,t,'bandpass',1700,v,.18),
 hat:(x,o,t,m,d,v)=>hit(x,o,t,'highpass',7000,v,.05),
 crackle:(x,o,t,m,d,v)=>hit(x,o,t,'highpass',2500,v,.012)};
 const make=(bpm,beats,part)=>{const e=[],b=60/bpm,L=beats*b;MEL.forEach((mel,p)=>CH.forEach((c,i)=>{const at=(p*8+i)*L,per=mel.length/8,notes=mel.slice(i*per,(i+1)*per);part({p,i,c,at,b,L,notes,add:(inst,off,m,d,v)=>e.push([at+off,inst,m,d,v])})}));return{e:e.sort((a,z)=>a[0]-z[0]),len:24*L}};
-const SONGS=[
-{n:'Kanon Lofi',wet:.22,cut:3200,...make(72,2,({p,c,b,L,notes,add,i})=>{
- [c[0]+12,c[1]+12,c[2]+12,c[0]+24].forEach((m,k)=>add('keys',k*.028,m,L*1.1,.07));
- add('keys',0,c[0]-12,L*.95,.2);
- notes.forEach((m,k)=>add('keys',k*L/notes.length+.02,m,L/notes.length*1.3,.13));
- add('kick',0,0,0,.42);add('kick',b*1.6,0,0,.22);add('snare',b,0,0,.16);
- for(let k=0;k<4;k++)add('hat',k*b/2+(k%2?b*.1:0),0,0,k%2?.04:.07);
- for(let k=0;k<7;k++)add('crackle',(k*.37+i*.11+p*.05)%L,0,0,.05+(k%3)*.02)})},
-{n:'Kanon Akad (biola)',g:1.5,wet:.45,cut:7000,...make(56,2,({p,c,L,notes,add})=>{
- add('strings',0,c[0]-12,L,.05);[c[0],c[1],c[2]].forEach(m=>add('strings',0,m,L,.018));
- notes.forEach((m,k)=>add('strings',k*L/notes.length,m,L/notes.length,.05));
- [c[0]+12,c[1]+12,c[2]+12,c[0]+24].forEach((m,k)=>add('piano',k*L/4,m,L/2,.05))})},
-{n:'Kanon Piano Lembut',g:1.3,wet:.38,cut:8000,...make(63,2,({p,c,L,notes,add})=>{
- const a=[c[0],c[2],c[0]+12,c[1]+12,c[2]+12,c[1]+12,c[0]+12,c[2]];a.forEach((m,k)=>add('piano',k*L/8,m,L*.8,.075));
- add('piano',0,c[0]-12,L*1.1,.14);
- notes.forEach((m,k)=>add('piano',k*L/notes.length,m,L/notes.length*1.8,.17))})},
-{n:'Kanon Gitar Taman',wet:.2,cut:6500,...make(84,2,({p,c,b,L,notes,add})=>{
- add('pluck',0,c[0]-12,L,.34);add('pluck',b,c[2]-12,b,.22);
- [c[1]+12,c[2]+12,c[0]+12,c[2]+12].forEach((m,k)=>add('pluck',k*b/2+b/4,m,b/2,.13));
- notes.forEach((m,k)=>add('pluck',k*L/notes.length,m,L/notes.length,.3));
- for(let k=0;k<4;k++)add('hat',k*b/2,0,0,k%2?.05:.02)})},
-{n:'Kanon Waltz Dansa',g:1.7,wet:.35,cut:9000,...make(132,3,({p,c,b,L,notes,add})=>{
+const SONGS=[{n:'Kanon Waltz Dansa',g:1.7,wet:.35,cut:9000,...make(132,3,({p,c,b,L,notes,add})=>{
  add('piano',0,c[0]-12,b*1.6,.19);[1,2].forEach(k=>c.forEach(m=>add('piano',k*b,m+12,b*.8,.045)));
  notes.forEach((m,k)=>{const s=L/notes.length;add('bell',k*s,m,s*1.6,.11);add('strings',k*s,m-12,s,.022)});
  add('kick',0,0,0,.14);add('hat',b,0,0,.035);add('hat',2*b,0,0,.035)})}];
@@ -335,9 +341,6 @@ let queue=0,base=0,old=null;
 const play_=()=>{if(bus)bus.disconnect();bus=chain(ac,master,SONGS[pick]);queue=0;base=ac.currentTime+.1};
 const pump=()=>{const s=SONGS[pick];for(;;){if(queue>=s.e.length){queue=0;base+=s.len}const [at,inst,m,d,v]=s.e[queue];const t=base+at;if(t>ac.currentTime+.5)break;if(t>ac.currentTime-.05)INST[inst](ac,bus,t,m,d,v);queue++}};
 const music=()=>{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A();master=ac.createGain();master.gain.value=muted?0:.9;master.connect(ac.destination);play_();setInterval(pump,100)};
-const choose=i=>{pick=i;song.textContent='Lagu '+(i+1)+': '+SONGS[i].n;if(ac)play_()};
-choose(0);
-song.onclick=()=>choose((pick+1)%SONGS.length);
 let unlocked=0;const fresh=()=>Date.now()-unlocked<600;
 const unlock=()=>{if(ac&&ac.state!=='running'){unlocked=Date.now();ac.resume()}};
 ['pointerup','touchend','click','keydown'].forEach(v=>addEventListener(v,unlock,true));
@@ -349,6 +352,7 @@ all.onclick=()=>{const l=list.querySelector('.wishes');if(!l.children.length)l.i
 shut.onclick=()=>{list.hidden=true;hold(false)};
 snd.onclick=()=>{if(fresh())return;muted=!muted;if(master)master.gain.value=muted?0:.9;snd.textContent='Suara: '+(muted?'mati':'nyala')};
 document.addEventListener('visibilitychange',()=>ac&&(document.hidden?ac.suspend():ac.resume()));
+document.querySelectorAll('.rail').forEach(r=>{const one=r.innerHTML,k=Math.ceil(5/r.children.length);r.innerHTML=one.repeat(k*2);r.style.animationDuration=(r.children.length/2*4)+'s'});
 const count=()=>S[c].querySelectorAll('.stat b').forEach((b,i)=>{const to=+(b.dataset.v||(b.dataset.v=b.textContent)),k=Math.max(0,Math.min(1,(el-.4-i*.22)/1.6));b.textContent=Math.round(to*(1-Math.pow(1-k,3)))});
 const go=i=>{c=Math.max(0,Math.min(n-1,i));el=0;S.forEach((s,j)=>{s.classList.toggle('on',j===c);s.classList.toggle('past',j<c)});fill.forEach((f,j)=>f.style.width=j<c||(j===c&&!dur[c])?'100%':'0');count()};
 const tick=now=>{if(last!==null&&!held){el+=Math.min(.1,(now-last)/1000);if(dur[c]){fill[c].style.width=Math.min(100,el/dur[c]*100)+'%';if(el>=dur[c])go(c+1)}count()}last=now;requestAnimationFrame(tick)};
