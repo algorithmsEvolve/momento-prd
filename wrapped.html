@@ -24,9 +24,10 @@ h2{font-size:clamp(30px,4.5vw,56px);line-height:1.15;margin-bottom:28px}
 .pal{display:grid;grid-template-columns:repeat(5,1fr);margin-top:18px;gap:8px}
 .pal div{font-size:13px;text-align:center}
 .pal i{display:block;height:52px;border-radius:6px;margin-bottom:6px;border:1px solid #0002}
-.trivia{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;text-align:left;max-width:728px;margin:0 auto}
-.tv{border:1px solid #f5ecdc55;border-radius:8px;padding:26px}
-.tv b{display:block;font:400 clamp(34px,4.5vw,60px) Georgia,serif;margin-bottom:8px;color:#f0cf90}
+.undangan .pre{display:block;margin:0 auto;width:min(100%,51vh);height:auto;aspect-ratio:10/7;object-fit:cover;border-radius:10px;box-shadow:0 10px 30px #0006}
+.undangan h2{margin-bottom:18px}.link{display:inline-block;margin-top:16px;border:1px solid #f5ecdc66;border-radius:99px;padding:7px 18px;font-size:15px}
+.buka{display:inline-block;margin-top:16px;background:var(--cream);color:var(--red);font-weight:600;text-decoration:none;border-radius:40px;padding:12px 26px}
+.habis,.st-habis .aktif{display:none}.st-habis .habis{display:block}.st-habis .link{text-decoration:line-through}.st-habis .pre{filter:grayscale(1);opacity:.7}
 .ask .card{background:#fff;border-radius:10px;padding:clamp(22px,3vw,40px);max-width:920px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .thumbs img,.ph{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
@@ -55,10 +56,8 @@ section.past{transform:translateY(-60px) scale(.98)}
 .on .a{animation:up .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
 .on h1.a{animation-name:pop;animation-duration:1.1s}
 .on .wish.a,.on .pal div.a{animation-name:pop}
-.on .tv.a{animation-name:flip}
 @keyframes up{from{opacity:0;transform:translateY(34px)}}
 @keyframes pop{0%{opacity:0;transform:scale(.6) rotate(-3deg)}70%{opacity:1;transform:scale(1.04) rotate(.5deg)}}
-@keyframes flip{from{opacity:0;transform:perspective(700px) rotateX(-80deg)}}
 @keyframes drift{from{object-position:40% 50%}to{object-position:60% 50%}}
 .petal{position:absolute;top:-24px;width:12px;height:18px;border-radius:12px 0 12px 0;opacity:.75;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
@@ -66,8 +65,8 @@ section.past{transform:translateY(-60px) scale(.98)}
 @media(prefers-reduced-motion:reduce){.on .a,.petal{animation:none}.petal{display:none}}
 @media(max-width:720px){
 section{padding:44px 24px 64px}
-.stats,.trivia{grid-template-columns:1fr;gap:10px}
-.stat{padding:12px}.tv{padding:16px}
+.stats{grid-template-columns:1fr;gap:10px}
+.stat{padding:12px}
 h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;line-height:1.45}.wish span{margin-top:4px}
 .pal{gap:5px}.pal div{font-size:10px}
 .ask .card{grid-template-columns:1fr;gap:18px}
@@ -104,7 +103,7 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 .chips li{background:var(--cream);color:var(--red);border-radius:99px;padding:5px 13px;font-size:13px}
 @media(max-width:700px){.mh{grid-template-columns:1fr;gap:10px;justify-items:center}.mh .foto{grid-row:auto}.mh .foto img{height:30vh}.mh svg{height:21vh}.mh .story{font-size:14px;text-align:center}.mh .pal{width:100%}.pal div{line-height:1.2}}
 @media(max-width:700px) and (max-height:720px){.mh{gap:7px}.mh .foto img{height:27vh}.mh svg{height:19vh}.mh .story{font-size:13px;line-height:1.4}.mh .pal i{height:24px}}
-@media(max-width:700px) and (max-height:720px){.rail img{height:26vh}.run~.lead{margin-top:10px;font-size:14px}}
+@media(max-width:700px) and (max-height:720px){.rail img{height:26vh}}
 @media(prefers-reduced-motion:reduce){.rail{animation:none}.run{overflow-x:auto}}
 #snd{position:fixed;left:10px;top:16px;z-index:4;width:42px;height:42px;padding:0;border-radius:50%;background:var(--cream);color:var(--red);border:2px solid var(--red);box-shadow:0 2px 10px #0006;font-size:22px;line-height:1}
 #snd span{display:block;animation:putar 4s linear infinite}
@@ -122,6 +121,21 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 <h1>Alya &amp; Raka</h1>
 <p class="lead">12 Juni 2027, hari yang kalian tunggu-tunggu. Terima kasih ya sudah percaya sama Momento. Boleh kami ceritain sedikit perjalanannya?</p>
 <p class="note">Ketuk untuk lanjut, tahan untuk jeda</p>
+</div></section>
+
+<section class="dark center"><div class="in undangan">
+<div class="kicker">Tema Koyomi</div>
+<h2>Undangan yang kalian pilih</h2>
+<img class="pre" src="tema/demo/koyomi.png" alt="Tampilan undangan Alya dan Raka, tema Koyomi">
+<div><p class="link">momento.web.id/alya-raka</p></div>
+<div class="aktif">
+<p class="lead">Linknya masih aktif sampai 12 Juni 2028, jadi boleh mampir lagi kapan aja kalau lagi kangen.</p>
+<a class="buka" href="tema/demo/koyomi.html" target="_blank" rel="noopener">Buka undangan</a>
+</div>
+<div class="habis">
+<p class="lead">Masa aktifnya sudah selesai, jadi linknya lagi istirahat. Kalau mau dibuka lagi, bisa diperpanjang Rp50.000 per tahun, linknya tetap sama.</p>
+<p class="note">Kabari aja lewat @momentoprjct, ya.</p>
+</div>
 </div></section>
 
 <section class="cream center"><div class="in">
@@ -269,15 +283,12 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 <div><i style="background:#6b7b55"></i>Hijau daun</div>
 </div>
 <ul class="chips"><li>Seperangkat alat salat</li><li>Al-Qur’an</li><li>Perawatan kulit</li><li>Riasan</li><li>Parfum</li><li>Tas</li><li>Sepatu</li><li>Kain dan baju</li><li>Handuk</li><li>Perhiasan</li></ul>
-<p class="lead">Dari alat salat sampai parfum, semuanya sudah rapi di tempatnya.</p>
 </div></section>
 
 <section class="red center"><div class="in">
-<h2>Ada yang lucu, nih</h2>
-<div class="trivia">
-<div class="tv"><b>7 box</b>seserahan kalian, kompak bernuansa merah dan gading.</div>
-<div class="tv"><b>3 dari 4</b>tamu yang diundang bilang mau datang. Ramai, ya!</div>
-</div></div></section>
+<h2>Makasih ya, Alya &amp; Raka</h2>
+<p class="lead">Acaranya cuma sehari, tapi ceritanya masih panjang. Senang sekali Momento bisa ikut ada di halaman pertamanya.</p>
+</div></section>
 
 <section class="cream ask"><div class="in"><div class="card">
 <div class="thumbs">
@@ -316,8 +327,10 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 <script>
 const t=document.getElementById('track'),S=[...t.children],n=S.length,bars=document.getElementById('bars');
 bars.innerHTML='<i><b></b></i>'.repeat(n);
-const fill=[...bars.querySelectorAll('b')],dur=[5,6,18,11,12,9,0];
-S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.mh figure,.story,.run,.pal div,.chips li,.tv,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+Math.min(i,12)*.18)+'s')}));
+const fill=[...bars.querySelectorAll('b')],dur=[5,9,6,18,11,12,7,0];
+S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.mh figure,.story,.run,.pal div,.chips li,.pre,.link,.buka,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+Math.min(i,12)*.18)+'s')}));
+// contoh: ?status=habis menampilkan versi undangan yang sudah tidak aktif
+if(new URLSearchParams(location.search).get('status')==='habis')t.classList.add('st-habis');
 const cols=['#f5ecdc','#c29a58','#671a1b'];
 for(let i=0;i<22;i++){const p=document.createElement('span');p.className='petal';p.style.cssText='left:'+(i*4.6)+'%;background:'+cols[i%3]+';animation-duration:'+(5+i%5)+'s;animation-delay:-'+(i*1.7%7)+'s';S[0].appendChild(p)}
 let c=0,el=0,last=null,held=false;
@@ -366,7 +379,7 @@ const go=i=>{c=Math.max(0,Math.min(n-1,i));el=0;S.forEach((s,j)=>{s.classList.to
 const tick=now=>{if(last!==null&&!held){el+=Math.min(.1,(now-last)/1000);if(dur[c]){fill[c].style.width=Math.min(100,el/dur[c]*100)+'%';if(el>=dur[c])go(c+1)}count()}last=now;requestAnimationFrame(tick)};
 let y0=0,x0=0,t0=0,down=false;
 const hold=v=>{held=v;S[c].getAnimations({subtree:true}).forEach(a=>v?a.pause():a.play())};
-t.addEventListener('pointerdown',e=>{if(e.target.closest('button,input,label,.card'))return;down=true;x0=e.clientX;y0=e.clientY;t0=Date.now();hold(true)});
+t.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,input,label,.card'))return;down=true;x0=e.clientX;y0=e.clientY;t0=Date.now();hold(true)});
 addEventListener('pointerup',e=>{if(!down)return;down=false;hold(false);const dy=e.clientY-y0;if(Math.abs(dy)>50)go(c+(dy<0?1:-1));else if(Date.now()-t0<300&&!fresh())go(c+(x0<innerWidth/3?-1:1))});
 addEventListener('pointercancel',()=>{down=false;hold(false)});
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||!list.hidden)return;if(['ArrowRight','ArrowDown'].includes(e.key))go(c+1);if(['ArrowLeft','ArrowUp'].includes(e.key))go(c-1);if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();hold(!held)}});
