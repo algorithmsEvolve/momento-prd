@@ -41,9 +41,9 @@ button.alt{background:transparent;color:var(--red)}
 label{display:block;font-size:14px;margin-bottom:12px}
 input{width:100%;font:16px "Segoe UI",sans-serif;padding:12px;margin-top:5px;border:1px solid #ccb9a0;border-radius:8px}
 .step{display:none}.step.on{display:block}
-.tag{position:fixed;top:10px;right:10px;background:#000a;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;z-index:2}
+.tag{position:fixed;top:10px;left:10px;background:#000a;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;z-index:2}
 #track{position:relative;height:100%;overflow:hidden;touch-action:none;user-select:none}
-section{position:absolute;inset:0;overflow-y:auto;display:flex;padding:56px 6vw 90px;opacity:0;visibility:hidden;transform:translateY(60px) scale(.98);transition:opacity .6s,transform .6s,visibility .6s}
+section{position:absolute;inset:0;overflow-y:auto;display:flex;padding:60px 6vw 90px;opacity:0;visibility:hidden;transform:translateY(60px) scale(.98);transition:opacity .6s,transform .6s,visibility .6s}
 section.on{opacity:1;visibility:visible;transform:none}
 section.past{transform:translateY(-60px) scale(.98)}
 .ask{touch-action:pan-y}input{user-select:text}
@@ -62,7 +62,7 @@ section.past{transform:translateY(-60px) scale(.98)}
 .cover{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.on .a,.petal{animation:none}.petal{display:none}}
 @media(max-width:720px){
-section{padding:44px 24px 64px}
+section{padding:58px 24px 64px}
 .stats{grid-template-columns:1fr;gap:10px}
 .stat{padding:12px}
 h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;line-height:1.45}.wish span{margin-top:4px}
@@ -101,10 +101,10 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 @media(max-width:700px) and (max-height:720px){.mh{gap:7px}.mh .foto img{height:27vh}.mh svg{height:19vh}.mh .story{font-size:13px;line-height:1.4}.mh .pal i{height:24px}}
 @media(max-width:700px) and (max-height:720px){.rail img{height:26vh}}
 @media(prefers-reduced-motion:reduce){.rail{animation:none}.run{overflow-x:auto}}
-#snd{position:fixed;left:10px;top:16px;z-index:4;width:42px;height:42px;padding:0;border-radius:50%;background:var(--cream);color:var(--red);border:2px solid var(--red);box-shadow:0 2px 10px #0006;font-size:22px;line-height:1}
+#snd{position:fixed;right:10px;top:18px;z-index:4;width:34px;height:34px;padding:0;border-radius:50%;background:#0004;color:#fff;border:1px solid #fff6;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);font-size:18px;line-height:1}
 #snd span{display:block;animation:putar 4s linear infinite}
 #snd[aria-pressed=true] span{animation-play-state:paused;opacity:.45}
-#snd[aria-pressed=true]::after{content:"";position:absolute;left:8px;right:8px;top:50%;height:3px;margin-top:-1.5px;background:var(--red);border-radius:2px;transform:rotate(-45deg)}
+#snd[aria-pressed=true]::after{content:"";position:absolute;left:8px;right:8px;top:50%;height:2px;margin-top:-1px;background:#fff;border-radius:2px;transform:rotate(-45deg)}
 @keyframes putar{to{transform:rotate(360deg)}}
 </style></head><body>
 <div class="tag">Contoh, data karangan</div>
