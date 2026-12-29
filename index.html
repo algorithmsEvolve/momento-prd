@@ -323,6 +323,13 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
       </div></div>
   <div class="grp"><div class="gh"><a href="prototype.html" target="_blank" rel="noopener">11. Prototype ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
   <div class="grp"><div class="gh"><a href="template.html" target="_blank" rel="noopener">12. Template Tema Undangan ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
+  <div class="grp"><div class="gh"><a href="#wrapped">13. Wrapped</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#wr-isi">Isi Layar</a>
+    <a class="l2" href="#wr-tampil">Tampilan &amp; Musik</a>
+    <a class="l2" href="#wr-admin">Admin &amp; Pengiriman</a>
+    <a class="l2" href="#wr-link">Link &amp; Izin Share</a>
+    <a class="l2" href="#wr-tanya">Belum Diputuskan</a>
+  </div></div>
 </aside>
 
 <main>
@@ -373,6 +380,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <a href="#web-undangan"><span class="no">10</span><b>Digital Invitation</b><span class="d">Tipe undangan, link tamu, masa aktif.</span><span class="go">Buka →</span></a>
 <a href="prototype.html" target="_blank" rel="noopener"><span class="no">11</span><b>Prototype</b><span class="d">Versi klik Landing Page, Client Page, dan Admin Page. Isinya versi 22 Des, yang berlaku PRD ini.</span><span class="go">Buka di tab baru ↗</span></a>
 <a href="template.html" target="_blank" rel="noopener"><span class="no">12</span><b>Template Tema Undangan</b><span class="d">Tema yang sudah dibuat, dokumentasi code, dan bank ide.</span><span class="go">Buka di tab baru ↗</span></a>
+<a href="#wrapped"><span class="no">13</span><b>Wrapped</b><span class="d">Halaman ucapan terima kasih untuk client: cerita pesanan mereka dan izin share di Instagram.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2" id="rl-log">Catatan Update</div>
@@ -13476,6 +13484,57 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 
 <h3 id="tema-template">10.5 Template Tema</h3>
 <p>Dipindah ke <a href="template.html" target="_blank" rel="noopener">12. Template Tema Undangan ↗</a>.</p>
+</section>
+<section class="pg"><h2 id="wrapped">13. Wrapped</h2>
+<p class="muted"><b>Tujuan.</b> Ucapan terima kasih untuk client yang sudah memesan, berisi cerita dari pesanan mereka, ditutup dengan minta izin share di Instagram Momento.</p>
+<p><a href="wrapped.html" target="_blank" rel="noopener"><b>Buka contoh halaman ↗</b></a> (nama, angka, ucapan, dan cerita di contoh adalah karangan)</p>
+
+<h3 id="wr-isi">13.1 Isi Layar</h3>
+<p>Layar hanya muncul kalau produknya dipesan. Contoh: client mahar dan seserahan saja tidak melihat angka tamu dan ucapan.</p>
+<table>
+  <tr><th>Urutan</th><th>Layar</th><th>Isi</th></tr>
+  <tr><td>1</td><td>Sampul terima kasih</td><td>Nama mempelai dan tanggal acara</td></tr>
+  <tr><td>2</td><td>Angka tamu</td><td>Tamu diundang, konfirmasi hadir, jumlah ucapan</td></tr>
+  <tr><td>3</td><td>Ucapan tamu</td><td>Kartu dua warna berselang-seling yang berjalan sendiri, plus tombol lihat semua. Hanya untuk client, tidak ikut di-share</td></tr>
+  <tr><td>4</td><td>Mahar</td><td>1 foto potrait, cerita bagaimana client request maharnya, 1 foto preview desain, palet warna</td></tr>
+  <tr><td>5</td><td>Seserahan</td><td>Foto berjalan (jumlahnya bebas), palet warna, daftar barang seserahan</td></tr>
+  <tr><td>6</td><td>Trivia</td><td>Fakta singkat dari pesanan mereka</td></tr>
+  <tr><td>7</td><td>Izin share</td><td>Boleh di-share di Instagram Momento? Kalau boleh: mau diajak collab? Kalau mau: client mengisi username sendiri</td></tr>
+</table>
+
+<h3 id="wr-tampil">13.2 Tampilan dan Musik</h3>
+<ul>
+  <li>Gaya rewind: layar berganti sendiri sesuai waktunya, ada animasi, tanpa tombol panah dan tanpa tombol putar. Ketuk untuk lanjut, tahan untuk jeda.</li>
+  <li>Musik menyala otomatis. Kalau HP menahan suara, muncul ajakan sentuh layar sekali.</li>
+  <li>Tombol mute berbentuk ikon not bulat di kiri atas. Nama mempelai tampil di kanan atas.</li>
+  <li>Musik: client dengan undangan digital memakai lagu undangannya. Client tanpa undangan digital memakai Kanon Waltz Dansa.</li>
+  <li>Warna halaman mengikuti tema produk yang dipesan. Untuk pesanan mahar dan seserahan saja, palet dipilih admin.</li>
+</ul>
+
+<h3 id="wr-admin">13.3 Admin dan Pengiriman</h3>
+<ul>
+  <li>Admin mengunggah foto, boleh sebelum atau sesudah barang dikirim (foto saat barang masih di tangan, atau foto acara dari client).</li>
+  <li>Pesanan mahar dan seserahan saja dibuatkan lewat Admin Page.</li>
+  <li>Pengiriman <b>manual</b>: admin cek isinya dulu, baru menekan Kirim atau mengirim link lewat WhatsApp. Tidak ada kirim otomatis.</li>
+</ul>
+
+<h3 id="wr-link">13.4 Link dan Izin Share</h3>
+<ul>
+  <li>Alamat di momento.web.id dengan kode yang tidak bisa ditebak, tanpa login, tidak muncul di Google. Siapa pun yang memegang link bisa membuka.</li>
+  <li>Admin bisa mematikan link.</li>
+  <li>Izin share dijawab sekali. Username yang sudah diisi tidak ditampilkan lagi di halaman.</li>
+  <li>Yang boleh di-share ke Instagram hanya tampilan undangan, foto mahar, foto seserahan, dan foto client kalau ada. Ucapan tamu tidak ikut.</li>
+</ul>
+
+<h3 id="wr-tanya">13.5 Belum Diputuskan</h3>
+<table>
+  <tr><th>Kode</th><th>Pertanyaan</th><th>Usulan</th></tr>
+  <tr><td><b>A</b></td><td>Wrapped dikirim kapan?</td><td>Seminggu setelah acara, supaya angka tamu dan ucapan sudah lengkap</td></tr>
+  <tr><td><b>B</b></td><td>Siapa yang menulis cerita request mahar?</td><td>Admin, dari chat request client</td></tr>
+  <tr><td><b>C</b></td><td>Client yang hanya pesan WCC atau MC dapat Wrapped juga?</td><td>Belum dulu</td></tr>
+  <tr><td><b>D</b></td><td>Trivia jam paling ramai undangan dibuka dipakai? Butuh pencatatan waktu buka undangan</td><td>Lewati dulu, pakai fakta yang datanya sudah ada</td></tr>
+  <tr><td><b>E</b></td><td>Masuk tahap rilis yang mana? (<a href="#rl-tahap">3.1</a>)</td><td>Setelah undangan di sistem baru, karena angka tamu dan ucapan datang dari sana</td></tr>
+</table>
 </section>
 
 <div class="pnav" id="pnav"></div>
