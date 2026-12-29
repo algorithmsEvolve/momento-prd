@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Murdoku | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Murdoku</h1>
+<p class="muted">Tipe Classic (undangan bergaya teka-teki detektif, judul di layar: Berkas Kasus). Disetujui Vira 29 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="murdoku.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="murdoku.html" download>Unduh code jadi</a><a class="btn" href="murdoku-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 2,8 MB; gambar, musik, video, dan huruf sudah tertanam). Sumbernya di zip:</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>berkas/src.html</code></td><td>Gaya, sampul, teka-teki, meja penyidik, dan isi semua berkas.</td></tr>
+<tr><td><code>berkas/app.js</code></td><td>Data contoh, ikon, dan semua gerak.</td></tr>
+<tr><td><code>v2/assets.json</code>, <code>ess/gy.json</code>, <code>fontunduh/</code></td><td>Media tertanam (base64) dan huruf Oswald dan Courier Prime.</td></tr>
+<tr><td><code>berkas/build.js</code></td><td>Menyatukan semuanya menjadi <code>berkas/out.html</code>.</td></tr>
+</table></div>
+<pre><code>node berkas/build.js</code></pre>
+
+<h2>2. Alur tamu</h2>
+<p>Sampul map rahasia, "Buka Berkas", pesan suara (bisa dilewati) lalu musik, kemudian halaman teka-teki. Tamu boleh menjawab atau menekan "Lewati" untuk langsung ke acara. Sesudahnya Meja Penyidik berisi 9 folder bukti dan 1 folder teka-teki.</p>
+<p><b>Teka-teki:</b> ketuk kotak bergantian kosong, ✕, ✓. Jawaban benar: Raka, cincin, taman (<code>#fTuduh</code>). Benar membuka <code>#j-putus</code> (Kasus ditutup).</p>
+<div class="scr"><table>
+<tr><th>Folder</th><th>id</th><th>Isi</th></tr>
+<tr><td>Tersangka</td><td><code>#j-mempelai</code></td><td>Mempelai, orang tua, kutipan.</td></tr>
+<tr><td>Kronologi</td><td><code>#j-cerita</code></td><td>Cerita kita dan pesan suara.</td></tr>
+<tr><td>Waktu</td><td><code>#j-waktu</code></td><td>Hitung mundur, kalender, Akad dan Resepsi, Simpan tanggal.</td></tr>
+<tr><td>Lokasi</td><td><code>#j-lokasi</code></td><td>Alamat dan peta.</td></tr>
+<tr><td>Foto Bukti</td><td><code>#j-galeri</code></td><td>10 foto dalam 3 tumpukan (Bukti #1 sampai #3). Ketuk untuk foto berikutnya. Video landscape, tidak autoplay.</td></tr>
+<tr><td>Tuduhanmu</td><td><code>#j-rsvp</code></td><td>Form RSVP.</td></tr>
+<tr><td>Kesaksian</td><td><code>#j-ucapan</code></td><td>Form dan daftar ucapan.</td></tr>
+<tr><td>Titipan</td><td><code>#j-hadiah</code></td><td>Amplop digital, online wedding gift (6 barang), alamat kirim.</td></tr>
+<tr><td>Jangan Lupa</td><td><code>#j-ingat</code></td><td>Dresscode dan Add Yours.</td></tr>
+</table></div>
+<p>Layar lebar mendapat class <code>lebar</code> di <code>body</code>, jadi desktop tampil penuh. Ruang pinggir tambahan di HP hanya untuk halaman teka-teki.</p>
+<p>Tema ini <b>tidak</b> memakai video mempelai di sampul dan tidak memakai tombol siaran langsung.</p>
+
+<h2>3. Peta code (app.js)</h2>
+<div class="scr"><table>
+<tr><th>Fungsi / data</th><th>Tugas</th></tr>
+<tr><td><code>GALERI</code>, <code>ACARA</code>, <code>KADO</code>, <code>UCAPAN</code>, <code>MEJA</code></td><td>Data contoh. <code>MEJA</code> berisi nama dan gambar tiap folder.</td></tr>
+<tr><td><code>layar()</code></td><td>Pindah antara teka-teki dan meja.</td></tr>
+<tr><td><code>buka()</code>, <code>tutup()</code></td><td>Membuka dan menutup berkas.</td></tr>
+<tr><td><code>mulaiSuara()</code>, <code>selesaiSuara()</code></td><td>Pesan suara pembuka, musik menunggu.</td></tr>
+<tr><td><code>mulaiMemo()</code>, <code>hentiMemo()</code></td><td>Pemutar pesan suara di Kronologi.</td></tr>
+<tr><td><code>simpan()</code>, <code>ambil()</code></td><td>Penyimpanan contoh di HP tamu.</td></tr>
+</table></div>
+
+<h2>4. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai, 10 foto galeri, video, daftar acara, lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik.</p>
+<p>Teka-teki juga harus diisi per pasangan: nama pilihan, benda, tempat, petunjuk, dan kunci jawaban. Sebagian data masih ditulis langsung di <code>src.html</code> dan jawaban benar ditulis langsung di <code>app.js</code>.</p>
+
+<h2>5. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di sampul dan mengisi nama di form.</p>
+
+<h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP dan ucapan hanya tersimpan di HP tamu (<code>localStorage</code>: <code>berkas-rsvp</code>, <code>berkas-ucapan</code>). Harus disambung ke server.</li>
+<li>Pesan suara masih suara bawaan HP. Ganti dengan rekaman asli mempelai.</li>
+<li>Lagu contoh. Ganti dengan lagu legal pilihan mempelai.</li>
+<li>Nama, alamat, rekening, ucapan, dan foto adalah contoh. Ganti semuanya, dan pastikan hak pakai foto dan video.</li>
+<li>Tautan hadiah contoh, ganti dengan tautan barang dari client.</li>
+<li>Belum diuji di HP asli, suara dan video belum diuji didengar atau diputar.</li>
+<li>Nama "Murdoku" sama dengan judul buku teka-teki karya Manuel Garand dan sudah didaftarkan sebagai merek oleh pihak lain. Putuskan nama sebelum dipakai untuk jualan.</li>
+</ul>
+
+<h2>7. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Masuk: pesan suara lalu musik. Lewati pesan dan lewati teka-teki.</li>
+<li>Jawab teka-teki salah dan benar.</li>
+<li>Buka 9 folder, kirim RSVP dan ucapan, pastikan masuk ke server.</li>
+<li>Galeri, video, salin rekening, tautan peta, Simpan tanggal.</li>
+</ul>
+<p><b>Footer:</b> hanya logo yang bisa diklik (ke momento.web.id). Di bawahnya teks biasa <code>momento.web.id | @momentoprjct</code>, tanpa garis bawah dan tanpa link.</p>
+</body>
+</html>
