@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Album Stiker | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Album Stiker</h1>
+<p class="muted">Tipe Classic (undangan berbentuk album stiker). Disetujui Vira 30 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="album-stiker.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="album-stiker.html" download>Unduh code jadi</a><a class="btn" href="album-stiker-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 4,5 MB; gambar, musik, video, dan huruf sudah tertanam). Huruf judul Gaegu 700, isi Poppins. Sumbernya di zip:</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>album/src.html</code></td><td>Gaya, sampul, dan isi semua halaman.</td></tr>
+<tr><td><code>album/app.js</code></td><td>Data contoh dan semua gerak.</td></tr>
+<tr><td><code>v2/assets.json</code>, <code>ess/gy.json</code>, <code>album/k/</code>, <code>album/font/</code></td><td>Media dan huruf yang ditanam.</td></tr>
+<tr><td><code>album/build.js</code></td><td>Menyatukan semuanya menjadi <code>album/out.html</code>.</td></tr>
+</table></div>
+<pre><code>node album/build.js</code></pre>
+
+<h2>2. Alur tamu</h2>
+<p>Sampul album dengan bungkus stiker dan nama tamu, "Sobek bungkusnya", pesan suara (bisa dilewati, bilahnya di kanan atas) lalu musik, kemudian halaman album. Ada 10 halaman: 9 halaman isi dan 1 penutup.</p>
+<div class="scr"><table>
+<tr><th>Halaman</th><th>Isi</th></tr>
+<tr><td>1. Mempelai</td><td>Mempelai dan orang tua.</td></tr>
+<tr><td>2. Cerita Kita</td><td>Cerita dan pesan suara.</td></tr>
+<tr><td>3. Waktu</td><td>Hitung mundur, kalender, Akad dan Resepsi, Simpan tanggal.</td></tr>
+<tr><td>4. Lokasi</td><td>Alamat dan peta.</td></tr>
+<tr><td>5. Galeri</td><td>10 foto dalam 6 tempat, satu diganti tiap 3 detik, tanpa tulisan. Video tidak autoplay.</td></tr>
+<tr><td>6. RSVP</td><td>Form kehadiran.</td></tr>
+<tr><td>7. Ucapan Tamu</td><td>Form dan daftar ucapan.</td></tr>
+<tr><td>8. Hadiah</td><td>Amplop digital, online wedding gift (6 barang), alamat kirim.</td></tr>
+<tr><td>9. Jangan Lupa</td><td>Dresscode dan Add Yours.</td></tr>
+<tr><td>10. Penutup</td><td>Sampul belakang album, logo Momento di bagian bawah.</td></tr>
+</table></div>
+
+<h2>3. Aturan gerak dan tampilan</h2>
+<ul>
+<li><b>Balik halaman:</b> geser atau ketuk halaman, tanpa tombol panah. Ketuk sisi kiri untuk mundur. Di keyboard bisa memakai panah. Teks tidak bisa terblok saat digeser.</li>
+<li><b>Stiker:</b> 9 stiker di nampan bawah (bisa digeser ke samping), diseret ke kotak kosong di halamannya. Lengkap 9 memunculkan "Album lengkap".</li>
+<li><b>Desktop:</b> dua halaman terbuka memenuhi layar, halaman kiri diam dan kanan bisa digulir. Petunjuk "Geser atau ketuk halaman" di kiri bawah.</li>
+<li><b>HP:</b> petunjuk di jalur sendiri di atas halaman. Stiker sampul tidak boleh menutupi nama mempelai.</li>
+<li><b>Footer:</b> hanya di halaman penutup, tidak ada di sampul depan. Hanya logo yang bisa diklik (ke momento.web.id). Di bawahnya teks biasa <code>momento.web.id | @momentoprjct</code>. Di HP ukurannya 11px dan agak pudar.</li>
+</ul>
+
+<h2>4. Peta code (app.js)</h2>
+<div class="scr"><table>
+<tr><th>Fungsi / data</th><th>Tugas</th></tr>
+<tr><td><code>GALERI</code>, <code>ACARA</code>, <code>KADO</code>, <code>UCAPAN</code>, <code>PESAN</code></td><td>Data contoh.</td></tr>
+<tr><td><code>buka()</code>, <code>tandai()</code></td><td>Balik halaman dan keterangan halaman.</td></tr>
+<tr><td><code>tempel()</code></td><td>Menempel stiker.</td></tr>
+<tr><td><code>mulaiSuara()</code>, <code>selesaiSuara()</code></td><td>Pesan suara pembuka, musik menunggu.</td></tr>
+<tr><td><code>mulaiMemo()</code>, <code>hentiMemo()</code></td><td>Pemutar pesan suara di Cerita Kita.</td></tr>
+<tr><td><code>simpan()</code>, <code>ambil()</code></td><td>Penyimpanan contoh di HP tamu.</td></tr>
+</table></div>
+
+<h2>5. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai, 10 foto galeri, video, daftar acara, lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik, gambar 9 stiker. Sebagian data masih ditulis langsung di <code>src.html</code>.</p>
+
+<h2>6. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di sampul dan mengisi nama di form.</p>
+
+<h2>7. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP dan ucapan hanya tersimpan di HP tamu (<code>localStorage</code>: <code>album-rsvp</code>, <code>album-ucapan</code>). Harus disambung ke server. Stiker yang sudah ditempel belum disimpan.</li>
+<li>Pesan suara masih suara bawaan HP. Ganti dengan rekaman asli mempelai.</li>
+<li>Lagu contoh. Ganti dengan lagu legal pilihan mempelai.</li>
+<li>Nama, alamat, rekening, ucapan, foto, dan gambar stiker adalah contoh. Ganti, dan pastikan hak pakai foto, gambar, dan video.</li>
+<li>Tautan hadiah contoh, ganti dengan tautan barang dari client.</li>
+<li>Belum diuji di HP asli, suara dan video belum diuji didengar atau diputar.</li>
+</ul>
+
+<h2>8. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Sobek bungkus: pesan suara lalu musik. Tombol lewati.</li>
+<li>Geser dan ketuk halaman maju mundur, tempel 9 stiker dengan sentuhan.</li>
+<li>Kirim RSVP dan ucapan, pastikan masuk ke server.</li>
+<li>Galeri, video, salin rekening, tautan peta, Simpan tanggal.</li>
+</ul>
+</body>
+</html>
