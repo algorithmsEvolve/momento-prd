@@ -106,6 +106,12 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 #snd[aria-pressed=true] span{animation-play-state:paused;opacity:.45}
 #snd[aria-pressed=true]::after{content:"";position:absolute;left:8px;right:8px;top:50%;height:2px;margin-top:-1px;background:#fff;border-radius:2px;transform:rotate(-45deg)}
 @keyframes putar{to{transform:rotate(360deg)}}
+#lempar:active{transform:scale(.94)}
+.rahasia{visibility:hidden;max-width:420px;margin:16px auto 0;background:var(--cream);color:var(--ink);border-radius:10px;padding:16px 18px;line-height:1.55;font-size:15px}
+.rahasia b{display:block;color:var(--red);margin-bottom:6px}
+.rahasia.buka-isi{visibility:visible;animation:pop .8s cubic-bezier(.2,.8,.2,1) both}
+#hujan{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+#hujan i{position:absolute;font-style:normal;line-height:1}
 </style></head><body>
 <div class="tag">Contoh, data karangan</div>
 <main id="track">
@@ -263,7 +269,7 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 </div>
 </div></div></section>
 <section class="dark center"><div class="in">
-<h2>Lalu, ini seserahan kalian</h2>
+<h2>Datangnya nggak tangan kosong, nih</h2>
 <div class="run"><div class="rail">
 <img src="https://momento.web.id/images/seserahan-items/seserahan-3.png" alt="Seserahan">
 <img src="https://momento.web.id/images/seserahan-items/seserahan-5.png" alt="Seserahan">
@@ -282,6 +288,9 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 <section class="red center"><div class="in">
 <h2>Makasih ya, Alya &amp; Raka</h2>
 <p class="lead">Acaranya cuma sehari, tapi ceritanya masih panjang. Senang sekali Momento bisa ikut ada di halaman pertamanya.</p>
+<button id="lempar" class="buka">Lempar bunga &#10047;</button>
+<p class="note" id="kata" aria-live="polite">Lempar tiga kali, ada yang nyelip di buketnya.</p>
+<div class="rahasia"><b>Pesan rahasia dari Momento</b>Kalau nanti debat soal siapa yang lupa matiin lampu, ingat hari ini dulu, ya. Kalian pernah sekompak ini.</div>
 </div></section>
 
 <section class="cream ask"><div class="in"><div class="card">
@@ -318,7 +327,7 @@ h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;l
 <script>
 const t=document.getElementById('track'),S=[...t.children],n=S.length,bars=document.getElementById('bars');
 bars.innerHTML='<i><b></b></i>'.repeat(n);
-const fill=[...bars.querySelectorAll('b')],dur=[0,9,6,18,11,12,7,0];
+const fill=[...bars.querySelectorAll('b')],dur=[0,9,6,18,11,12,0,0];
 S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.mh figure,.story,.run,.pal div,.chips li,.pre,.link,.buka,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+Math.min(i,12)*.18)+'s')}));
 // contoh: ?status=habis menampilkan versi undangan yang sudah tidak aktif
 if(new URLSearchParams(location.search).get('status')==='habis')t.classList.add('st-habis');
@@ -359,6 +368,18 @@ const unlock=()=>{if(ac&&ac.state!=='running'){unlocked=Date.now();ac.resume()}}
 music();
 if(ac)ac.resume();
 mulai.onclick=()=>go(1);
+// penutup: lempar bunga, lemparan ketiga membuka pesan
+const hujan=document.body.appendChild(Object.assign(document.createElement('div'),{id:'hujan'}));
+let lemparan=0;
+lempar.onclick=()=>{lemparan++;
+ const r=lempar.getBoundingClientRect(),warna=['#f5ecdc','#c29a58','#e8a39b','#fff'],bentuk=['\u273F','\u2740','\u2665'];
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<36;i++){const p=document.createElement('i');p.textContent=bentuk[i%3];
+  p.style.cssText='left:'+(r.left+r.width/2)+'px;top:'+r.top+'px;color:'+warna[i%4]+';font-size:'+(14+Math.random()*22)+'px';hujan.appendChild(p);
+  const x=(Math.random()-.5)*innerWidth*.9,y=-(90+Math.random()*innerHeight*.45),putar=(Math.random()-.5)*720;
+  p.animate([{transform:'translate(0,0)',opacity:1},{transform:'translate('+x*.7+'px,'+y+'px) rotate('+putar/2+'deg)',opacity:1,offset:.4},{transform:'translate('+x+'px,'+(y+innerHeight*.6)+'px) rotate('+putar+'deg)',opacity:0}],{duration:1500+Math.random()*900,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=()=>p.remove()}
+ if(ac)[74,78,81,86].forEach((m,i)=>INST.bell(ac,master,ac.currentTime+i*.07,m,.7,.1));
+ kata.textContent=lemparan===1?'Cieee, selamat ya (lagi)!':lemparan===2?'Sekali lagi, yang semangat.':'Ketuk di luar tombol untuk lanjut.';
+ if(lemparan>=3){document.querySelector('.rahasia').classList.add('buka-isi');lempar.innerHTML='Lempar lagi &#10047;'}};
 const paint=()=>document.querySelectorAll('.wishes').forEach(g=>{const k=getComputedStyle(g).gridTemplateColumns.split(' ').length;[...g.children].forEach((e,i)=>e.classList.toggle('alt',(i%k+Math.floor(i/k))%2===1))});
 addEventListener('resize',paint);paint();
 all.onclick=()=>{const l=list.querySelector('.wishes');if(!l.children.length)l.innerHTML=document.querySelector('.flow .wishes').innerHTML;list.hidden=false;paint();hold(true)};
@@ -371,7 +392,7 @@ const go=i=>{c=Math.max(0,Math.min(n-1,i));el=0;S.forEach((s,j)=>{s.classList.to
 const tick=now=>{if(last!==null&&!held){el+=Math.min(.1,(now-last)/1000);if(dur[c]){fill[c].style.width=Math.min(100,el/dur[c]*100)+'%';if(el>=dur[c])go(c+1)}count()}last=now;requestAnimationFrame(tick)};
 let y0=0,x0=0,t0=0,down=false;
 const hold=v=>{held=v;S[c].getAnimations({subtree:true}).forEach(a=>v?a.pause():a.play())};
-t.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,input,label,.card'))return;down=true;x0=e.clientX;y0=e.clientY;t0=Date.now();hold(true)});
+t.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,input,label,.card,.rahasia'))return;down=true;x0=e.clientX;y0=e.clientY;t0=Date.now();hold(true)});
 addEventListener('pointerup',e=>{if(!down)return;down=false;hold(false);const dy=e.clientY-y0;if(Math.abs(dy)>50)go(c+(dy<0?1:-1));else if(Date.now()-t0<300&&(!c||!fresh()))go(c+(c&&x0<innerWidth/3?-1:1))});
 addEventListener('pointercancel',()=>{down=false;hold(false)});
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||!list.hidden)return;if(['ArrowRight','ArrowDown'].includes(e.key))go(c+1);if(['ArrowLeft','ArrowUp'].includes(e.key))go(c-1);if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();hold(!held)}});
