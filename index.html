@@ -1170,10 +1170,10 @@ const ROWS=[
 ["QA-16","30 Des 2026","Home tidak menjelaskan cara pesan.","Tambah 4 langkah singkat: Pilih, Atur, Isi data, Ringkasan.","Home: bagian baru"],
 ["QA-17","30 Des 2026","Di HP, setelah digulir, Pesan Sekarang tersembunyi di menu. Tombol WhatsApp bulat juga menutupi teks.","Bar bawah yang menempel, berisi Pesan Sekarang dan WhatsApp.","Home (HP): bar bawah"],
 ["QA-18","30 Des 2026","Testimoni Rifa &amp; Bayu dan Ajeng &amp; Tirta sama persis kata per kata.","Cek teks aslinya, lalu pasang testimoni masing-masing.","Home: testimoni"],
-["QA-19","30 Des 2026","“Momen spesial” di bawah judul besar tidak bilang ini untuk lamaran atau nikah.","“Seserahan, undangan, mahar, sampai dokumentasi buat lamaran dan hari H-mu.”","Home: di bawah judul besar"],
-["QA-20","30 Des 2026","Teks Undangan Digital penuh istilah Inggris bertumpuk.","“Nyaman dibuka di HP. Nama tamu tampil di undangan, konfirmasi hadir terkumpul di satu halaman, link-nya tinggal kamu sebar.”","Home: Undangan Digital"],
-["QA-21","30 Des 2026","“WCC” tidak dijelaskan dan MC tidak diceritakan.","“Wedding Content Creator kami menangkap momen yang lewat dalam hitungan detik, siap kamu unggah. MC lamaran kami bikin acaramu hangat dan lancar.”","Home: WCC &amp; MC"],
-["QA-22","30 Des 2026","Di Hitung Budgetmu, “Menghitung produk” janggal dan huruf besarnya nyasar.","“Intip dulu biayanya tanpa chat admin. Pilih beberapa produk, ada potongan dan bonus gratis.” Tombol: “Cek perkiraan biayanya”.","Home: Hitung Budgetmu"],
+["QA-19","30 Des 2026","Kalimat “Semua kebutuhan momen spesialmu di satu tempat.” di bawah judul besar tidak diperlukan.","<b>Permintaan Vira.</b> Hapus kalimat itu, tanpa pengganti.","Home: di bawah judul besar"],
+["QA-20","30 Des 2026","Teks Undangan Digital penuh istilah Inggris bertumpuk.","<b>Permintaan Vira.</b> Ganti deskripsi menjadi: “Tiap tamu dapat link sendiri, lengkap dengan namanya. Konfirmasi hadir terkumpul di satu halaman, dan undangannya nyaman dibuka di HP.”","Home: Undangan Digital"],
+["QA-21","30 Des 2026","“WCC” tidak dijelaskan dan MC tidak diceritakan.","<b>Permintaan Vira.</b> Ganti deskripsi menjadi: “Kamu fokus menikmati acara, tim WCC kami yang menangkap momennya jadi foto dan video siap unggah. Untuk lamaran, ada juga MC kami yang memandu acaranya.”","Home: WCC &amp; MC"],
+["QA-22","30 Des 2026","Di Hitung Budgetmu, “Menghitung produk” janggal dan huruf besarnya nyasar.","<b>Permintaan Vira.</b> Hapus kalimat “Segera coba, klik tombol di bawah ini.”<br><br>Saran QA (belum diputuskan): “Intip dulu biayanya tanpa chat admin. Pilih beberapa produk, ada potongan dan bonus gratis.” Tombol: “Cek perkiraan biayanya”.","Home: Hitung Budgetmu"],
 ["QA-23","30 Des 2026","“Pengantin mempercayakan” kalimatnya menggantung. “Undangan disebarkan” kurang pas.","“Pasangan sudah percaya” dan “Undangan tersebar”.","Home: angka pencapaian"],
 ["QA-24","30 Des 2026","Empat tombol “Selengkapnya” kembar dan hambar.","“Lihat koleksi seserahan”, “Lihat contoh undangan”, “Lihat contoh frame”, “Lihat hasil liputan”.","Home: tombol produk"],
 ["QA-25","30 Des 2026","Kalimat di bawah “Apa Kata Mereka?” kaku.","“Cerita pasangan yang mempercayakan harinya ke Momento sejak 2021.”","Home: testimoni"],
@@ -1200,14 +1200,21 @@ const ROWS=[
 ["QA-46","30 Des 2026","“Takeover akun IG” dan “Raw HD unlimited” sulit dipahami orang awam.","“Konten tayang di IG-mu selagi acara jalan.” / “Semua file mentah HD jadi milikmu.”","WCC &amp; MC: yang didapat"],
 ["QA-47","30 Des 2026","Kata “Partner” diulang-ulang.","Cukup sekali: “Dikerjakan @ay.guideyou, partner kami. Pesannya tetap lewat Momento.”","WCC &amp; MC"],
 ["QA-48","30 Des 2026","“Benefit” dan “Siap memesan?” sama di semua halaman produk.","“Yang kamu dapat”. Penutup dibedakan tiap produk, misalnya “Sudah ketemu temanya?”","Semua halaman produk"],
-["QA-49","30 Des 2026","“Cek Tgl Ketersediaan”, “Tanyakan Admin”, “Konsultasi dengan admin” tidak seragam.","“Cek Tanggal” dan “Tanya Admin”.","Semua halaman produk: tombol"]
+["QA-49","30 Des 2026","“Cek Tgl Ketersediaan”, “Tanyakan Admin”, “Konsultasi dengan admin” tidak seragam.","“Cek Tanggal” dan “Tanya Admin”.","Semua halaman produk: tombol"],
+["QA-50","30 Des 2026","Judul besar di Home masih “Everything For Your Special Moments”.","<b>Permintaan Vira.</b> Ganti menjadi “Siapkan Harinya, Simpan Momennya”.","Home: judul besar (hero)"],
+["QA-51","30 Des 2026","Ada efek cahaya emas di kiri dan kanan bagian hero (dilingkari merah di gambar).","<b>Permintaan Vira.</b> Hilangkan efek cahaya emas di hero.","Home: hero"],
+["QA-52","30 Des 2026","Ada tombol “Lihat semua testimoni” yang tidak diperlukan.","<b>Permintaan Vira.</b> Hapus tombolnya. Menu Testimoni di navbar tetap ada.","Home: testimoni"],
+["QA-53","30 Des 2026","Tombol “Selengkapnya” memakai ikon panah.","<b>Permintaan Vira.</b> Hilangkan ikon panah di semua tombol “Selengkapnya”. Label tombol: lihat QA-24.","Home: tombol produk"],
+["QA-54","30 Des 2026","Deskripsi Sewa Seserahan belum menjelaskan bahwa yang disewa box dan hiasannya.","<b>Permintaan Vira.</b> Ganti deskripsi menjadi: “Barangnya dari kamu, box dan hiasannya dari kami. Sewa 3 sampai 11 box untuk lamaran atau nikah di Jadetabek. Workshop kami di Tangerang, bisa dikirim lewat Lalamove atau GoSend Car.”","Home: Sewa Seserahan"],
+["QA-55","30 Des 2026","Deskripsi Frame Mahar belum menyebut replika uang dan revisi desain.","<b>Permintaan Vira.</b> Ganti deskripsi menjadi: “Mahar yang dirangkai jadi pajangan untuk disimpan selamanya, sudah termasuk replika rupiah. Warnanya ikut tema nikahmu, revisi bebas sampai desainnya pas. Dikirim dari Tangerang lewat Paxel atau GoSend.”","Home: Frame Mahar"]
 ].map(([id,tgl,hasil,fix,hal,status="fix"])=>({id,tgl,hasil,fix,hal,status,att:[]}));
+ROWS.find(r=>r.id==="QA-51").att=["qa/QA-51-1.png"];
 /* Prioritas: nomor yang tidak disebut di sini = Sedang. */
-const TINGGI=[1,4,7,8,14,17,18,19,21,28,29,30,32,39,40,41],RENDAH=[9,10,13,15,23,25,38,45,47,48,49];
+const TINGGI=[1,4,7,8,14,17,18,19,21,28,29,30,32,39,40,41,50],RENDAH=[9,10,13,15,23,25,38,45,47,48,49,52,53];
 const PRI=[["Tinggi","qa-fix"],["Sedang","qa-prog"],["Rendah","muted"]];
 ROWS.forEach(r=>{const n=+r.id.slice(3);r.pri=TINGGI.includes(n)?0:RENDAH.includes(n)?2:1});
 /* Kategori tiap temuan. Temuan baru: tambahkan nomornya di sini. */
-const KAT={system:["QA-01","QA-02","QA-03","QA-04","QA-09","QA-35"],interface:["QA-05","QA-06","QA-11","QA-12","QA-14","QA-15","QA-16","QA-17","QA-28","QA-29","QA-30","QA-31","QA-32","QA-33","QA-34","QA-36","QA-37","QA-38"],copy:["QA-07","QA-08","QA-10","QA-13","QA-18","QA-19","QA-20","QA-21","QA-22","QA-23","QA-24","QA-25","QA-26","QA-27","QA-39","QA-40","QA-41","QA-42","QA-43","QA-44","QA-45","QA-46","QA-47","QA-48","QA-49"]};
+const KAT={system:["QA-01","QA-02","QA-03","QA-04","QA-09","QA-35"],interface:["QA-05","QA-06","QA-11","QA-12","QA-14","QA-15","QA-16","QA-17","QA-28","QA-29","QA-30","QA-31","QA-32","QA-33","QA-34","QA-36","QA-37","QA-38","QA-51","QA-52","QA-53"],copy:["QA-07","QA-08","QA-10","QA-13","QA-18","QA-19","QA-20","QA-21","QA-22","QA-23","QA-24","QA-25","QA-26","QA-27","QA-39","QA-40","QA-41","QA-42","QA-43","QA-44","QA-45","QA-46","QA-47","QA-48","QA-49","QA-50","QA-54","QA-55"]};
 const ST={fix:["To Fix","qa-fix"],progress:["On Progress","qa-prog"],done:["Done","qa-done"]},L=["No","Prioritas","Tgl","Deskripsi / hasil QA error","Seharusnya / perbaikan","Halaman / section","Status","Attachment"];
 const flt=document.getElementById("qa-flt");
 function draw(f){
