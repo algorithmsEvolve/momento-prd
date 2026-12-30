@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Umi | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Umi</h1>
+<p class="muted">Tipe Signature (undangan menyelam ke bawah laut: pembuka bergerak lalu parallax). Nama tema Umi, ide awalnya "Bawah Laut". Disetujui Vira 30 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="umi.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="umi.html" download>Unduh code jadi</a><a class="btn" href="umi-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 3,7 MB; gambar, musik, video, dan suara sudah tertanam). Semua gerak digambar di canvas, tanpa video pembuka. Huruf Fredoka, Cormorant Garamond, dan Hanken Grotesk dari Google Fonts.</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>page.html</code></td><td>Gaya, isi, data contoh, dan semua gerak. Media ditandai <code>{{nama}}</code>.</td></tr>
+<tr><td><code>assets/</code></td><td>Foto, video, musik, contoh rekaman, logo, dan gambar karang (<code>flora.json</code>).</td></tr>
+<tr><td><code>build.js</code></td><td>Menyatukan semuanya menjadi <code>out/index.html</code>.</td></tr>
+</table></div>
+<pre><code>node build.js</code></pre>
+
+<h2>2. Alur tamu</h2>
+<p>Sampul permukaan laut (nama mempelai, tanggal, "Halo, nama tamu"), tombol "Menyelam". Rekaman suara mempelai langsung berbunyi, kapal selam menyelam. Gambar <b>menahan di adegan nama</b> sampai rekaman hampir selesai, lalu lanjut ke isi tanpa potongan, dan musik menyala. Pembuka bisa dilewati.</p>
+<div class="scr"><table>
+<tr><th>Urutan isi</th><th>Isi</th></tr>
+<tr><td>1. Mempelai</td><td>Dua gelembung foto berbingkai karang, nama dan orang tua.</td></tr>
+<tr><td>2. Semakin Dalam</td><td>Cerita menurut kedalaman: garis tengah dengan titik yang menyala saat digulir, empat kejadian berselang kiri dan kanan dengan ikon bulat (SVG di dalam halaman), ditutup kerang mutiara. Tombol Ketuk mutiaranya memunculkan pesan hari akad.</td></tr>
+<tr><td>3. Saat Bahagia</td><td>Kalender, hitung mundur, Akad dan Resepsi.</td></tr>
+<tr><td>4. Alamat Asli</td><td>Buka peta dan salin alamat.</td></tr>
+<tr><td>5. Galeri Kami</td><td>10 foto dalam 4 gelembung (atas, bawah, atas, bawah), satu meletus dan berganti tiap 5 detik. Video besar di bawahnya.</td></tr>
+<tr><td>6. Kutunggu Kau Datang</td><td>RSVP.</td></tr>
+<tr><td>7. Surat dalam Botol</td><td>Ucapan tamu.</td></tr>
+<tr><td>8. Kado Terindah</td><td>Rekening, alamat kirim, 6 online wedding gift.</td></tr>
+<tr><td>9. Jangan Lupa</td><td>Dress code, Add Yours, salam penutup, logo Momento.</td></tr>
+</table></div>
+
+<h2>3. Aturan gerak dan tampilan</h2>
+<ul>
+<li><b>Suara harus dimulai di dalam ketukan "Menyelam"</b> (aturan putar otomatis browser). Jangan dipindah ke setelah animasi.</li>
+<li>Tulisan saat rekaman: "Pesan suara dari kami" dan "Nyalakan volume ya". Tidak ada kartu pesan suara di isi; untuk mendengar lagi, tamu memuat ulang halaman.</li>
+<li>Kapal selam kecil mengikuti gulir. Di HP (di bawah 700px) lebih besar, agak naik, dan menepi ke kanan di ujung halaman supaya tidak menutupi logo.</li>
+<li>Indikator kedalaman di kiri bawah, tombol musik di kanan bawah.</li>
+<li>Desktop memenuhi layar penuh; HP responsif, tombol alamat diberi jarak.</li>
+<li>Hiasan tidak boleh menutupi nama mempelai.</li>
+</ul>
+
+<h2>4. Peta code (page.html)</h2>
+<div class="scr"><table>
+<tr><th>Fungsi</th><th>Tugas</th></tr>
+<tr><td><code>film</code>, <code>siapIsi</code>, <code>masuk</code></td><td>Pembuka, penahanan selama rekaman, lalu pindah ke isi.</td></tr>
+<tr><td><code>bukaSuara</code></td><td>Memutar rekaman; musik menyusul sesudahnya.</td></tr>
+<tr><td><code>ikutScroll</code>, <code>gambarKapal</code>, <code>spriteKapal</code></td><td>Kapal selam yang mengikuti gulir.</td></tr>
+<tr><td><code>dasarLaut</code>, <code>tanam</code>, <code>aturTaman</code>, <code>batuDasar</code>, <code>siapkanFlora</code></td><td>Karang dan dasar laut.</td></tr>
+<tr><td><code>hiasMempelai</code></td><td>Bingkai karang foto mempelai.</td></tr>
+<tr><td><code>mekarGaleri</code>, <code>letuskan</code>, <code>percik</code></td><td>Galeri gelembung dan letusannya.</td></tr>
+<tr><td><code>jangkar</code>, <code>peti</code>, <code>paus</code>, <code>ubur</code></td><td>Hiasan dan biota.</td></tr>
+</table></div>
+
+<h2>5. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai, 10 foto galeri, video, cerita, acara dan tanggal, lokasi dan tautan peta, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman suara mempelai, musik, Add Yours dan dress code. Sebagian data masih ditulis langsung di <code>page.html</code>.</p>
+
+<h2>6. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di sampul. <code>?senyap</code> mematikan semua suara, hanya untuk uji.</p>
+
+<h2>7. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP hanya menampilkan pemberitahuan dan ucapan hanya muncul sementara di layar. Keduanya harus disambung ke server.</li>
+<li>Rekaman masih suara komputer contoh (sekitar 10 detik). Ganti dengan rekaman asli mempelai; lama penahanan mengikuti panjang rekaman.</li>
+<li>Lagu, foto, video, nama, alamat, rekening, dan barang hadiah adalah contoh. Ganti dan pastikan hak pakainya.</li>
+<li>Gambar karang diambil dari lembar ilustrasi Ernst Haeckel (Kunstformen der Natur) di Wikimedia Commons, lalu diwarnai.</li>
+<li>Belum diuji di HP asli.</li>
+</ul>
+
+<h2>8. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Ketuk "Menyelam": rekaman langsung berbunyi, gambar menahan, lalu lanjut dan musik menyala.</li>
+<li>Gulir sampai ujung: kapal mengikuti dan tidak menutupi logo.</li>
+<li>Galeri berganti tiap 5 detik, video diputar, salin rekening dan alamat, tautan peta.</li>
+<li>Kirim RSVP dan ucapan, pastikan masuk ke server.</li>
+</ul>
+</body>
+</html>
