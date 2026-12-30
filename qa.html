@@ -40,10 +40,18 @@ td{font-size:14.5px}td:nth-child(-n+2){white-space:nowrap}
 <p>Daftar temuan QA website momento.web.id. <a href="index.html">Kembali ke Knowledge Base</a></p>
 <p>Status: <span class="st st-fix">To Fix</span> perlu dibetulkan &nbsp; <span class="st st-prog">On Progress</span> sedang dikerjakan &nbsp; <span class="st st-done">Done</span> sudah tayang dan dicek ulang.</p>
 <div class="flt" id="flt" role="group" aria-label="Saring status"></div>
-<div class="tbl"><table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h3 id="system">System <span class="muted" id="n-system"></span></h3>
+<p class="muted">Perilaku, hitungan, dan hal teknis.</p>
+<div class="tbl"><table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="rows-system"></tbody></table></div>
+<h3 id="interface">Interface <span class="muted" id="n-interface"></span></h3>
+<p class="muted">Tampilan dan alur di layar.</p>
+<div class="tbl"><table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="rows-interface"></tbody></table></div>
+<h3 id="copy">Copywriter <span class="muted" id="n-copy"></span></h3>
+<p class="muted">Tulisan dan isi teks.</p>
+<div class="tbl"><table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="rows-copy"></tbody></table></div>
 </div></main></div>
 <script>
-/* Tambah temuan: satu baris di ROWS. status: "fix" | "progress" | "done". att: daftar gambar di folder qa/, mis. ["qa/QA-01-1.png"]. */
+/* Tambah temuan: satu baris di ROWS dan nomornya di KAT. status: "fix" | "progress" | "done". att: daftar gambar di folder qa/, mis. ["qa/QA-01-1.png"]. */
 const ROWS=[
 ["QA-01","30 Des 2026","Paket Gold: kartu menulis bonus Rp240rb, total setelah dipilih Rp190rb.","Angka sama sejak awal karena replika mahar Rp50rb dihitung penuh. Gold dan Platinum Rp240rb, Diamond Rp290rb. Ringkasan dan total menulis persis seperti di kartu (lihat QA-08). Total Platinum dan Diamond belum dicek. <b>PRD 3.2 F42.</b>","Harga dan Pemesanan: paket bundling"],
 ["QA-02","30 Des 2026","Link yang dibagikan tidak punya gambar preview di Beranda dan Harga. Di Pesan dan FAQ gambarnya error 404.","Pasang gambar preview yang terbuka di keempat halaman. <b>PRD 3.2 F42.</b>","Beranda, Harga, Pesan, FAQ: preview link"],
@@ -57,13 +65,33 @@ const ROWS=[
 ["QA-10","30 Des 2026","Format harga tidak seragam: <code>Rp779.000</code> dan <code>Rp. 779.000</code>.","Seragamkan jadi <code>Rp779.000</code>.","Halaman yang menampilkan harga"],
 ["QA-11","30 Des 2026","Tombol suara video dan sebagian teks kekecilan.","Perbesar teks dan tombol suara.","Video dan teks kecil"],
 ["QA-12","30 Des 2026","Kolom login berisiko membuat iPhone otomatis nge-zoom (belum dicoba di iPhone asli).","Huruf di kolom isian minimal 16px.","Layar masuk (login)"],
-["QA-13","30 Des 2026","Tertulis \"Ingat saya di HP ini\" walau dibuka di laptop, dan manfaat dashboard hanya menyebut tamu, RSVP, dan ucapan.","\"Ingat saya di perangkat ini\" dan \"Progres pesanan, tagihan, sampai RSVP dalam satu dashboard\".","Layar masuk (login)"]
+["QA-13","30 Des 2026","Tertulis \"Ingat saya di HP ini\" walau dibuka di laptop, dan manfaat dashboard hanya menyebut tamu, RSVP, dan ucapan.","\"Ingat saya di perangkat ini\" dan \"Progres pesanan, tagihan, sampai RSVP dalam satu dashboard\".","Layar masuk (login)"],
+["QA-14","30 Des 2026","Di HP, Undangan Digital dipaksa dua kolom. Teksnya sempit dan contoh undangan terpotong.","Susun atas bawah: teks dulu, contoh undangan di bawahnya.","Home (HP): Undangan Digital"],
+["QA-15","30 Des 2026","Home tidak menampilkan harga sama sekali.","<b>Menunggu keputusan, saran: tunda.</b> Kalau dipakai: tulis “mulai Rp…” per produk, angkanya sama persis dengan daftar harga.","Home: kartu produk"],
+["QA-16","30 Des 2026","Home tidak menjelaskan cara pesan.","Tambah 4 langkah singkat: Pilih, Atur, Isi data, Ringkasan.","Home: bagian baru"],
+["QA-17","30 Des 2026","Di HP, setelah digulir, Pesan Sekarang tersembunyi di menu. Tombol WhatsApp bulat juga menutupi teks.","Bar bawah yang menempel, berisi Pesan Sekarang dan WhatsApp.","Home (HP): bar bawah"],
+["QA-18","30 Des 2026","Testimoni Rifa &amp; Bayu dan Ajeng &amp; Tirta sama persis kata per kata.","Cek teks aslinya, lalu pasang testimoni masing-masing.","Home: testimoni"],
+["QA-19","30 Des 2026","“Momen spesial” di bawah judul besar tidak bilang ini untuk lamaran atau nikah.","“Seserahan, undangan, mahar, sampai dokumentasi buat lamaran dan hari H-mu.”","Home: di bawah judul besar"],
+["QA-20","30 Des 2026","Teks Undangan Digital penuh istilah Inggris bertumpuk.","“Nyaman dibuka di HP. Nama tamu tampil di undangan, konfirmasi hadir terkumpul di satu halaman, link-nya tinggal kamu sebar.”","Home: Undangan Digital"],
+["QA-21","30 Des 2026","“WCC” tidak dijelaskan dan MC tidak diceritakan.","“Wedding Content Creator kami menangkap momen yang lewat dalam hitungan detik, siap kamu unggah. MC kami bikin acaramu hangat dan lancar.”","Home: WCC &amp; MC"],
+["QA-22","30 Des 2026","Di Hitung Budgetmu, “Menghitung produk” janggal dan huruf besarnya nyasar.","“Intip dulu biayanya tanpa chat admin. Pilih beberapa produk, ada potongan dan bonus gratis.” Tombol: “Cek perkiraan biayanya”.","Home: Hitung Budgetmu"],
+["QA-23","30 Des 2026","“Pengantin mempercayakan” kalimatnya menggantung. “Undangan disebarkan” kurang pas.","“Pasangan sudah percaya” dan “Undangan tersebar”.","Home: angka pencapaian"],
+["QA-24","30 Des 2026","Empat tombol “Selengkapnya” kembar dan hambar.","“Lihat koleksi seserahan”, “Lihat contoh undangan”, “Lihat contoh frame”, “Lihat hasil liputan”.","Home: tombol produk"],
+["QA-25","30 Des 2026","Kalimat di bawah “Apa Kata Mereka?” kaku.","“Cerita pasangan yang mempercayakan harinya ke Momento sejak 2021.”","Home: testimoni"],
+["QA-26","30 Des 2026","Salah ketik “Bouqet” di bagian bawah halaman. Keepsake, Bouquet, dan Bride Assistant disebut di sana, tapi tidak ada di menu Produk.","Ejaan jadi “Bouquet”. <b>Menunggu keputusan:</b> kalau tiga layanan itu tidak dijual lagi, hapus; kalau masih dijual, beri tempat di menu Produk.","Home: bagian bawah halaman"],
+["QA-27","30 Des 2026","Teks pratinjau saat link dibagikan, “Autentik dan kreatif”, tidak bilang jualan apa.","“Sewa seserahan, undangan digital, frame mahar, WCC &amp; MC untuk lamaran dan pernikahanmu.”","Home: preview link"]
 ].map(([id,tgl,hasil,fix,hal])=>({id,tgl,hasil,fix,hal,status:"fix",att:[]}));
+/* Kategori tiap temuan. Temuan baru: tambahkan nomornya di sini. */
+const KAT={system:["QA-01","QA-02","QA-03","QA-04","QA-09"],interface:["QA-05","QA-06","QA-11","QA-12","QA-14","QA-15","QA-16","QA-17"],copy:["QA-07","QA-08","QA-10","QA-13","QA-18","QA-19","QA-20","QA-21","QA-22","QA-23","QA-24","QA-25","QA-26","QA-27"]};
 const ST={fix:["To Fix","st-fix"],progress:["On Progress","st-prog"],done:["Done","st-done"]};
-const body=document.getElementById("rows"),flt=document.getElementById("flt");
+const flt=document.getElementById("flt");
 function draw(f){
   const list=ROWS.filter(r=>f==="all"||r.status===f);
-  body.innerHTML=list.map(r=>`<tr><td><b>${r.id}</b></td><td>${r.tgl}</td><td>${r.hasil}</td><td>${r.fix}</td><td>${r.hal}</td><td><span class="st ${ST[r.status][1]}">${ST[r.status][0]}</span></td><td class="att">${r.att.map((s,i)=>`<a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="Screenshot ${r.id} nomor ${i+1}" loading="lazy"></a>`).join("")||'<span class="muted">-</span>'}</td></tr>`).join("")||'<tr><td colspan="7" class="muted">Belum ada temuan dengan status ini.</td></tr>';
+  for(const [k,ids] of Object.entries(KAT)){
+  const sub=list.filter(r=>ids.includes(r.id));
+  document.getElementById("n-"+k).textContent="("+sub.length+")";
+  document.getElementById("rows-"+k).innerHTML=sub.map(r=>`<tr><td><b>${r.id}</b></td><td>${r.tgl}</td><td>${r.hasil}</td><td>${r.fix}</td><td>${r.hal}</td><td><span class="st ${ST[r.status][1]}">${ST[r.status][0]}</span></td><td class="att">${r.att.map((s,i)=>`<a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="Screenshot ${r.id} nomor ${i+1}" loading="lazy"></a>`).join("")||'<span class="muted">-</span>'}</td></tr>`).join("")||'<tr><td colspan="7" class="muted">Belum ada temuan dengan status ini.</td></tr>';
+  }
   flt.innerHTML=[["all","Semua"],...Object.entries(ST).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${n} (${k==="all"?ROWS.length:ROWS.filter(r=>r.status===k).length})</button>`).join("");
 }
 flt.addEventListener("click",e=>{const b=e.target.closest("button");if(b){draw(b.dataset.f);flt.querySelector(`[data-f="${b.dataset.f}"]`).focus()}});
