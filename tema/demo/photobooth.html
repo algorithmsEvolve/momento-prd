@@ -85,10 +85,9 @@ body:not(.lebar) #gulir{border-inline:12px solid #4a0a12;border-image:url(data:i
 .jepretan{display:grid;width:min(250px,80%);padding:0;rotate:-2.5deg;overflow:hidden;box-shadow:0 14px 28px rgba(40,10,5,.35)}
 .orang+.orang .jepretan{rotate:2.5deg}
 .jepretan>span{grid-area:1/1}
-.polaroid{display:grid;background:var(--kertas);padding:10px 10px 0;color:var(--tinta)}
+.polaroid{display:grid;background:var(--kertas);padding:10px}
 .polaroid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 0;filter:sepia(1) brightness(1.9) contrast(.2)}
-.polaroid>span{font:16px Tik,monospace;padding:8px 0 16px}
-.tutup{display:grid;place-content:center;justify-items:center;gap:14px;background:repeating-linear-gradient(90deg,#8d1a27 0 18px,#5d0d16 30px,#8d1a27 44px);color:var(--krem);font:18px Tik,monospace;z-index:1;transition:translate .8s cubic-bezier(.6,0,.3,1),visibility 0s .8s}
+.tutup{display:grid;place-content:center;justify-items:center;background:repeating-linear-gradient(90deg,#8d1a27 0 18px,#5d0d16 30px,#8d1a27 44px);z-index:1;transition:translate .8s cubic-bezier(.6,0,.3,1),visibility 0s .8s}
 .tutup b{width:74px;height:74px;border-radius:50%;background:var(--krem);border:6px solid var(--emas);box-shadow:0 0 0 4px var(--tinta),0 8px 14px rgba(0,0,0,.5);animation:denyut 1.6s ease-in-out infinite}
 @keyframes denyut{50%{scale:.88}}
 .jepretan.jadi{cursor:default}
@@ -188,7 +187,7 @@ textarea.isian{resize:vertical;min-height:76px}
 .plat span{font-size:14px;letter-spacing:3px}
 #koin{width:64px;height:64px;border-radius:50%;touch-action:none;cursor:grab;position:relative;z-index:5;background:radial-gradient(circle at 34% 30%,#fff0bd,#d9ab45 55%,#8f6a1d);border:4px double #7a5a17;color:#4a3208;font:400 17px Papan,serif;box-shadow:0 8px 14px rgba(0,0,0,.6);animation:ajak 1.6s ease-in-out infinite;user-select:none}
 #koin.pegang{animation:none;cursor:grabbing}
-#koin.jatuh{animation:none;transition:translate .35s ease-in,scale .25s .3s,opacity .2s .4s;scale:.15;opacity:0}
+#koin.jatuh{animation:none;pointer-events:none}
 @keyframes ajak{50%{transform:translateY(-9px)}}
 .mesinkoin .tautan{color:#ffe9b0;background:rgba(0,0,0,.45);border-radius:30px;padding:0 14px}
 .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
@@ -254,8 +253,8 @@ body.lebar .dua{grid-template-columns:1fr 1fr;align-items:start}
 <div class="kepala"><p class="no">JEPRETAN 1</p><h2>Mempelai</h2></div>
 <div class="isi"><p class="kutip">“Dari semua kebetulan, kamu yang paling ingin kami sebut takdir.”</p>
 <div class="duo">
-<figure class="orang"><button type="button" class="jepretan" aria-label="Jepret foto Alya"><span class="polaroid"><img data-foto="alya" alt="Alya"><span>No. 1 ALYA</span></span><span class="tutup"><b></b><span>Jepret Alya</span></span></button><figcaption><h3>Alya</h3><p><b>Alya Kirana</b><br>Putri kedua dari<br>Bapak Wira &amp; Ibu Ratna</p></figcaption></figure>
-<figure class="orang"><button type="button" class="jepretan" aria-label="Jepret foto Raka"><span class="polaroid"><img data-foto="raka" alt="Raka"><span>No. 2 RAKA</span></span><span class="tutup"><b></b><span>Jepret Raka</span></span></button><figcaption><h3>Raka</h3><p><b>Raka Pratama</b><br>Putra pertama dari<br>Bapak Hadi &amp; Ibu Sari</p></figcaption></figure>
+<figure class="orang"><button type="button" class="jepretan" aria-label="Jepret foto Alya"><span class="polaroid"><img data-foto="alya" alt="Alya"></span><span class="tutup"><b></b></span></button><figcaption><h3>Alya</h3><p><b>Alya Kirana</b><br>Putri kedua dari<br>Bapak Wira &amp; Ibu Ratna</p></figcaption></figure>
+<figure class="orang"><button type="button" class="jepretan" aria-label="Jepret foto Raka"><span class="polaroid"><img data-foto="raka" alt="Raka"></span><span class="tutup"><b></b></span></button><figcaption><h3>Raka</h3><p><b>Raka Pratama</b><br>Putra pertama dari<br>Bapak Hadi &amp; Ibu Sari</p></figcaption></figure>
 </div></div>
 </section>
 <section class="bagian" id="h-cerita" data-judul="Cerita Kita" data-foto-panggung="jalan">
@@ -413,7 +412,7 @@ musik.onplay = () => { hentiMemo(); segarSuara(); }; musik.onpause = segarSuara;
 
 $('#tBuka').onclick = () => {
   if ($('#masuk').classList.contains('pergi')) return;
-  mulaiSuara(); $('#booth').hidden = false; $('#masuk').classList.add('pergi');
+  if (!koinMasuk) mulaiSuara(); $('#booth').hidden = false; $('#masuk').classList.add('pergi');
   setTimeout(() => { kilat(); periksa(); }, 1400);
   setTimeout(() => $('#masuk').hidden = true, 2100);
 };
@@ -572,13 +571,27 @@ addEventListener('resize', periksa);
 /* ---------- koin: geser ke celah atau ketuk, tirai terbuka ---------- */
 const koin = $('#koin');
 let koinAwal = null, koinMasuk = false;
-function masukKoin() {
+async function masukKoin() {
   if (koinMasuk) return; koinMasuk = true;
+  mulaiSuara(); /* dipanggil langsung di ketukan supaya suara boleh menyala */
   const k = koin.getBoundingClientRect(), c = $('#celah').getBoundingClientRect();
   const [gx, gy] = (koin.style.translate || '0px 0px').split(' ').map(v => parseFloat(v) || 0);
-  koin.classList.add('jatuh');
-  koin.style.translate = `${gx + c.left + c.width / 2 - k.left - k.width / 2}px ${(gy || 0) + c.top + c.height / 2 - k.top - k.height / 2}px`;
-  $('#tBuka').click(); /* dipanggil langsung di ketukan supaya suara boleh menyala */
+  koin.classList.add('jatuh'); /* goyang ajakan berhenti, jadi ukur ulang posisi diamnya */
+  const d = koin.getBoundingClientRect(), r = d.height;
+  const awal = [gx + k.left - d.left, gy + k.top - d.top];
+  const x = gx + c.left + c.width / 2 - d.left - d.width / 2, y = gy + c.top + c.height / 2 - d.bottom; /* tepi bawah koin pas di lubang */
+  const pos = (a, b) => `${a}px ${b}px`, potong = s => `inset(-30px -30px ${s} -30px)`;
+  const gerak = (kf, lama, easing) => koin.animate(kf, { duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : lama, easing, fill: 'forwards' }).finished;
+  /* 1. melayang ke atas celah, 2. masuk pelan lalu jatuh, 3. pelat bergetar */
+  await gerak([{ translate: pos(...awal) }, { translate: pos(x, y - 22), offset: .8 }, { translate: pos(x, y) }], 520, 'cubic-bezier(.3,.6,.3,1)');
+  await gerak([{ translate: pos(x, y), clipPath: potong('0px') }, { translate: pos(x, y + r * .3), clipPath: potong(r * .3 + 'px') }], 260, 'ease-out');
+  await tunggu(120);
+  await gerak([{ translate: pos(x, y + r * .3), clipPath: potong(r * .3 + 'px') }, { translate: pos(x, y + r), clipPath: potong(r + 'px') }], 260, 'cubic-bezier(.55,0,.9,.5)');
+  koin.style.visibility = 'hidden';
+  navigator.vibrate?.(30);
+  await $('.plat').animate([{ translate: '0 0' }, { translate: '0 4px' }, { translate: '0 -1px' }, { translate: '0 0' }], { duration: 260 }).finished;
+  await tunggu(150);
+  $('#tBuka').click();
 }
 koin.onpointerdown = e => { if (koinMasuk) return; koinAwal = [e.clientX, e.clientY]; koin.setPointerCapture(e.pointerId); koin.classList.add('pegang'); };
 koin.onpointermove = e => { if (koinAwal && !koinMasuk) koin.style.translate = `${e.clientX - koinAwal[0]}px ${e.clientY - koinAwal[1]}px`; };
