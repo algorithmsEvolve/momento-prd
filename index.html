@@ -846,6 +846,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris setiap ada perubahan di web yang menyentuh isi PRD, sekaligus menyebut bagian PRD yang sudah disesuaikan. Halaman ini hanya catatan. Pertanyaan tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
 <table>
   <tr><th>Tanggal</th><th>Bagian web</th><th>Perubahan di web</th><th>Yang disesuaikan di PRD</th><th>Status</th></tr>
+  <tr><td>30 Des 2026</td><td>Client Page, menu; wizard undangan digital, pratinjau tema</td><td>Menu <b>Pesan</b> dihapus dari Client Page dan <b>Semua pesanan</b> menjadi <b>Pesanan</b> (bilah bawah HP: Beranda, Pesanan, Estimasi, Undangan, Profil). Pesanan baru dibuat dari tombol "Buat pesanan" di menu Pesanan. Perbaikan: menu bawah pada pratinjau tema (misalnya Botan) tidak lagi ikut menggulir halaman wizard. Keputusan Bar 30 Des.</td><td>Bagian <b>9 · Client Page</b>: Pembagian Fitur, catatan tombol Pesan, spesifikasi layar 2, serta wireframe HP dan laptop. Perbaikan pratinjau tidak mengubah aturan PRD.</td><td>Tayang 30 Des 2026 (commit <code>dcf265b</code>)</td></tr>
   <tr><td>30 Des 2026</td><td>Client Page, Semua pesanan dan menu pesanan</td><td><b>Semua pesanan</b> sekarang berupa daftar berisi status, acara, progres, dan pembayaran tiap pesanan, dibedakan dari Beranda. Tombol <b>Buat pesanan</b> hanya ada di daftar ini, tidak di Beranda. Menu satu pesanan (Beranda, Invoice, Data, Riwayat, Tamu) menjadi <b>tab di halaman pesanan</b>; menu utama tidak lagi berganti. Keputusan Bar 30 Des.</td><td>Bagian <b>9 · Client Page</b>: baris baru "Beranda akun dan menu" di Pembagian Fitur, catatan tombol Pesan, spesifikasi layar 2 dan 3, serta wireframe HP dan laptop (daftar Semua pesanan, tab pesanan, menu utama tetap). Form Pemesanan: label "(opsional)" pada Tahu Momento dari mana, dan contoh tema terbuka di tab baru.</td><td>Tayang 30 Des 2026 (commit <code>9b43df4</code>)</td></tr>
   <tr><td>30 Des 2026</td><td>Client Page, menu</td><td>Menu <b>Semua pesanan</b> sekarang selalu ada di bawah Beranda, juga saat pesanannya baru 1 atau belum ada. Di laptop ada di sidebar, di HP ada di menu akun (kanan atas); bilah bawah tidak berubah.</td><td>Sudah, disesuaikan Maomao 30 Des (lihat baris teratas).</td><td>Tayang 30 Des 2026 (commit <code>7c1cd68</code>)</td></tr>
   <tr><td>29 Des 2026</td><td>Client Page, Beranda dan Semua pesanan</td><td><b>Daftar pesanan sekarang selalu tampil</b>, juga saat pesanannya baru 1 atau belum ada. Beranda tidak lagi langsung melompat ke detail pesanan. Tombol <b>Buat pesanan</b> ada di kanan atas daftar (menggantikan "Pesan lagi" di bawah daftar). Kalau belum ada pesanan, tampil "Belum ada pesanan" beserta pilihan produk. Teks dan gambar di halaman Panduan ikut disesuaikan.</td><td>Sudah, disesuaikan Maomao 30 Des (lihat baris teratas). Keputusan Bar 29 Des.</td><td>Tayang 29 Des 2026 (commit <code>ca4f5bf</code>)</td></tr>
@@ -9594,7 +9595,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <p>Satu halaman untuk semua info pesanan client: <b>momento.web.id/client</b>, masuk dengan akun Google atau email + password (<a href="#login">9.2</a>). Menu produk yang belum dipesan tetap tampil, tapi kosong dan berisi info produk serta tombol pesan, supaya client tertarik menambah produk.</p>
 <table><colgroup><col style="width:17%"><col style="width:46%"><col></colgroup>
   <tr><th>Fitur</th><th>Kalau sudah pesan</th><th>Kalau belum pesan</th></tr>
-  <tr><td>Beranda akun dan menu</td><td>Beranda akun berisi kartu tiap pesanan (juga saat hanya satu), lalu "Pesan lagi" dan "Tanya admin". Menu utama sama di semua halaman: Beranda, Semua pesanan, Pesan, Produk, Estimasi, Undangan Saya, Profil (bilah bawah HP: Beranda, Pesan, Estimasi, Undangan, Profil). Menu satu pesanan tampil sebagai tab di halaman pesanannya.</td><td>Beranda kosong. Menu utama sama.</td></tr>
+  <tr><td>Beranda akun dan menu</td><td>Beranda akun berisi kartu tiap pesanan (juga saat hanya satu), lalu "Pesan lagi" dan "Tanya admin". Menu utama sama di semua halaman: Beranda, Pesanan, Produk, Estimasi, Undangan Saya, Profil (bilah bawah HP: Beranda, Pesanan, Estimasi, Undangan, Profil). Tidak ada menu Pesan: pesanan baru dibuat dari tombol "Buat pesanan" di menu Pesanan. Menu satu pesanan tampil sebagai tab di halaman pesanannya.</td><td>Beranda kosong. Menu utama sama.</td></tr>
   <tr><td>Tracking Pesanan</td><td>Beranda pesanan: nama mempelai, tanggal acara, hitung mundur, "Perlu tindakanmu", kartu status per produk (<a href="#st-prod">status produksi</a>).</td><td>Dashboard kosong: kartu produk, paket bundling, tombol Pesan.</td></tr>
   <tr><td>Data General</td><td>Data mempelai, orang tua, dan acara. Diisi sekali, dipakai semua produk (<a href="#f-general">9.2</a>).</td><td>Kosong, terisi otomatis saat pesan.</td></tr>
   <tr><td>Undangan Digital</td><td>Status, link undangan, form isi data, lihat draft, add-on.</td><td>Info tipe dan tema, tombol <b>Coba undangan</b> (<a href="#coba">aturan</a>) dan Pesan.</td></tr>
@@ -9606,7 +9607,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
   <tr><td>History Pesanan</td><td>Revisi, perubahan, dan request client (dari WA, telepon, atau datang langsung) yang dicatat admin, plus catatan otomatis (status, pembayaran, form dikirim).</td><td>Kosong.</td></tr>
   <tr><td>Notifikasi</td><td>Lonceng di semua halaman dashboard. Setiap aksi admin pada pesanan memberi tahu client, dengan tautan ke halaman terkait. Saat dashboard dibuka, tiap notifikasi yang belum dibaca muncul sebagai pop-up <b>sekali saja</b>: setelah ditutup, atau daftarnya sudah dibuka lewat lonceng, tidak muncul lagi. Catatan internal admin tidak pernah dikirim.</td><td>Lonceng tetap ada, daftarnya kosong.</td></tr>
 </table>
-<div class="note">Tombol Pesan dari Client Page membuka halaman Pemesanan di dalam Client Page (<b>momento.web.id/client/pesan</b>): sidebar di laptop dan bilah bawah di HP tetap tampil. Dari halaman Harga dan halaman publik lain tetap satu halaman penuh di <b>momento.web.id/pesan</b>. Pesanan tambahan tampil sebagai invoice terpisah di akun yang sama.</div>
+<div class="note">Tombol "Buat pesanan", "Pesan lagi", dan "Pesan" di produk pada Client Page membuka halaman Pemesanan di dalam Client Page (<b>momento.web.id/client/pesan</b>): sidebar di laptop dan bilah bawah di HP tetap tampil. Dari halaman Harga dan halaman publik lain tetap satu halaman penuh di <b>momento.web.id/pesan</b>. Pesanan tambahan tampil sebagai invoice terpisah di akun yang sama.</div>
 
 <h4 id="st-prod">Status produksi (sementara)</h4>
 <p>Kartu status per produk di Beranda pesanan mengikuti urutan ini. Paket mengikuti jenis undangan di dalamnya. WCC dan MC tidak punya status, hanya kartu info partner.</p>
@@ -9663,7 +9664,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
   <tr><td>1 · Masuk</td><td>Tombol "Masuk dengan Google" atau form email + password, HP diingat 30 hari. Client tanpa pesanan masuk ke dashboard kosong berisi section produk dan tombol pesan. Rincian di <a href="#login">9.2</a>.</td></tr>
-  <tr><td>2 · Semua pesanan</td><td>Selalu tampil dari menu <b>Semua pesanan</b>, juga saat pesanannya baru satu atau belum ada. Daftar dibagi Berjalan dan Selesai beserta jumlahnya. Tiap baris: nama pesanan, nomor, jenis produk, status, acara (tanggal, hitung mundur atau "Sudah lewat", kota), progres, dan pembayaran (sisa atau lunas). Label: Menunggu pembayaran, Menunggu konfirmasi, Terkonfirmasi, Belum lunas, Lunas, Selesai, Ditolak, Batas transfer lewat, Dibatalkan. Tombol "Buat pesanan" di kanan atas. Kosong: "Belum ada pesanan". Login mendarat di Beranda akun (kartu tiap pesanan), bukan langsung ke detail pesanan.</td></tr>
+  <tr><td>2 · Pesanan</td><td>Selalu tampil dari menu <b>Pesanan</b>, juga saat pesanannya baru satu atau belum ada. Daftar dibagi Berjalan dan Selesai beserta jumlahnya. Tiap baris: nama pesanan, nomor, jenis produk, status, acara (tanggal, hitung mundur atau "Sudah lewat", kota), progres, dan pembayaran (sisa atau lunas). Label: Menunggu pembayaran, Menunggu konfirmasi, Terkonfirmasi, Belum lunas, Lunas, Selesai, Ditolak, Batas transfer lewat, Dibatalkan. Tombol "Buat pesanan" di kanan atas. Kosong: "Belum ada pesanan". Login mendarat di Beranda akun (kartu tiap pesanan), bukan langsung ke detail pesanan.</td></tr>
   <tr><td>3 · Beranda pesanan</td><td>Nama mempelai, tanggal acara, hitung mundur. "Perlu tindakanmu" (isi data, lunasi, cek barang, lihat draft, konfirmasi foto), hanya muncul kalau ada. Kartu status per produk dengan langkah (daftar status <a href="#st-prod">status produksi</a>). WCC/MC hanya kartu info partner tanpa status. Catatan riwayat terbaru. Tab di bawah kepala pesanan: Beranda, Invoice, Data, Riwayat, plus Tamu kalau pesanan berisi undangan digital. Menu utama (sidebar atau bilah bawah) tidak berubah.</td></tr>
   <tr><td>4 · Detail produk</td><td>Template sama untuk semua produk: status bertanggal, info khusus (Seserahan: jadwal sampai, batas susulan, ambil, kembali; Undangan: link, lihat draft, kirim revisi via WA; Mahar: lihat desain, kirim/ambil, kurir). WCC/MC tidak punya halaman detail, foto hasil (Mahar dan Seserahan), tombol lihat data.</td></tr>
   <tr><td>5 · Cek barang seserahan</td><td>Per bagian/box sesuai daftar barang di form. Tiap bagian: 1 sampai 3 foto gabungan, lalu nama barang, merek, jumlah. Tanda per barang: sesuai, ada catatan, kurang (diterima &lt; jumlah di form), menyusul. Ringkasan jumlah per tanda di atas, plus batas antar susulan (H-3 sebelum ambil). Client centang "Daftar ini sesuai" sebagai pengganti tanda tangan serah terima (S&amp;K A4), waktu tercatat.</td></tr>
@@ -9924,13 +9925,13 @@ html body footer{font-size:14px;line-height:1.6}
 </div>
 
 <!-- 2 DAFTAR PESANAN -->
-<div class=&quot;col&quot; id=&quot;daftar&quot; data-label=&quot;Semua Pesanan&quot; data-num=&quot;2&quot;>
-  <div class=&quot;flabel&quot;><span>2</span>Semua pesanan</div>
+<div class=&quot;col&quot; id=&quot;daftar&quot; data-label=&quot;Pesanan&quot; data-num=&quot;2&quot;>
+  <div class=&quot;flabel&quot;><span>2</span>Pesanan</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
     <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div><div class=&quot;r&quot; style=&quot;margin-left:0;display:flex;align-items:center&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
     <div class=&quot;scroll&quot;>
-      <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Semua pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
+      <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan di akunmu.</p>
       <h3>Berjalan (1)</h3>
       <div class=&quot;card lst&quot;>
@@ -9956,8 +9957,8 @@ html body footer{font-size:14px;line-height:1.6}
       </div>
     </div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -9965,7 +9966,7 @@ html body footer{font-size:14px;line-height:1.6}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dibagi Berjalan (acara terdekat) dan Selesai (selesai, ditolak, atau dibatalkan), lengkap dengan jumlahnya. Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
-    <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Semua pesanan</b> (laptop: sidebar, HP: menu akun kanan atas), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
+    <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Pesanan</b> (laptop: sidebar, HP: bilah bawah), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
     <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan, juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
     <div class=&quot;note&quot;><b>Label status pesanan</b>Menunggu pembayaran / Menunggu konfirmasi / Terkonfirmasi / Belum lunas / Lunas / Selesai (semua produk selesai) / Ditolak / Batas transfer lewat / Dibatalkan.</div>
     <div class=&quot;note&quot;><b>Data contoh</b>MMT-0098 dibuat hanya untuk menunjukkan daftar dengan 2 pesanan.</div>
@@ -10015,8 +10016,8 @@ html body footer{font-size:14px;line-height:1.6}
       <div class=&quot;sw&quot; data-go=&quot;riwayat&quot;><span><b>Terbaru:</b> Kerudung kurang 1, body care menyusul (10 Jun)</span><span>›</span></div>
     </div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10027,7 +10028,7 @@ html body footer{font-size:14px;line-height:1.6}
     <div class=&quot;note&quot;><b>Status per produk</b>Pakai daftar status sementara (keputusan 4). Garis kecil = langkah. Kartu dengan halaman detail (contoh: Seserahan) bisa diklik; produk lain memakai template detail yang sama.</div>
     <div class=&quot;note&quot;><b>WCC/MC tanpa status</b>Progres WCC/MC langsung ditangani @ay.guideyou, jadi kartunya hanya info partner dan kontak, tidak ada langkah status, tidak bisa diklik, dan tidak dihitung di &quot;produk selesai&quot;. Tagihannya tetap ada di Invoice.</div>
     <div class=&quot;note&quot;><b>Tab pesanan</b>Di bawah kepala pesanan: Beranda · Invoice · Data · Riwayat, plus <b>Tamu</b> kalau pesanan berisi undangan digital. Cek barang dibuka dari kartu Seserahan, karena hanya ada di pesanan yang berisi seserahan.</div>
-    <div class=&quot;note&quot;><b>Menu utama tetap</b>Membuka pesanan tidak mengganti menu utama. HP: bilah bawah Beranda, Pesan, Estimasi, Undangan, Profil; tombol kembali di kepala pesanan menuju Semua pesanan. Laptop: sidebar Beranda, Semua pesanan, Pesan, Produk, Estimasi, Undangan Saya, Profil.</div>
+    <div class=&quot;note&quot;><b>Menu utama tetap</b>Membuka pesanan tidak mengganti menu utama. HP: bilah bawah Beranda, Pesanan, Estimasi, Undangan, Profil; tombol kembali di kepala pesanan menuju Pesanan. Laptop: sidebar Beranda, Pesanan, Produk, Estimasi, Undangan Saya, Profil. Menu Pesanan tetap menyala selama pesanan dibuka.</div>
   </div>
   </div>
 </div>
@@ -10065,8 +10066,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20saya%20mau%20tanya%20seserahan%20MMT-0123&quot; target=&quot;_blank&quot;>Tanya admin soal seserahan</a></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10166,8 +10167,8 @@ html body footer{font-size:14px;line-height:1.6}
       <a class=&quot;btn ghost&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20ada%20yang%20tidak%20sesuai%20di%20daftar%20barang%20MMT-0123&quot; target=&quot;_blank&quot;>Ada yang tidak sesuai? Chat admin</a>
     </div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10225,8 +10226,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot;>Bayar pelunasan Rp1.159.000</div></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10271,8 +10272,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20saya%20mau%20ubah%20data%20MMT-0123&quot; target=&quot;_blank&quot;>Minta ubah data via WhatsApp</a></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10340,8 +10341,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20ada%20perubahan%20untuk%20pesanan%20MMT-0123&quot; target=&quot;_blank&quot;>Ada perubahan? Chat admin</a></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10392,8 +10393,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;tamu-add&quot;>+ Tambah tamu</div></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10448,8 +10449,8 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;tamu&quot;>Simpan tamu</div></div>
     <div class=&quot;menu&quot;>
-      <div class=&quot;on&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg>Undangan</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c1-4 4-6 8-6s7 2 8 6&quot;/></svg>Profil</div>
@@ -10846,13 +10847,13 @@ p.lead{font-size:16px}
 </div>
 
 <!-- 2 DAFTAR PESANAN -->
-<div class=&quot;col&quot; id=&quot;daftar&quot; data-label=&quot;Semua Pesanan&quot; data-num=&quot;2&quot;>
-  <div class=&quot;flabel&quot;><span>2</span>Semua pesanan</div>
+<div class=&quot;col&quot; id=&quot;daftar&quot; data-label=&quot;Pesanan&quot; data-num=&quot;2&quot;>
+  <div class=&quot;flabel&quot;><span>2</span>Pesanan</div>
   <div class=&quot;pair&quot;>
   <div class=&quot;phone&quot;>
     <div class=&quot;nav&quot;><div class=&quot;logo&quot;>MOMENTO</div><div aria-label=&quot;Notifikasi&quot; title=&quot;Notifikasi&quot; style=&quot;margin-left:auto;display:flex&quot;><svg viewBox=&quot;0 0 24 24&quot; width=&quot;20&quot; height=&quot;20&quot; fill=&quot;none&quot; stroke=&quot;#333&quot; stroke-width=&quot;2&quot;><path d=&quot;M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0&quot;/></svg></div><div class=&quot;r&quot; style=&quot;margin-left:0;display:flex;align-items:center&quot; data-go=&quot;masuk&quot;>Keluar</div></div>
     <div class=&quot;scroll&quot;>
-      <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Semua pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
+      <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan di akunmu.</p>
       <h3>Berjalan (1)</h3>
       <div class=&quot;card lst&quot;>
@@ -10879,8 +10880,7 @@ p.lead{font-size:16px}
     </div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -10889,7 +10889,7 @@ p.lead{font-size:16px}
   </div>
   <div class=&quot;notes&quot;>
     <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dibagi Berjalan (acara terdekat) dan Selesai (selesai, ditolak, atau dibatalkan), lengkap dengan jumlahnya. Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
-    <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Semua pesanan</b> (laptop: sidebar, HP: menu akun kanan atas), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
+    <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Pesanan</b> (laptop: sidebar, HP: bilah bawah), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
     <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan, juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
     <div class=&quot;note&quot;><b>Label status pesanan</b>Menunggu pembayaran / Menunggu konfirmasi / Terkonfirmasi / Belum lunas / Lunas / Selesai (semua produk selesai) / Ditolak / Batas transfer lewat / Dibatalkan.</div>
     <div class=&quot;note&quot;><b>Data contoh</b>MMT-0098 dibuat hanya untuk menunjukkan daftar dengan 2 pesanan.</div>
@@ -10940,8 +10940,7 @@ p.lead{font-size:16px}
     </div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -10953,7 +10952,7 @@ p.lead{font-size:16px}
     <div class=&quot;note&quot;><b>Status per produk</b>Pakai daftar status sementara (keputusan 4). Garis kecil = langkah. Kartu dengan halaman detail (contoh: Seserahan) bisa diklik; produk lain memakai template detail yang sama.</div>
     <div class=&quot;note&quot;><b>WCC/MC tanpa status</b>Progres WCC/MC langsung ditangani @ay.guideyou, jadi kartunya hanya info partner dan kontak, tidak ada langkah status, tidak bisa diklik, dan tidak dihitung di &quot;produk selesai&quot;. Tagihannya tetap ada di Invoice.</div>
     <div class=&quot;note&quot;><b>Tab pesanan</b>Di bawah kepala pesanan: Beranda · Invoice · Data · Riwayat, plus <b>Tamu</b> kalau pesanan berisi undangan digital. Cek barang dibuka dari kartu Seserahan, karena hanya ada di pesanan yang berisi seserahan.</div>
-    <div class=&quot;note&quot;><b>Menu utama tetap</b>Membuka pesanan tidak mengganti menu utama. HP: bilah bawah Beranda, Pesan, Estimasi, Undangan, Profil; tombol kembali di kepala pesanan menuju Semua pesanan. Laptop: sidebar Beranda, Semua pesanan, Pesan, Produk, Estimasi, Undangan Saya, Profil.</div>
+    <div class=&quot;note&quot;><b>Menu utama tetap</b>Membuka pesanan tidak mengganti menu utama. HP: bilah bawah Beranda, Pesanan, Estimasi, Undangan, Profil; tombol kembali di kepala pesanan menuju Pesanan. Laptop: sidebar Beranda, Pesanan, Produk, Estimasi, Undangan Saya, Profil. Menu Pesanan tetap menyala selama pesanan dibuka.</div>
   </div>
   </div>
 </div>
@@ -10992,8 +10991,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20saya%20mau%20tanya%20seserahan%20MMT-0123&quot; target=&quot;_blank&quot;>Tanya admin soal seserahan</a></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11095,8 +11093,7 @@ p.lead{font-size:16px}
     </div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11156,8 +11153,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot;>Bayar pelunasan Rp1.159.000</div></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11204,8 +11200,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20saya%20mau%20ubah%20data%20MMT-0123&quot; target=&quot;_blank&quot;>Minta ubah data via WhatsApp</a></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11275,8 +11270,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><a class=&quot;btn&quot; href=&quot;https://wa.me/6285117797966?text=Halo%20Momento%2C%20ada%20perubahan%20untuk%20pesanan%20MMT-0123&quot; target=&quot;_blank&quot;>Ada perubahan? Chat admin</a></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11329,8 +11323,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;tamu-add&quot;>+ Tambah tamu</div></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
@@ -11387,8 +11380,7 @@ p.lead{font-size:16px}
     <div class=&quot;foot&quot;><div class=&quot;btn pri&quot; data-go=&quot;tamu&quot;>Simpan tamu</div></div>
     <div class=&quot;menu&quot;>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 11l9-7 9 7v9H3z&quot;/></svg>Beranda</div>
-      <div class=&quot;side on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Semua pesanan</div>
-      <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6&quot;/></svg>Pesan</div>
+      <div class=&quot;on&quot; data-go=&quot;daftar&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M9 3h6v4H9zM9 5H5v16h14V5h-4M8 12h8M8 16h8&quot;/></svg>Pesanan</div>
       <div class=&quot;side&quot;><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0&quot;/></svg>Produk</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01&quot;/></svg>Estimasi</div>
       <div><svg viewBox=&quot;0 0 24 24&quot;><path d=&quot;M3 8l9-5 9 5v12H3zM3 8l9 7 9-7&quot;/></svg><span>Undangan<span class=&quot;side&quot;> Saya</span></span></div>
