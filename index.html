@@ -281,7 +281,11 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#cs-pak">Paket</a>
     <a class="l2" href="#cs-wcc">WCC &amp; MC</a>
   </div></div>
-  <div class="grp"><div class="gh"><a href="qa.html" target="_blank" rel="noopener">QA Test ↗</a><button type="button" class="tg" aria-label="Buka/tutup" style="display:none">▸</button></div><div class="kids"></div></div>
+  <div class="grp"><div class="gh"><a href="#qa">QA Test</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
+    <a class="l2" href="#qa-system">System</a>
+    <a class="l2" href="#qa-interface">Interface</a>
+    <a class="l2" href="#qa-copy">Copywriter</a>
+  </div></div>
   <div class="lbl">PRD</div>
   <div class="grp"><div class="gh"><a href="#web-utama">5. Landing Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
     <a class="l2" href="#st-utama">Navigation Bar</a>
@@ -368,7 +372,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <a href="#struktur"><span class="no">2</span><b>Web Architecture</b><span class="d">Peta alamat web, data utama, keamanan dan backup.</span><span class="go">Buka →</span></a>
 <a href="#rilis"><span class="no">3</span><b>Release Plan</b><span class="d">Tahap rilis, diskusi Maomao dan Levi, dan Next Idea.</span><span class="go">Buka →</span></a>
 <a href="#cases"><span class="no">4</span><b>Example Case</b><span class="d">Contoh kasus pesanan dari awal sampai selesai.</span><span class="go">Buka →</span></a>
-<a href="qa.html" target="_blank" rel="noopener"><b>QA Test</b><span class="d">Temuan QA website: error, perbaikannya, halaman, status, dan screenshot.</span><span class="go">Buka di tab baru ↗</span></a>
+<a href="#qa"><b>QA Test</b><span class="d">Temuan QA website: error, perbaikannya, halaman, status, dan screenshot.</span><span class="go">Buka →</span></a>
 </div>
 
 <div class="gh2">Product Requirement Document (PRD)</div>
@@ -1105,6 +1109,79 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 </div></details>
 
 <!-- CASES END -->
+</section>
+<section class="pg" id="qa-pg"><h2 id="qa">QA Test</h2>
+<style>
+.qa-st{display:inline-block;border:1px solid;border-radius:99px;padding:0 9px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.qa-fix{color:#b3261e}.qa-prog{color:#a85b00}.qa-done{color:#2e7d4f}
+html[data-theme=dark] .qa-fix{color:#ff8f86}html[data-theme=dark] .qa-prog{color:#f0a85a}html[data-theme=dark] .qa-done{color:#7fd0a0}
+.qa-flt{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.qa-flt button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer}
+.qa-flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#qa-pg td{font-size:14.5px}#qa-pg td:nth-child(-n+2){white-space:nowrap}
+#qa-pg td img{width:96px;border:1px solid var(--line);border-radius:6px;display:block}
+</style>
+<p>Daftar temuan QA website momento.web.id.</p>
+<p>Status: <span class="qa-st qa-fix">To Fix</span> perlu dibetulkan &nbsp; <span class="qa-st qa-prog">On Progress</span> sedang dikerjakan &nbsp; <span class="qa-st qa-done">Done</span> sudah tayang dan dicek ulang.</p>
+<div class="qa-flt" id="qa-flt" role="group" aria-label="Saring status"></div>
+<h3 id="qa-system">System <span class="muted" id="qa-n-system"></span></h3>
+<p class="muted">Perilaku, hitungan, dan hal teknis.</p>
+<table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="qa-rows-system"></tbody></table>
+<h3 id="qa-interface">Interface <span class="muted" id="qa-n-interface"></span></h3>
+<p class="muted">Tampilan dan alur di layar.</p>
+<table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="qa-rows-interface"></tbody></table>
+<h3 id="qa-copy">Copywriter <span class="muted" id="qa-n-copy"></span></h3>
+<p class="muted">Tulisan dan isi teks.</p>
+<table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="qa-rows-copy"></tbody></table>
+<script>
+(function(){
+/* Tambah temuan: satu baris di ROWS dan nomornya di KAT. status: "fix" | "progress" | "done". att: daftar gambar di folder qa/, mis. ["qa/QA-01-1.png"]. */
+const ROWS=[
+["QA-01","30 Des 2026","Paket Gold: kartu menulis bonus Rp240rb, total setelah dipilih Rp190rb.","Angka sama sejak awal karena replika mahar Rp50rb dihitung penuh. Gold dan Platinum Rp240rb, Diamond Rp290rb. Ringkasan dan total menulis persis seperti di kartu (lihat QA-08). Total Platinum dan Diamond belum dicek. <b>PRD 3.2 F42.</b>","Harga dan Pemesanan: paket bundling"],
+["QA-02","30 Des 2026","Link yang dibagikan tidak punya gambar preview di Beranda dan Harga. Di Pesan dan FAQ gambarnya error 404.","Pasang gambar preview yang terbuka di keempat halaman. <b>PRD 3.2 F42.</b>","Beranda, Harga, Pesan, FAQ: preview link"],
+["QA-03","30 Des 2026","Di halaman Pesan dan FAQ masih ada alamat <code>momentoproject.com</code>.","Ganti menjadi <code>momento.web.id</code>. Alamat email Gmail tidak diubah. <b>PRD 3.2 F42.</b>","Pesan, FAQ: preview link"],
+["QA-04","30 Des 2026","Tanggal acara baru ditanya belakangan, lalu langsung muncul error merah. Batas H-60 baru terlihat setelah tanggal diisi.","Tanggal yang terlalu dekat ditutup di kalender. H-60 hanya untuk pesanan berisi mahar dan sudah tertulis di halaman produk. Seserahan H-45.","Pemesanan: tanggal acara; Frame Mahar"],
+["QA-05","30 Des 2026","Di HP, tombol WhatsApp menimpa kartu dan harga.","Geser tombol WhatsApp supaya tidak menutupi isi.","Tampilan HP: tombol WhatsApp"],
+["QA-06","30 Des 2026","Di HP, panel total memakan sekitar sepertiga layar.","Ringkas panel total.","Pemesanan (HP): panel total"],
+["QA-07","30 Des 2026","Harus masuk akun sebelum isi data, tanpa penjelasan gunanya.","Wajib login tetap. Tambah teks penenang: pilihan tersimpan, gunanya akun, dan belum ada pembayaran di langkah ini. Disetujui sementara (30 Des). Di bawah tombol \"Lanjut isi data\": \"Habis ini masuk akun sebentar ya. Pilihanmu tetap tersimpan.\" Judul layar masuk: \"Tenang, pilihanmu nggak ke mana-mana\". Isi: \"Lewat akun ini kamu bisa isi data, cek tagihan, dan lihat progres pesanan. Belum ada pembayaran di langkah ini.\"","Layar masuk (login)"],
+["QA-08","30 Des 2026","\"Hemat hingga Rp431rb\" mencampur diskon dengan bonus.","Satu angka di mana pun: ringkasan, total, dan kotak hemat menulis persis seperti di kartu, tanpa dijumlahkan. Tulisan \"Hemat hingga Rp431rb\" menjadi \"Hemat Rp141rb + bonus senilai Rp290rb\". Gold: \"Hemat Rp76rb + bonus senilai Rp240rb\". Platinum: \"Hemat Rp91rb + bonus senilai Rp240rb\". Diamond: \"Hemat Rp141rb + bonus senilai Rp290rb\".","Paket bundling: kartu, ringkasan, total"],
+["QA-09","30 Des 2026","Bahasa halaman ditandai Inggris (<code>lang=\"en\"</code>).","Tandai bahasa Indonesia (<code>lang=\"id\"</code>).","Semua halaman"],
+["QA-10","30 Des 2026","Format harga tidak seragam: <code>Rp779.000</code> dan <code>Rp. 779.000</code>.","Seragamkan jadi <code>Rp779.000</code>.","Halaman yang menampilkan harga"],
+["QA-11","30 Des 2026","Tombol suara video dan sebagian teks kekecilan.","Perbesar teks dan tombol suara.","Video dan teks kecil"],
+["QA-12","30 Des 2026","Kolom login berisiko membuat iPhone otomatis nge-zoom (belum dicoba di iPhone asli).","Huruf di kolom isian minimal 16px.","Layar masuk (login)"],
+["QA-13","30 Des 2026","Tertulis \"Ingat saya di HP ini\" walau dibuka di laptop, dan manfaat dashboard hanya menyebut tamu, RSVP, dan ucapan.","\"Ingat saya di perangkat ini\" dan \"Progres pesanan, tagihan, sampai RSVP dalam satu dashboard\".","Layar masuk (login)"],
+["QA-14","30 Des 2026","Di HP, Undangan Digital dipaksa dua kolom. Teksnya sempit dan contoh undangan terpotong.","Susun atas bawah: teks dulu, contoh undangan di bawahnya.","Home (HP): Undangan Digital"],
+["QA-15","30 Des 2026","Home tidak menampilkan harga sama sekali.","<b>Menunggu keputusan, saran: tunda.</b> Kalau dipakai: tulis “mulai Rp…” per produk, angkanya sama persis dengan daftar harga.","Home: kartu produk"],
+["QA-16","30 Des 2026","Home tidak menjelaskan cara pesan.","Tambah 4 langkah singkat: Pilih, Atur, Isi data, Ringkasan.","Home: bagian baru"],
+["QA-17","30 Des 2026","Di HP, setelah digulir, Pesan Sekarang tersembunyi di menu. Tombol WhatsApp bulat juga menutupi teks.","Bar bawah yang menempel, berisi Pesan Sekarang dan WhatsApp.","Home (HP): bar bawah"],
+["QA-18","30 Des 2026","Testimoni Rifa &amp; Bayu dan Ajeng &amp; Tirta sama persis kata per kata.","Cek teks aslinya, lalu pasang testimoni masing-masing.","Home: testimoni"],
+["QA-19","30 Des 2026","“Momen spesial” di bawah judul besar tidak bilang ini untuk lamaran atau nikah.","“Seserahan, undangan, mahar, sampai dokumentasi buat lamaran dan hari H-mu.”","Home: di bawah judul besar"],
+["QA-20","30 Des 2026","Teks Undangan Digital penuh istilah Inggris bertumpuk.","“Nyaman dibuka di HP. Nama tamu tampil di undangan, konfirmasi hadir terkumpul di satu halaman, link-nya tinggal kamu sebar.”","Home: Undangan Digital"],
+["QA-21","30 Des 2026","“WCC” tidak dijelaskan dan MC tidak diceritakan.","“Wedding Content Creator kami menangkap momen yang lewat dalam hitungan detik, siap kamu unggah. MC kami bikin acaramu hangat dan lancar.”","Home: WCC &amp; MC"],
+["QA-22","30 Des 2026","Di Hitung Budgetmu, “Menghitung produk” janggal dan huruf besarnya nyasar.","“Intip dulu biayanya tanpa chat admin. Pilih beberapa produk, ada potongan dan bonus gratis.” Tombol: “Cek perkiraan biayanya”.","Home: Hitung Budgetmu"],
+["QA-23","30 Des 2026","“Pengantin mempercayakan” kalimatnya menggantung. “Undangan disebarkan” kurang pas.","“Pasangan sudah percaya” dan “Undangan tersebar”.","Home: angka pencapaian"],
+["QA-24","30 Des 2026","Empat tombol “Selengkapnya” kembar dan hambar.","“Lihat koleksi seserahan”, “Lihat contoh undangan”, “Lihat contoh frame”, “Lihat hasil liputan”.","Home: tombol produk"],
+["QA-25","30 Des 2026","Kalimat di bawah “Apa Kata Mereka?” kaku.","“Cerita pasangan yang mempercayakan harinya ke Momento sejak 2021.”","Home: testimoni"],
+["QA-26","30 Des 2026","Salah ketik “Bouqet” di bagian bawah halaman. Keepsake, Bouquet, dan Bride Assistant disebut di sana, tapi tidak ada di menu Produk.","Ejaan jadi “Bouquet”. <b>Menunggu keputusan:</b> kalau tiga layanan itu tidak dijual lagi, hapus; kalau masih dijual, beri tempat di menu Produk.","Home: bagian bawah halaman"],
+["QA-27","30 Des 2026","Teks pratinjau saat link dibagikan, “Autentik dan kreatif”, tidak bilang jualan apa.","“Sewa seserahan, undangan digital, frame mahar, WCC &amp; MC untuk lamaran dan pernikahanmu.”","Home: preview link"]
+].map(([id,tgl,hasil,fix,hal])=>({id,tgl,hasil,fix,hal,status:"fix",att:[]}));
+/* Kategori tiap temuan. Temuan baru: tambahkan nomornya di sini. */
+const KAT={system:["QA-01","QA-02","QA-03","QA-04","QA-09"],interface:["QA-05","QA-06","QA-11","QA-12","QA-14","QA-15","QA-16","QA-17"],copy:["QA-07","QA-08","QA-10","QA-13","QA-18","QA-19","QA-20","QA-21","QA-22","QA-23","QA-24","QA-25","QA-26","QA-27"]};
+const ST={fix:["To Fix","qa-fix"],progress:["On Progress","qa-prog"],done:["Done","qa-done"]},L=["No","Tgl","Deskripsi / hasil QA error","Seharusnya / perbaikan","Halaman / section","Status","Attachment"];
+const flt=document.getElementById("qa-flt");
+function draw(f){
+  const list=ROWS.filter(r=>f==="all"||r.status===f);
+  for(const [k,ids] of Object.entries(KAT)){
+    const sub=list.filter(r=>ids.includes(r.id));
+    document.getElementById("qa-n-"+k).textContent="("+sub.length+")";
+    document.getElementById("qa-rows-"+k).innerHTML=sub.map(r=>"<tr>"+["<b>"+r.id+"</b>",r.tgl,r.hasil,r.fix,r.hal,'<span class="qa-st '+ST[r.status][1]+'">'+ST[r.status][0]+"</span>",r.att.map((s,i)=>'<a href="'+s+'" target="_blank" rel="noopener"><img src="'+s+'" alt="Screenshot '+r.id+" nomor "+(i+1)+'" loading="lazy"></a>').join("")||'<span class="muted">-</span>'].map((v,i)=>'<td data-label="'+L[i]+'">'+v+"</td>").join("")+"</tr>").join("")||'<tr><td colspan="7" class="muted">Belum ada temuan dengan status ini.</td></tr>';
+  }
+  flt.innerHTML=[["all","Semua"],...Object.entries(ST).map(([k,v])=>[k,v[0]])].map(([k,n])=>'<button type="button" data-f="'+k+'" aria-pressed="'+(k===f)+'">'+n+" ("+(k==="all"?ROWS.length:ROWS.filter(r=>r.status===k).length)+")</button>").join("");
+}
+flt.addEventListener("click",e=>{const b=e.target.closest("button");if(b){draw(b.dataset.f);flt.querySelector('[data-f="'+b.dataset.f+'"]').focus()}});
+draw("all");
+})();
+</script>
 </section>
 <section class="pg"><h2 id="web-utama">5. Landing Page <span class="muted">(momento.web.id)</span></h2>
 <p class="muted"><b>Tujuan.</b> Etalase publik Momento: calon client mengenal produk, membaca testimoni client, dan menemukan jawaban di FAQ. Halaman ini mengarahkan ke Harga &amp; Estimasi dan Pemesanan, supaya client tidak perlu tanya-jawab dulu lewat WhatsApp.</p>
