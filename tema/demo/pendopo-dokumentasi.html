@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Pendopo Kamboja | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style>
+</head>
+<body>
+<p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Pendopo Kamboja</h1>
+<p class="muted">Tipe Signature (perjalanan menuju pendopo joglo: pembuka bergerak lalu parallax dari pagi sampai malam). Disetujui Vira 30 Des 2026. Dicatat untuk Maomao.</p>
+<p><a class="btn" href="pendopo.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="pendopo.html" download>Unduh code jadi</a><a class="btn" href="pendopo-source.zip" download>Unduh sumber (zip)</a></p>
+
+<h2>1. Bentuk</h2>
+<p>Satu berkas HTML berdiri sendiri (sekitar 3,6 MB; gambar, huruf, musik, video, dan suara sudah tertanam). Ilustrasi berupa lapisan SVG yang dirender sekali ke canvas, tanpa video pembuka. Huruf Pinyon Script, Cormorant Garamond, dan Hanken Grotesk.</p>
+<div class="scr"><table>
+<tr><th>Berkas</th><th>Isi</th></tr>
+<tr><td><code>page.html</code></td><td>Sampul, pembuka, halaman mempelai. Media ditandai <code>{{nama}}</code>.</td></tr>
+<tr><td><code>isi.html</code></td><td>Semua bagian setelah mempelai, data contoh, latar parallax, kolam koi.</td></tr>
+<tr><td><code>flora.js</code>, <code>kit.js</code>, <code>bantu.js</code>, <code>lib.js</code></td><td>Gambar joglo, gunung, sawah, bunga, dan lapisan lain.</td></tr>
+<tr><td><code>assets/</code>, <code>fonts/</code></td><td>Foto, video, musik, contoh rekaman, logo, huruf.</td></tr>
+<tr><td><code>gen.js</code></td><td>Menyatukan semuanya menjadi <code>out/index.html</code>.</td></tr>
+</table></div>
+<pre><code>node gen.js</code></pre>
+
+<h2>2. Alur tamu</h2>
+<p>Sampul (nama mempelai, tanggal, "Kepada Yth."), tombol "Buka undangan". Rekaman suara langsung berbunyi, kamera berjalan ke pendopo. Gambar <b>menahan di depan pintu</b> sampai rekaman hampir selesai, lalu pintu terbuka dan masuk ke halaman mempelai tanpa potongan. Pembuka bisa dilewati dan diputar ulang.</p>
+<div class="scr"><table>
+<tr><th>Urutan isi</th><th>Isi</th></tr>
+<tr><td>1. Mempelai</td><td>Gapura krem berbunga, lalu Sang Mempelai: foto, nama, orang tua.</td></tr>
+<tr><td>2. Cerita Kami</td><td>Garis cerita empat kejadian berselang kiri dan kanan, bunga yang bisa diketuk.</td></tr>
+<tr><td>3. Hari Bahagia</td><td>Hitung mundur, kalender, Akad, Resepsi, simpan ke kalender.</td></tr>
+<tr><td>4. Lokasi</td><td>Gambar pendopo, buka peta, salin alamat, kolam koi.</td></tr>
+<tr><td>5. Galeri</td><td>10 foto dalam 6 jendela, berganti bergiliran (tiap jendela 5 detik), video.</td></tr>
+<tr><td>6. Konfirmasi</td><td>RSVP.</td></tr>
+<tr><td>7. Ucapan &amp; Doa</td><td>Form dan daftar ucapan.</td></tr>
+<tr><td>8. Tanda Kasih</td><td>Rekening, alamat kirim, 6 online wedding gift.</td></tr>
+<tr><td>9. Jangan Lupa</td><td>Dress code, Add Yours, salam penutup, logo Momento.</td></tr>
+</table></div>
+
+<h2>3. Aturan gerak dan tampilan</h2>
+<ul>
+<li><b>Suara harus dimulai di dalam ketukan "Buka undangan"</b> (aturan putar otomatis browser).</li>
+<li>Judul bagian tanpa latar bulat. Logo Momento di kaki tanpa latar putih.</li>
+<li>Langit berubah mengikuti gulir: pagi, siang, senja, malam berlampion. Tulisan judul berubah terang saat gelap.</li>
+<li>Desktop memenuhi layar penuh; HP responsif.</li>
+<li>Hiasan tidak boleh menutupi nama mempelai.</li>
+</ul>
+
+<h2>4. Peta code</h2>
+<div class="scr"><table>
+<tr><th>Fungsi</th><th>Tugas</th></tr>
+<tr><td><code>masuk</code>, <code>gambar</code>, <code>tamat</code></td><td>Pembuka, penahanan selama rekaman, pindah ke isi.</td></tr>
+<tr><td><code>ruangMempelai</code></td><td>Gapura halaman mempelai.</td></tr>
+<tr><td><code>latar</code>, <code>kolam</code></td><td>Latar parallax dan kolam koi.</td></tr>
+<tr><td><code>hiasIsi</code></td><td>Hiasan awan, bunga, dan pendopo pada isi.</td></tr>
+</table></div>
+
+<h2>5. Data yang harus disambung ke Form Isi Data</h2>
+<p>Nama panggilan dan lengkap, orang tua, foto mempelai, 10 foto galeri, video, cerita, acara dan tanggal (juga hitung mundur, kalender, tautan simpan kalender), lokasi dan tautan peta, rekening, alamat kirim, 6 barang hadiah beserta tautan, rekaman suara, musik, dress code, Add Yours. Data masih ditulis langsung di <code>page.html</code> dan <code>isi.html</code>.</p>
+
+<h2>6. Parameter link</h2>
+<p><code>?to=Nama%20Tamu</code> menampilkan nama tamu. <code>?senyap</code> mematikan semua suara, hanya untuk uji.</p>
+
+<h2>7. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
+<ul>
+<li>RSVP hanya menampilkan pemberitahuan dan ucapan hanya muncul sementara. Keduanya harus disambung ke server.</li>
+<li>Rekaman masih suara komputer contoh. Ganti dengan rekaman asli; lama penahanan mengikuti panjang rekaman.</li>
+<li>Lagu, foto, video, nama, alamat, rekening, dan barang hadiah adalah contoh. Ganti dan pastikan hak pakainya.</li>
+<li>Belum diuji di HP asli.</li>
+</ul>
+
+<h2>8. Uji setelah dipasang</h2>
+<ul>
+<li>HP (390 x 844 dan 360 x 640) dan desktop layar penuh.</li>
+<li>Ketuk "Buka undangan": rekaman langsung berbunyi, gambar menahan di pintu, lalu lanjut.</li>
+<li>Galeri berganti, video diputar, salin rekening dan alamat, tautan peta.</li>
+<li>Kirim RSVP dan ucapan, pastikan masuk ke server.</li>
+</ul>
+</body>
+</html>
