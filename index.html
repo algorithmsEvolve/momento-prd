@@ -285,6 +285,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
     <a class="l2" href="#qa-system">System</a>
     <a class="l2" href="#qa-interface">Interface</a>
     <a class="l2" href="#qa-copy">Copywriter</a>
+    <a class="l2" href="#qa-tanya">Pertanyaan Maomao</a>
   </div></div>
   <div class="lbl">PRD</div>
   <div class="grp"><div class="gh"><a href="#web-utama">5. Landing Page</a><button type="button" class="tg" aria-label="Buka/tutup">▸</button></div><div class="kids">
@@ -1135,6 +1136,16 @@ html[data-theme=dark] .qa-fix{color:#ff8f86}html[data-theme=dark] .qa-prog{color
 <h3 id="qa-copy">Copywriter <span class="muted" id="qa-n-copy"></span></h3>
 <p class="muted">Tulisan dan isi teks.</p>
 <table><thead><tr><th>No</th><th>Prioritas</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="qa-rows-copy"></tbody></table>
+<h3 id="qa-tanya">Pertanyaan Maomao</h3>
+<p class="muted">Kalau ada temuan yang belum jelas, Maomao bertanya di sini.</p>
+<div class="note"><b>Cara pakai.</b> Maomao menambah satu baris: tanggal, nomor temuan (mis. QA-04), dan pertanyaannya, dengan status <b>Menunggu jawaban</b>. Jawaban diisi di baris yang sama, lalu status jadi <b>Dijawab</b>. Kalau butuh keputusan Vira, status <b>Menunggu Vira</b>. Pertanyaan di luar temuan QA tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
+<table>
+  <thead><tr><th>No</th><th>Tanggal</th><th>Terkait</th><th>Pertanyaan</th><th>Jawaban</th><th>Status</th></tr></thead>
+  <tbody>
+  <!-- Contoh baris: <tr><td><b>T1</b></td><td>31 Des 2026</td><td>QA-04</td><td>...</td><td>-</td><td><span class="sbadge sb-l">Menunggu jawaban</span></td></tr> . Hapus baris "Belum ada pertanyaan" saat menambah baris pertama. -->
+  <tr><td colspan="6" class="muted">Belum ada pertanyaan.</td></tr>
+  </tbody>
+</table>
 <script>
 (function(){
 /* Tambah temuan: satu baris di ROWS dan nomornya di KAT. status: "fix" | "progress" | "done". att: daftar gambar di folder qa/, mis. ["qa/QA-01-1.png"]. */
