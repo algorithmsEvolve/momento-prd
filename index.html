@@ -846,6 +846,7 @@ aside .lbl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:va
 <div class="note"><b>Cara pakai.</b> Maomao menambah baris setiap ada perubahan di web yang menyentuh isi PRD, sekaligus menyebut bagian PRD yang sudah disesuaikan. Halaman ini hanya catatan. Pertanyaan tetap lewat <a href="#diskusi">3.2 Diskusi</a>.</div>
 <table>
   <tr><th>Tanggal</th><th>Bagian web</th><th>Perubahan di web</th><th>Yang disesuaikan di PRD</th><th>Status</th></tr>
+  <tr><td>30 Des 2026</td><td>Client Page, daftar pesanan dan sidebar</td><td>Daftar pesanan dipisah jadi tab <b>Berjalan</b>, <b>Selesai</b>, dan <b>Dibatalkan</b>. Pesanan yang batas transfernya lewat, ditolak, atau dibatalkan sekarang masuk <b>Dibatalkan</b>, tidak lagi Selesai; kelompok di Beranda ikut sama. Tulisan menu sidebar disejajarkan dengan ikonnya. Keputusan Bar 30 Des.</td><td>Bagian <b>9 · Client Page</b>: spesifikasi layar 2, catatan daftar dan Beranda, serta wireframe HP dan laptop.</td><td>Tayang 30 Des 2026 (commit <code>a1181a0</code>)</td></tr>
   <tr><td>30 Des 2026</td><td>Ringkasan pesanan sebelum bayar; halaman undangan</td><td>Ringkasan pesanan sekarang menampilkan <b>aturan batal tiap produk</b> yang dipesan, menggantikan satu kalimat "Aturan batal: DP hangus." Halaman undangan diberi tanda agar <b>tidak muncul di mesin pencari</b>.</td><td>Tidak ada perubahan isi. Web disamakan dengan aturan batal <b>1.6</b> dan visibilitas halaman tamu di <b>2.3</b>.</td><td>Tayang 30 Des 2026 (commit <code>def2e58</code>)</td></tr>
   <tr><td>30 Des 2026</td><td>PRD disamakan dengan web</td><td>Tidak ada perubahan di web. PRD yang tertinggal disesuaikan dengan yang sudah tayang.</td><td>Contoh kasus 4 (undangan template tanpa tenggat, draft, atau revisi), menu dan hak akses Admin Page (8), status, tab, dan pesan WA di Client Page (9.1), nama "Data Bersama", catatan link grup (10.2).</td><td>Hanya PRD</td></tr>
   <tr><td>30 Des 2026</td><td>Client Page, menu; wizard undangan digital, pratinjau tema</td><td>Menu <b>Pesan</b> dihapus dari Client Page dan <b>Semua pesanan</b> menjadi <b>Pesanan</b> (bilah bawah HP: Beranda, Pesanan, Estimasi, Undangan, Profil). Pesanan baru dibuat dari tombol "Buat pesanan" di menu Pesanan. Perbaikan: menu bawah pada pratinjau tema (misalnya Botan) tidak lagi ikut menggulir halaman wizard. Keputusan Bar 30 Des.</td><td>Bagian <b>9 · Client Page</b>: Pembagian Fitur, catatan tombol Pesan, spesifikasi layar 2, serta wireframe HP dan laptop. Perbaikan pratinjau tidak mengubah aturan PRD.</td><td>Tayang 30 Des 2026 (commit <code>dcf265b</code>)</td></tr>
@@ -9678,7 +9679,7 @@ body{max-width:1440px;margin:auto}header.top h1{font-size:32px}header.top p{font
 <table>
   <tr><th>Layar</th><th>Isi</th></tr>
   <tr><td>1 · Masuk</td><td>Tombol "Masuk dengan Google" atau form email + password, HP diingat 30 hari. Client tanpa pesanan masuk ke dashboard kosong berisi section produk dan tombol pesan. Rincian di <a href="#login">9.2</a>.</td></tr>
-  <tr><td>2 · Pesanan</td><td>Selalu tampil dari menu <b>Pesanan</b>, juga saat pesanannya baru satu atau belum ada. Daftar dibagi Berjalan dan Selesai beserta jumlahnya. Tiap baris: nama pesanan, nomor, jenis produk, status, acara (tanggal, hitung mundur atau "Sudah lewat", kota), progres, dan pembayaran (sisa atau lunas). Label: Menunggu pembayaran, Menunggu konfirmasi, Terkonfirmasi, Belum lunas, Lunas, Selesai, Ditolak, Batas transfer lewat, Dibatalkan. Tombol "Buat pesanan" di kanan atas. Kosong: "Belum ada pesanan". Login mendarat di Beranda akun (kartu tiap pesanan), bukan langsung ke detail pesanan.</td></tr>
+  <tr><td>2 · Pesanan</td><td>Selalu tampil dari menu <b>Pesanan</b>, juga saat pesanannya baru satu atau belum ada. Daftar dipisah jadi tab Berjalan, Selesai, dan Dibatalkan beserta jumlahnya; pesanan yang ditolak, dibatalkan, atau batas transfernya lewat masuk Dibatalkan. Tiap baris: nama pesanan, nomor, jenis produk, status, acara (tanggal, hitung mundur atau "Sudah lewat", kota), progres, dan pembayaran (sisa atau lunas). Label: Menunggu pembayaran, Menunggu konfirmasi, Terkonfirmasi, Belum lunas, Lunas, Selesai, Ditolak, Batas transfer lewat, Dibatalkan. Tombol "Buat pesanan" di kanan atas. Kosong: "Belum ada pesanan". Login mendarat di Beranda akun (kartu tiap pesanan), bukan langsung ke detail pesanan.</td></tr>
   <tr><td>3 · Beranda pesanan</td><td>Nama mempelai, tanggal acara, hitung mundur. "Perlu tindakanmu" (isi data, lunasi, cek barang, lihat draft, konfirmasi foto), hanya muncul kalau ada. Kartu status per produk dengan langkah (daftar status <a href="#st-prod">status produksi</a>). WCC/MC hanya kartu info partner tanpa status. Catatan riwayat terbaru. Tab di bawah kepala pesanan: Beranda, Invoice, Data, Riwayat, plus Tamu kalau pesanan berisi undangan digital. Menu utama (sidebar atau bilah bawah) tidak berubah.</td></tr>
   <tr><td>4 · Detail produk</td><td>Template sama untuk semua produk: status bertanggal, info khusus (Seserahan: jadwal sampai, batas susulan, ambil, kembali; Undangan: link, lihat draft, kirim revisi via WA; Mahar: lihat desain, kirim/ambil, kurir). WCC/MC tidak punya halaman detail, foto hasil (Mahar dan Seserahan), tombol lihat data.</td></tr>
   <tr><td>5 · Cek barang seserahan</td><td>Per bagian/box sesuai daftar barang di form. Tiap bagian: 1 sampai 3 foto gabungan, lalu nama barang, merek, jumlah. Tanda per barang: sesuai, ada catatan, kurang (diterima &lt; jumlah di form), menyusul. Ringkasan jumlah per tanda di atas, plus batas antar susulan (H-3 sebelum ambil). Client centang "Daftar ini sesuai" sebagai pengganti tanda tangan serah terima (S&amp;K A4), waktu tercatat.</td></tr>
@@ -9891,6 +9892,9 @@ html body footer{font-size:14px;line-height:1.6}
 .menu div.on svg{stroke:#333}
 .lhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .lhead h2{margin:0}
+.scroll>.tabs{border-top:0;border-bottom:1px solid #e3e3e3;margin:12px 0}
+.scroll>.tabs div{font-size:13px;padding:12px 0 10px;border-bottom:2px solid transparent}
+.scroll>.tabs div.on{border-bottom-color:#333}
 .lhead .btn{display:inline-flex;align-items:center;flex:none;width:auto;margin:0;padding:0 14px;min-height:44px}
 .card.lst{padding:0;overflow:hidden}
 .lrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:12px 14px;align-items:start}
@@ -9947,7 +9951,7 @@ html body footer{font-size:14px;line-height:1.6}
     <div class=&quot;scroll&quot;>
       <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan di akunmu.</p>
-      <h3>Berjalan (1)</h3>
+      <div class=&quot;tabs&quot;><div class=&quot;on&quot;>Berjalan (1)</div><div>Selesai (1)</div><div>Dibatalkan (0)</div></div>
       <div class=&quot;card lst&quot;>
         <div class=&quot;lth&quot;><span>Pesanan</span><span>Status</span><span>Acara</span><span>Progres</span><span>Pembayaran</span></div>
         <div class=&quot;lrow&quot; data-go=&quot;beranda&quot;>
@@ -9956,17 +9960,6 @@ html body footer{font-size:14px;line-height:1.6}
           <div class=&quot;lc&quot;><b>Acara</b><span>Sabtu, 19 Juni 2027<small>9 hari lagi · Jakarta Selatan</small></span></div>
           <div class=&quot;lc&quot;><b>Progres</b><span>1 dari 3 selesai</span></div>
           <div class=&quot;lc&quot;><b>Pembayaran</b><span>Sisa Rp1.159.000</span></div>
-        </div>
-      </div>
-      <h3>Selesai (1)</h3>
-      <div class=&quot;card lst dim&quot;>
-        <div class=&quot;lth&quot;><span>Pesanan</span><span>Status</span><span>Acara</span><span>Progres</span><span>Pembayaran</span></div>
-        <div class=&quot;lrow&quot;>
-          <div><div class=&quot;nm&quot;>MC Lamaran</div><div class=&quot;sub&quot;>MMT-0098 · MC</div></div>
-          <div><span class=&quot;st gray&quot;>Selesai</span></div>
-          <div class=&quot;lc&quot;><b>Acara</b><span>Sabtu, 13 Maret 2027<small>Sudah lewat</small></span></div>
-          <div class=&quot;lc&quot;><b>Progres</b><span>—</span></div>
-          <div class=&quot;lc&quot;><b>Pembayaran</b><span>Lunas</span></div>
         </div>
       </div>
     </div>
@@ -9979,9 +9972,9 @@ html body footer{font-size:14px;line-height:1.6}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dibagi Berjalan (acara terdekat) dan Selesai (selesai, ditolak, atau dibatalkan), lengkap dengan jumlahnya. Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
+    <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dipisah jadi tiga tab lengkap dengan jumlahnya: Berjalan (acara terdekat), Selesai, dan Dibatalkan (ditolak, dibatalkan, atau batas transfer lewat). Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
     <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Pesanan</b> (laptop: sidebar, HP: bilah bawah), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
-    <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan, juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
+    <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan (dikelompokkan Berjalan, Selesai, dan Dibatalkan), juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
     <div class=&quot;note&quot;><b>Label status pesanan</b>Menunggu pembayaran / Menunggu konfirmasi / Terkonfirmasi / Belum lunas / Lunas / Selesai (semua produk selesai) / Ditolak / Batas transfer lewat / Dibatalkan.</div>
     <div class=&quot;note&quot;><b>Data contoh</b>MMT-0098 dibuat hanya untuk menunjukkan daftar dengan 2 pesanan.</div>
   </div>
@@ -10769,6 +10762,9 @@ html body .pair>.notes{width:100%;display:grid;grid-template-columns:repeat(auto
 .tabs div.on{border-bottom-color:currentColor}
 .lhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .lhead h2{margin:0}
+.scroll>.tabs{border-top:0;border-bottom:1px solid #e3e3e3;margin:12px 0}
+.scroll>.tabs div{font-size:13px;padding:12px 0 10px;border-bottom:2px solid transparent}
+.scroll>.tabs div.on{border-bottom-color:#333}
 .lhead .btn{display:inline-flex;align-items:center;flex:none;width:auto;margin:0;padding:0 14px;min-height:44px}
 .card.lst{padding:0;overflow:hidden}
 .lrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:12px 14px;align-items:start}
@@ -10869,7 +10865,7 @@ p.lead{font-size:16px}
     <div class=&quot;scroll&quot;>
       <div class=&quot;lhead&quot;><h2 style=&quot;font-size:22px&quot;>Pesanan</h2><div class=&quot;btn pri&quot;>+ Buat pesanan</div></div>
       <p class=&quot;lead&quot; style=&quot;font-size:14px&quot;>Ada 2 pesanan di akunmu.</p>
-      <h3>Berjalan (1)</h3>
+      <div class=&quot;tabs&quot;><div class=&quot;on&quot;>Berjalan (1)</div><div>Selesai (1)</div><div>Dibatalkan (0)</div></div>
       <div class=&quot;card lst&quot;>
         <div class=&quot;lth&quot;><span>Pesanan</span><span>Status</span><span>Acara</span><span>Progres</span><span>Pembayaran</span></div>
         <div class=&quot;lrow&quot; data-go=&quot;beranda&quot;>
@@ -10878,17 +10874,6 @@ p.lead{font-size:16px}
           <div class=&quot;lc&quot;><b>Acara</b><span>Sabtu, 19 Juni 2027<small>9 hari lagi · Jakarta Selatan</small></span></div>
           <div class=&quot;lc&quot;><b>Progres</b><span>1 dari 3 selesai</span></div>
           <div class=&quot;lc&quot;><b>Pembayaran</b><span>Sisa Rp1.159.000</span></div>
-        </div>
-      </div>
-      <h3>Selesai (1)</h3>
-      <div class=&quot;card lst dim&quot;>
-        <div class=&quot;lth&quot;><span>Pesanan</span><span>Status</span><span>Acara</span><span>Progres</span><span>Pembayaran</span></div>
-        <div class=&quot;lrow&quot;>
-          <div><div class=&quot;nm&quot;>MC Lamaran</div><div class=&quot;sub&quot;>MMT-0098 · MC</div></div>
-          <div><span class=&quot;st gray&quot;>Selesai</span></div>
-          <div class=&quot;lc&quot;><b>Acara</b><span>Sabtu, 13 Maret 2027<small>Sudah lewat</small></span></div>
-          <div class=&quot;lc&quot;><b>Progres</b><span>—</span></div>
-          <div class=&quot;lc&quot;><b>Pembayaran</b><span>Lunas</span></div>
         </div>
       </div>
     </div>
@@ -10902,9 +10887,9 @@ p.lead{font-size:16px}
     </div>
   </div>
   <div class=&quot;notes&quot;>
-    <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dibagi Berjalan (acara terdekat) dan Selesai (selesai, ditolak, atau dibatalkan), lengkap dengan jumlahnya. Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
+    <div class=&quot;note&quot;><b>Isi daftar</b>Semua pesanan di akun client, dipisah jadi tiga tab lengkap dengan jumlahnya: Berjalan (acara terdekat), Selesai, dan Dibatalkan (ditolak, dibatalkan, atau batas transfer lewat). Pesanan yang dicatat admin dengan email client bisa ditampilkan setelah client mengisi nomor WhatsApp yang dipakai saat memesan.</div>
     <div class=&quot;note&quot;><b>Selalu tampil</b>Daftar dibuka dari menu <b>Pesanan</b> (laptop: sidebar, HP: bilah bawah), juga saat pesanannya baru satu atau belum ada. Kalau kosong: &quot;Belum ada pesanan&quot;. Tombol <b>Buat pesanan</b> di kanan atas membuka halaman Pemesanan di dalam Client Page.</div>
-    <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan, juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
+    <div class=&quot;note&quot;><b>Beranda akun</b>Setelah login client mendarat di Beranda (momento.web.id/client), bukan di detail pesanan. Isinya kartu tiap pesanan (dikelompokkan Berjalan, Selesai, dan Dibatalkan), juga saat hanya satu, lalu &quot;Pesan lagi&quot; dan &quot;Tanya admin&quot; di bawahnya, tanpa tombol di kanan atas. Layar ini tidak digambar terpisah.</div>
     <div class=&quot;note&quot;><b>Label status pesanan</b>Menunggu pembayaran / Menunggu konfirmasi / Terkonfirmasi / Belum lunas / Lunas / Selesai (semua produk selesai) / Ditolak / Batas transfer lewat / Dibatalkan.</div>
     <div class=&quot;note&quot;><b>Data contoh</b>MMT-0098 dibuat hanya untuk menunjukkan daftar dengan 2 pesanan.</div>
   </div>
