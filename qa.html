@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>QA Test · Momento</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+:root{--bg:#f2f2f0;--card:#fff;--ink:#1f242d;--mute:#6b7280;--line:#dcdcd8;--acc:#b07a00;--soft:#ecebe7;--warn:#a85b00;--dev:#2563a8}
+html[data-theme=dark]{--bg:#14171d;--card:#1c2028;--ink:#e8eaee;--mute:#9aa3b2;--line:#2c323d;--acc:#f5c542;--soft:#232833;--warn:#f0a85a;--dev:#7db3f0}
+body{font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;line-height:1.55}
+a{color:var(--acc)}
+.bar{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--card);border-bottom:1px solid var(--line)}
+.bar b{font-size:16px;margin-right:auto}
+.bar button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.main{flex:1;display:flex;min-height:0}
+nav.side{width:240px;flex:none;overflow:auto;background:var(--card);border-right:1px solid var(--line);padding:10px}
+nav.side h4{margin:12px 8px 4px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--mute)}
+nav.side a{display:flex;align-items:center;min-height:44px;padding:0 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14.5px;white-space:nowrap}
+nav.side a:hover{background:var(--soft)}
+main{flex:1;min-width:0;overflow:auto;padding:18px 24px 40px;scroll-behavior:smooth}
+main>div{max-width:980px;margin:0 auto}
+.muted{color:var(--mute);font-size:15px}
+.pill{background:var(--soft);border-radius:99px;padding:3px 12px;font-size:14.5px}.pill.warn{color:var(--warn)}
+.note{background:var(--card);border-left:4px solid var(--dev);padding:10px 14px;border-radius:6px;margin:10px 0}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0 14px;font-size:15px;border:1px solid var(--line)}
+th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft)}
+@media(max-width:800px){.main{flex-direction:column}nav.side{width:auto;display:flex;align-items:center;gap:4px;border-right:0;border-bottom:1px solid var(--line);padding:6px 10px}nav.side h4{display:none}main{padding:14px}.tbl table{min-width:640px}}
+.st{display:inline-block;border:1px solid;border-radius:99px;padding:0 9px;margin:3px 0;font-size:12.5px;font-weight:700;font-style:normal}
+.st-draft{color:var(--mute)}.st-design{color:var(--dev)}.st-live{color:#2e7d4f}html[data-theme=dark] .st-live{color:#7fd0a0}
+
+main>div{max-width:1280px}
+.st-fix{color:#b3261e}.st-prog{color:var(--warn)}.st-done{color:#2e7d4f}html[data-theme=dark] .st-fix{color:#ff8f86}html[data-theme=dark] .st-done{color:#7fd0a0}
+.st{white-space:nowrap}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flt button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.att a{display:inline-block;margin:0 6px 6px 0}.att img{width:96px;border:1px solid var(--line);border-radius:6px;display:block}
+td{font-size:14.5px}td:nth-child(-n+2){white-space:nowrap}
+@media(max-width:800px){.tbl table{min-width:900px}}
+</style></head><body>
+<div class="bar"><b>QA Test</b><button id="thm" type="button">Mode gelap</button></div>
+<div class="main"><main><div><h2>QA Test</h2>
+<p>Daftar temuan QA website momento.web.id. <a href="index.html">Kembali ke Knowledge Base</a></p>
+<p>Status: <span class="st st-fix">To Fix</span> perlu dibetulkan &nbsp; <span class="st st-prog">On Progress</span> sedang dikerjakan &nbsp; <span class="st st-done">Done</span> sudah tayang dan dicek ulang.</p>
+<div class="flt" id="flt" role="group" aria-label="Saring status"></div>
+<div class="tbl"><table><thead><tr><th>No</th><th>Tgl</th><th>Deskripsi / hasil QA error</th><th>Seharusnya / perbaikan</th><th>Halaman / section</th><th>Status</th><th>Attachment</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></main></div>
+<script>
+/* Tambah temuan: satu baris di ROWS. status: "fix" | "progress" | "done". att: daftar gambar di folder qa/, mis. ["qa/QA-01-1.png"]. */
+const ROWS=[
+["QA-01","30 Des 2026","Paket Gold: kartu menulis bonus Rp240rb, total setelah dipilih Rp190rb.","Angka sama sejak awal karena replika mahar Rp50rb dihitung penuh. Gold dan Platinum Rp240rb, Diamond Rp290rb. Total Platinum dan Diamond belum dicek. <b>PRD 3.2 F42.</b>","Harga dan Pemesanan: paket bundling"],
+["QA-02","30 Des 2026","Link yang dibagikan tidak punya gambar preview di Beranda dan Harga. Di Pesan dan FAQ gambarnya error 404.","Pasang gambar preview yang terbuka di keempat halaman. <b>PRD 3.2 F42.</b>","Beranda, Harga, Pesan, FAQ: preview link"],
+["QA-03","30 Des 2026","Di halaman Pesan dan FAQ masih ada alamat <code>momentoproject.com</code>.","Ganti menjadi <code>momento.web.id</code>. Alamat email Gmail tidak diubah. <b>PRD 3.2 F42.</b>","Pesan, FAQ: preview link"],
+["QA-04","30 Des 2026","Tanggal acara baru ditanya belakangan, lalu langsung muncul error merah. Batas H-60 baru terlihat setelah tanggal diisi.","Tanggal yang terlalu dekat ditutup di kalender. H-60 hanya untuk pesanan berisi mahar dan sudah tertulis di halaman produk. Seserahan H-45.","Pemesanan: tanggal acara; Frame Mahar"],
+["QA-05","30 Des 2026","Di HP, tombol WhatsApp menimpa kartu dan harga.","Geser tombol WhatsApp supaya tidak menutupi isi.","Tampilan HP: tombol WhatsApp"],
+["QA-06","30 Des 2026","Di HP, panel total memakan sekitar sepertiga layar.","Ringkas panel total.","Pemesanan (HP): panel total"],
+["QA-07","30 Des 2026","Harus masuk akun sebelum isi data, tanpa penjelasan gunanya.","Wajib login tetap. Tambah teks penenang: pilihan tersimpan, gunanya akun, dan belum ada pembayaran di langkah ini. Teks final menunggu persetujuan Vira.","Layar masuk (login)"],
+["QA-08","30 Des 2026","\"Hemat hingga Rp431rb\" mencampur diskon dengan bonus.","Dipisah: \"Hemat Rp141rb + bonus senilai Rp290rb\".","Paket bundling: label hemat"],
+["QA-09","30 Des 2026","Bahasa halaman ditandai Inggris (<code>lang=\"en\"</code>).","Tandai bahasa Indonesia (<code>lang=\"id\"</code>).","Semua halaman"],
+["QA-10","30 Des 2026","Format harga tidak seragam: <code>Rp779.000</code> dan <code>Rp. 779.000</code>.","Seragamkan jadi <code>Rp779.000</code>.","Halaman yang menampilkan harga"],
+["QA-11","30 Des 2026","Tombol suara video dan sebagian teks kekecilan.","Perbesar teks dan tombol suara.","Video dan teks kecil"],
+["QA-12","30 Des 2026","Kolom login berisiko membuat iPhone otomatis nge-zoom (belum dicoba di iPhone asli).","Huruf di kolom isian minimal 16px.","Layar masuk (login)"],
+["QA-13","30 Des 2026","Tertulis \"Ingat saya di HP ini\" walau dibuka di laptop, dan manfaat dashboard hanya menyebut tamu, RSVP, dan ucapan.","\"Ingat saya di perangkat ini\" dan \"Progres pesanan, tagihan, sampai RSVP dalam satu dashboard\".","Layar masuk (login)"]
+].map(([id,tgl,hasil,fix,hal])=>({id,tgl,hasil,fix,hal,status:"fix",att:[]}));
+const ST={fix:["To Fix","st-fix"],progress:["On Progress","st-prog"],done:["Done","st-done"]};
+const body=document.getElementById("rows"),flt=document.getElementById("flt");
+function draw(f){
+  const list=ROWS.filter(r=>f==="all"||r.status===f);
+  body.innerHTML=list.map(r=>`<tr><td><b>${r.id}</b></td><td>${r.tgl}</td><td>${r.hasil}</td><td>${r.fix}</td><td>${r.hal}</td><td><span class="st ${ST[r.status][1]}">${ST[r.status][0]}</span></td><td class="att">${r.att.map((s,i)=>`<a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="Screenshot ${r.id} nomor ${i+1}" loading="lazy"></a>`).join("")||'<span class="muted">-</span>'}</td></tr>`).join("")||'<tr><td colspan="7" class="muted">Belum ada temuan dengan status ini.</td></tr>';
+  flt.innerHTML=[["all","Semua"],...Object.entries(ST).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${n} (${k==="all"?ROWS.length:ROWS.filter(r=>r.status===k).length})</button>`).join("");
+}
+flt.addEventListener("click",e=>{const b=e.target.closest("button");if(b){draw(b.dataset.f);flt.querySelector(`[data-f="${b.dataset.f}"]`).focus()}});
+draw("all");
+</script><script>
+(function(){var r=document.documentElement,b=document.getElementById('thm'),v=null;
+try{v=localStorage.getItem('prd-theme')}catch(e){}
+if(!v)v=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+function set(n){r.setAttribute('data-theme',n);b.textContent=n==='dark'?'Mode terang':'Mode gelap'}set(v);
+b.onclick=function(){var n=r.getAttribute('data-theme')==='dark'?'light':'dark';set(n);try{localStorage.setItem('prd-theme',n)}catch(e){}}})();
+</script>
+</body></html>
