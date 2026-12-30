@@ -18,7 +18,7 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <body>
 <p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
 <h1>Dokumentasi code: tema Photobooth</h1>
-<p class="muted">Tipe Essential. Status Draft: menunggu dicek Vira, belum perlu dikerjakan. Dicatat 30 Des 2026 untuk Maomao.</p>
+<p class="muted">Tipe Classic. Status Draft: menunggu dicek Vira, belum perlu dikerjakan. Dicatat 30 Des 2026 untuk Maomao.</p>
 <p><a class="btn" href="photobooth.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="photobooth.html" download>Unduh code jadi</a><a class="btn" href="photobooth-source.zip" download>Unduh sumber (zip)</a></p>
 
 <h2>1. Bentuk</h2>
@@ -26,7 +26,8 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <div class="scr"><table>
 <tr><th>Berkas</th><th>Isi</th></tr>
 <tr><td><code>booth/src.html</code></td><td>Gaya, sampul, dan kerangka.</td></tr>
-<tr><td><code>booth/booth.js</code></td><td>Galeri, efek cetak, kamera tamu.</td></tr>
+<tr><td><code>booth/booth.js</code></td><td>Galeri dan efek cetak.</td></tr>
+<tr><td><code>booth/giliran.js</code></td><td>Koin, jepret mempelai, pilihan bingkai, kartu pose, kamera, tarik dan gosok strip, stiker wajah.</td></tr>
 <tr><td><code>booth/build.js</code></td><td>Menyatukan semuanya menjadi <code>booth/out.html</code>.</td></tr>
 <tr><td><code>album/src.html</code>, <code>album/app.js</code></td><td>Isi bagian dan fungsi umum (diambil dari demo Shiiru).</td></tr>
 <tr><td><code>v2/assets.json</code>, <code>ess/gy.json</code>, folder <code>font</code> dan <code>unduh</code></td><td>Media dan huruf yang ditanam.</td></tr>
@@ -34,10 +35,10 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <pre><code>node booth/build.js</code></pre>
 
 <h2>2. Alur tamu</h2>
-<p>Sampul tirai dengan nama tamu, "Buka tirai", pesan suara (bisa dilewati, bilahnya di kanan atas) lalu musik, kemudian satu halaman gulir.</p>
+<p>Sampul tirai dengan nama tamu. Tamu memasukkan koin (geser atau ketuk) untuk membuka tirai, atau memilih "Buka tanpa koin". Lalu pesan suara (bisa dilewati, bilahnya di kanan atas) lalu musik, kemudian satu halaman gulir.</p>
 <div class="scr"><table>
 <tr><th>Bagian</th><th>Isi</th></tr>
-<tr><td>1. Mempelai</td><td>Dua strip foto dan orang tua.</td></tr>
+<tr><td>1. Mempelai</td><td>Wanita di atas, pria di bawah, satu foto per orang. Foto tertutup tirai kecil sampai tamu menekan jepret.</td></tr>
 <tr><td>2. Cerita Kita</td><td>Cerita berfoto dan pesan suara.</td></tr>
 <tr><td>3. Waktu</td><td>Hitung mundur, kalender, Akad dan Resepsi, Simpan tanggal.</td></tr>
 <tr><td>4. Lokasi</td><td>Alamat dan peta.</td></tr>
@@ -46,7 +47,17 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <tr><td>7. Ucapan Tamu</td><td>Form dan daftar ucapan.</td></tr>
 <tr><td>8. Hadiah</td><td>Amplop digital, online wedding gift (6 barang), alamat kirim.</td></tr>
 <tr><td>9. Jangan Lupa</td><td>Dresscode dan Add Yours.</td></tr>
-<tr><td>10. Giliranmu</td><td>Tamu berfoto 4 jepretan jadi satu strip, lalu penutup dan logo Momento.</td></tr>
+<tr><td>10. Giliranmu</td><td>Lihat alur di bawah, lalu penutup dan logo Momento.</td></tr>
+</table></div>
+
+<h3>Giliranmu, urut dari atas</h3>
+<div class="scr"><table>
+<tr><th>Langkah</th><th>Isi</th><th>Bisa dilewati</th></tr>
+<tr><td>Pilih bingkai</td><td>Polos, atau foto bareng mempelai (tamu di kiri, foto mempelai di kanan).</td><td>Ya, bawaannya polos.</td></tr>
+<tr><td>Kartu pose</td><td>Kartu contoh gaya muncul tiap jepretan.</td><td>Ya, bisa dimatikan.</td></tr>
+<tr><td>4 jepretan</td><td>Hitung mundur, atau pilih foto dari HP.</td><td>Ya.</td></tr>
+<tr><td>Tarik dan gosok</td><td>Strip ditarik dari celah mesin, lalu digosok sampai warnanya keluar.</td><td>Ya, tombol lewati.</td></tr>
+<tr><td>Stiker wajah</td><td>Kacamata, kumis, mahkota, telinga kelinci, hati. Digeser, diperbesar, diperkecil, dilepas. Ikut tersimpan di foto.</td><td>Ya.</td></tr>
 </table></div>
 
 <h2>3. Aturan gerak dan tampilan</h2>
@@ -58,17 +69,18 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 </ul>
 
 <h2>4. Data yang harus disambung ke Form Isi Data</h2>
-<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai (strip sekarang memakai satu foto yang dipotong tiga, idealnya tiga foto per orang), 10 foto galeri, video, daftar acara, lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik.</p>
+<p>Nama panggilan dan nama lengkap, orang tua, foto mempelai (satu per orang), foto untuk bingkai bareng mempelai, 10 foto galeri, video, daftar acara, lokasi dan tautan peta, cerita, Add Yours dan dresscode, rekening, 6 barang hadiah beserta tautan, alamat kirim, rekaman pesan suara dan teksnya, musik.</p>
 
 <h2>5. Parameter link</h2>
 <p><code>?to=Nama%20Tamu</code> menampilkan nama tamu di sampul dan mengisi nama di form.</p>
 
 <h2>6. Yang belum ada dan wajib dikerjakan sebelum dijual</h2>
 <ul>
+<li>Stiker wajah masih gambar sederhana dan dipasang manual oleh tamu, tidak mengikuti wajah.</li>
 <li>"Kirim foto &amp; ucapan" hanya contoh, foto tidak terkirim ke mana pun. Perlu server dan persetujuan tamu.</li>
 <li>RSVP dan ucapan hanya tersimpan di HP tamu (<code>localStorage</code> berawalan <code>booth-</code>). Harus disambung ke server.</li>
 <li>Pesan suara masih suara bawaan HP. Lagu, nama, alamat, rekening, ucapan, dan foto adalah contoh.</li>
-<li>Belum diuji di HP asli, termasuk izin kamera dan tombol Simpan foto.</li>
+<li>Belum diuji di HP asli, termasuk izin kamera, tombol Simpan foto, dan gerakan sentuh.</li>
 </ul>
 </body>
 </html>
