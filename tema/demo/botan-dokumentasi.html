@@ -29,7 +29,7 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <li><b>Baru:</b> pembuka (foto mempelai, rekaman suara)</li>
 <li>Hitung mundur (bagian lama, dipindah ke sini)</li>
 <li>Mempelai (termasuk quote)</li>
-<li>Acara, lalu lokasi, <b>baru:</b> Google Maps, Simpan tanggal, live streaming</li>
+<li>Acara, <b>baru:</b> satu tombol Simpan Tanggal, lalu lokasi, <b>baru:</b> Lihat Lokasi dan live streaming</li>
 <li>Galeri, <b>baru:</b> video</li>
 <li>Kisah, RSVP, ucapan</li>
 <li>Tanda kasih, alamat kado, <b>baru:</b> Online Wedding Gift per barang</li>
@@ -41,7 +41,7 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <div class="scr"><table><tr><th>Tambahan</th><th>Data</th></tr>
 <tr><td>Foto pembuka</td><td><code>photo</code></td></tr>
 <tr><td>Kartu rekaman suara: tampil saat diputar, bisa dilewati, bisa diputar ulang (musik berhenti dulu)</td><td><code>voiceIntro</code></td></tr>
-<tr><td>Buka Google Maps, Simpan tanggal, Tonton live streaming</td><td>Peta acara, tanggal acara, <code>livestreamUrl</code></td></tr>
+<tr><td>Simpan Tanggal, Lihat Lokasi, Tonton live streaming</td><td>Peta acara, tanggal acara, <code>livestreamUrl</code></td></tr>
 <tr><td>Video (YouTube atau upload), musik berhenti selama diputar</td><td><code>videoUrl</code></td></tr>
 <tr><td>Online Wedding Gift per barang (foto, nama, link toko)</td><td><code>onlineGift.items</code></td></tr>
 <tr><td>Pilihan warna dresscode dan tombol Add Yours</td><td><code>dresscodeColors</code>, <code>addYoursUrl</code></td></tr>
@@ -49,12 +49,21 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 </table></div>
 <p>Tambahan hanya muncul kalau datanya ada, kecuali penutup. Blok baru ada di <code>sections/tambahan/</code>. File lama yang tersentuh: <code>Botan.js</code> (urutan dan sisipan), <code>BotanTheme.js</code> (meneruskan data), dan <code>addons/InvitationAddOns.js</code> (prop opsional <code>afterGift</code>; dipakai bersama tema lama lain, tanpa prop ini tampilannya sama).</p>
 
+<h2>Posisi desktop</h2>
+<ul>
+<li>Akad di kiri, resepsi di kanan, Simpan Tanggal di tengah bawahnya (berlaku mulai lebar 900px).</li>
+<li>Video selebar galeri. Online Wedding Gift jadi 3 kolom.</li>
+<li>Blok baru ikut animasi muncul seperti bagian lama. Dresscode diberi ikon, Add Yours diberi pratinjau di dalam HP.</li>
+<li>Galeri di demo sempat kosong karena data contohnya tidak mengisi <code>galleryType</code>. Sudah diisi. Undangan asli sudah mengisinya sendiri.</li>
+</ul>
+
 <h2>5. Belum diubah, menunggu keputusan Vira</h2>
 <ul>
 <li>Quote menyatu dengan bagian mempelai lama, jadi belum diganti rekaman suara.</li>
 <li>Cover lama masih menampilkan tanggal.</li>
 <li>Sapaan masih "Kepada Yth,", belum "Dear".</li>
-<li>Akad dan resepsi masih satu bagian dengan satu bagian lokasi, belum dipisah per acara.</li>
+<li>Mempelai lama belum punya nama panggilan, tulisan "anak ke-", dan "&amp;".</li>
+<li>Judul galeri masih berupa logo.</li>
 </ul>
 
 <h2>6. Yang perlu dicek Maomao</h2>
