@@ -20,24 +20,23 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <p>Perubahan dibuat di salinan repo website (dasar: <code>787f8a1</code>), tidak di-commit dan tidak di-push. Code mentahnya <b>tidak ditaruh di sini</b> karena repo PRD bisa dibaca umum. Minta berkas <code>botan-revisi.patch</code> ke Vira, lalu jalankan <code>git apply botan-revisi.patch</code>.</p>
 <p><code>botan.html</code> adalah demo statis hasil rakitan dengan data contoh. Jangan dipakai sebagai sumber code.</p>
 
-<h2>2. Urutan halaman</h2>
-<p>Cover, pembuka, mempelai, acara, foto dan video, cerita, RSVP dan ucapan, tanda kasih, dresscode dan Add Yours, penutup, footer Momento.</p>
+<h2>2. Aturan revisi</h2>
+<p>Desain Botan yang lama <b>tidak diubah</b>: cover, mempelai, acara, galeri, tanda kasih, footer, dan urutannya tetap. Yang ada hanya tambahan bagian yang sebelumnya belum ada (arahan Vira, 2 Jan 2027).</p>
 
-<h2>3. Yang berubah</h2>
-<div class="scr"><table><tr><th>Bagian</th><th>Isi</th></tr>
-<tr><td>Cover</td><td>Tanpa tanggal, sapaan "Dear". Sapaan belum bisa diganti dari admin</td></tr>
-<tr><td>Mempelai</td><td>Ada "anak ke-". Berdampingan mulai lebar 900px</td></tr>
-<tr><td>Acara</td><td>Simpan Tanggal, peta pratinjau, Lihat Lokasi. Peta memakai <code>mapUrl</code> acara apa adanya, tombol memakai <code>mapsUrl</code> pengaturan dengan cadangan <code>mapsHref</code></td></tr>
-<tr><td>Foto dan video</td><td>6 petak bergiliran, video diputar saat ditekan. Foto besar dirender di luar bagian galeri supaya tidak tertutup lapisan lain</td></tr>
-<tr><td>Tanda kasih</td><td>Amplop digital, alamat kirim, Online Wedding Gift</td></tr>
-<tr><td>Tambahan</td><td>Dresscode dan Add Yours</td></tr>
-<tr><td>Penutup</td><td>Kalimat bawaan: "Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu." (dikarang Levi, belum disetujui)</td></tr>
+<h2>3. Yang ditambahkan</h2>
+<div class="scr"><table><tr><th>Tambahan</th><th>Letak</th><th>Data</th></tr>
+<tr><td>Buka Google Maps, Simpan tanggal, Tonton live streaming</td><td>Setelah lokasi</td><td>Peta acara, tanggal acara, <code>livestreamUrl</code></td></tr>
+<tr><td>Video (YouTube atau upload), musik berhenti selama diputar</td><td>Setelah galeri</td><td><code>videoUrl</code></td></tr>
+<tr><td>Online Wedding Gift per barang (foto, nama, link toko)</td><td>Sebelum "Kirim Kado"</td><td><code>onlineGift.items</code></td></tr>
+<tr><td>Pilihan warna dresscode</td><td>Setelah teks dresscode</td><td><code>dresscodeColors</code></td></tr>
+<tr><td>Tombol Add Yours Instagram</td><td>Setelah warna dresscode</td><td><code>addYoursUrl</code></td></tr>
 </table></div>
+<p>Tiap tambahan hanya muncul kalau datanya diisi. Semuanya ada di <code>sections/tambahan/</code>. File lama yang tersentuh hanya <code>Botan.js</code> (menyisipkan blok) dan <code>BotanTheme.js</code> (meneruskan data).</p>
 
 <h2>4. Yang perlu dicek Maomao</h2>
 <ul>
-<li>Begitu tayang, perubahan ini ikut mengubah <b>semua undangan Botan yang sudah ada</b>, termasuk milik client.</li>
-<li>Tes otomatis Botan sudah disesuaikan tetapi <b>belum dijalankan</b> (butuh database). Lint tanpa error.</li>
-<li>Kirim RSVP dan ucapan, serta putar video, belum dicoba. Belum diuji di HP asli.</li>
+<li>Begitu tayang, undangan Botan milik client yang datanya terisi akan ikut menampilkan tambahan ini.</li>
+<li>Tombol musik lama tidak diubah, jadi video mematikannya dengan menekan tombol itu dari luar. Boleh diganti kalau ada cara yang lebih rapi.</li>
+<li>Lint tanpa error. Tes otomatis <b>belum dijalankan</b> (butuh database). Kirim RSVP dan ucapan belum dicoba, video upload belum dicoba, belum diuji di HP asli.</li>
 </ul>
 </body></html>
