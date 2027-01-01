@@ -308,7 +308,6 @@ body.tanpa-addon .meja{grid-template-columns:1fr;max-width:520px}
       <div><b>Pesan suara dari Alya &amp; Raka</b><div class="gelombang" aria-hidden="true"></div></div>
     </div>
     <p class="teks-suara" id="teksSuara">Musik mulai setelah pesan suara selesai.</p>
-    <button class="btn garis kecil" id="lewati" hidden>Lewati, putar musik</button>
   </div>
   <div class="blok-hitung muncul">
     <p class="nomor">Menuju pembukaan</p>
@@ -544,7 +543,7 @@ function berhentiSuara() {
   suaraAktif = false; jeda.forEach(clearTimeout); jeda = [];
   if (rekaman) rekaman.pause();
   if (window.speechSynthesis) speechSynthesis.cancel();
-  $('#suara').classList.remove('bicara'); $('#lewati').hidden = true; ikon(false);
+  $('#suara').classList.remove('bicara'); ikon(false);
 }
 function selesaiSuara() {
   berhentiSuara();
@@ -553,7 +552,7 @@ function selesaiSuara() {
 }
 function mulaiSuara() {
   berhentiSuara(); musik.pause();
-  suaraAktif = true; $('#suara').classList.add('bicara'); $('#lewati').hidden = false; ikon(true);
+  suaraAktif = true; $('#suara').classList.add('bicara'); ikon(true);
   const teks = t => $('#teksSuara').textContent = '“' + t + '”';
   if (rekaman) { rekaman.currentTime = 0; rekaman.onended = selesaiSuara; teks(PESAN.join(' ')); rekaman.play().catch(selesaiSuara); return; }
   // contoh: suara bawaan HP membacakan pesan, teksnya ikut tampil
@@ -568,7 +567,6 @@ function mulaiSuara() {
 }
 if (window.speechSynthesis) speechSynthesis.getVoices();
 $('#suaraBtn').onclick = () => suaraAktif ? selesaiSuara() : mulaiSuara();
-$('#lewati').onclick = selesaiSuara;
 
 $('#buka').onclick = () => {
   $('#sampul').classList.add('buka'); document.body.classList.remove('terkunci'); tombol.classList.add('ada'); $('#denahBtn').classList.add('ada');
