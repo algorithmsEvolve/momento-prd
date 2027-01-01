@@ -1,5 +1,7 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Template Tema Undangan · Momento</title>
 <style>
+.tb{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.tb>*{padding:7px 4px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-align:center;text-decoration:none;font-weight:600}.tb>span{opacity:.35;border-style:dashed;cursor:default}
+
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 :root{--bg:#f2f2f0;--card:#fff;--ink:#1f242d;--mute:#6b7280;--line:#dcdcd8;--acc:#b07a00;--soft:#ecebe7;--warn:#a85b00;--dev:#2563a8}
 html[data-theme=dark]{--bg:#14171d;--card:#1c2028;--ink:#e8eaee;--mute:#9aa3b2;--line:#2c323d;--acc:#f5c542;--soft:#232833;--warn:#f0a85a;--dev:#7db3f0}
@@ -31,68 +33,68 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
 <p>Tema yang sudah punya code bisa dibuka dan dibaca dokumentasinya. Setiap tema baru yang kita buat masuk ke sini beserta dokumentasi code-nya. Tema yang sudah tayang di website ada di <a href="https://momento.web.id/undangan-digital" target="_blank" rel="noopener">momento.web.id/undangan-digital</a>.</p>
 <p>Label status: <span class="st st-draft">Draft</span> desain belum jadi &nbsp; <span class="st st-design">Design</span> desain sudah fix, belum live &nbsp; <span class="st st-live">Live</span> sudah masuk web Momento (sudah dikerjakan Maomao).</p>
 <h3 id="tema-siap">Sudah dibuat</h3>
-<div class="note dev"><b>Notes for developer</b><br>Lima tema Essential (Zasshi, Gyarari, Taipuraita, Koyomi, Tsuki) <b>sudah tayang di web 28 Des 2026</b>. Revisi demo sore (F38) juga sudah tayang. Tiga tema Classic (Omokage, Heisei, Kasetto) <b>sudah tayang di web 29 Des 2026</b>. Rinciannya di <a href="index.html#development">3.3 Development</a>. Tema Signature <b>Umi</b> <b>sudah tayang di web 31 Des 2026</b>. Empat tema Classic (<b>Keigo</b>, <b>Shiiru</b>, <b>Purikura</b>, <b>Hagaki</b>) <b>sudah tayang di web 30 Des 2026</b>. <b>Botan</b> punya <b>revisi sesuai blueprint</b>, status <b>Design</b>, belum tayang: cek demo dan <a href="tema/demo/botan-dokumentasi.html">catatannya</a>. Tema lama (Botan sampai Aizen, Aozora, Ren, Aozora Sakura) sudah ada di web; di sini hanya sampul dan demonya, tanpa dokumentasi code. Dua tema Signature, <b>Umi</b> dan <b>Pendopo Kamboja</b>, disetujui 30 Des 2026 dan <b>belum dikerjakan di web</b>: lihat tombol Dokumentasi code.</div>
+<div class="note dev"><b>Notes for developer</b><br>Lima tema Essential (Zasshi, Gyarari, Taipuraita, Koyomi, Tsuki) <b>sudah tayang di web 28 Des 2026</b>. Revisi demo sore (F38) juga sudah tayang. Tiga tema Classic (Omokage, Heisei, Kasetto) <b>sudah tayang di web 29 Des 2026</b>. Rinciannya di <a href="index.html#development">3.3 Development</a>. Tema Signature <b>Umi</b> <b>sudah tayang di web 31 Des 2026</b>. Empat tema Classic (<b>Keigo</b>, <b>Shiiru</b>, <b>Purikura</b>, <b>Hagaki</b>) <b>sudah tayang di web 30 Des 2026</b>. <b>Botan</b> punya <b>revisi sesuai blueprint</b>, status <b>Design</b>, belum tayang: cek demo dan <a href="tema/demo/botan-dokumentasi.html">catatannya</a>. Tema lama (Botan sampai Aizen, Aozora, Ren, Aozora Sakura) sudah ada di web; di sini hanya sampul dan demonya, tanpa dokumentasi code. Dua tema Signature, <b>Umi</b> dan <b>Pendopo Kamboja</b>, disetujui 30 Des 2026 dan <b>belum dikerjakan di web</b>: lihat tombol Code.</div>
 <h4 id="siap-essential">Essential</h4>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:12px 0 22px">
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/botan.jpg?v=2" alt="Tema Botan" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Botan</b> <span class="st st-design">Design</span></p>
-    <a href="tema/demo/botan.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/botan-dokumentasi.html" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a><a href="https://momento.web.id/undangan-digital/demo/botan" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Versi tayang</a>
+    <div class="tb"><a href="tema/demo/botan.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/botan-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/botan" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=botan" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/yuugure.jpg?v=2" alt="Tema Yuugure" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Yuugure</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/yuugure" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/yuugure" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=yuugure" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/yamato.jpg?v=2" alt="Tema Yamato" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Yamato</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/yamato" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/yamato" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=yamato" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/yonaka.jpg?v=2" alt="Tema Yonaka" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Yonaka</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/yonaka" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/yonaka" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=yonaka" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/bara.jpg?v=2" alt="Tema Bara" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Bara</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/bara" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/bara" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=bara" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/kage.jpg?v=2" alt="Tema Kage" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Kage</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/kage" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/kage" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=kage" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/aizen-midgreen.jpg?v=2" alt="Tema Aizen" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Aizen</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/aizen-midgreen" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/aizen-midgreen" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=aizen" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/zasshi.png" alt="Tema Zasshi" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Zasshi</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/zasshi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/zasshi-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/zasshi.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/zasshi-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/zasshi" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=zasshi" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/gyarari.png" alt="Tema Gyarari" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Gyarari</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/gyarari.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/gyarari-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/gyarari.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/gyarari-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/gyarari" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=gyarari" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/taipuraita.png" alt="Tema Taipuraita" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Taipuraita</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/taipuraita.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/taipuraita-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/taipuraita.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/taipuraita-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/taipuraita" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=taipuraita" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/koyomi.png" alt="Tema Koyomi" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Koyomi</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/koyomi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/koyomi-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/koyomi.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/koyomi-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/koyomi" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=koyomi" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/tsuki.png" alt="Tema Tsuki" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Tsuki</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/tsuki.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/tsuki-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/tsuki.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/tsuki-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/tsuki" target="_blank" rel="noopener">Live View</a><a href="https://ikcgq2jlprwtl6mogw2tywdey5.seira.page/?t=tsuki" target="_blank" rel="noopener">Wrapped</a></div>
   </div>
 </div>
 
@@ -101,37 +103,37 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/omokage.png" alt="Tema Omokage" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Omokage</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/omokage.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/omokage-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/omokage.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/omokage-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/omokage" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/heisei.png" alt="Tema Heisei" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Heisei</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/heisei.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/heisei-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/heisei.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/heisei-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/heisei" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/kasetto.png" alt="Tema Kasetto" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Kasetto</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/kasetto.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/kasetto-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/kasetto.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/kasetto-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/kasetto" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/keigo.png" alt="Tema Keigo" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Keigo</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/keigo.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/keigo-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/keigo.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/keigo-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/keigo" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/shiiru.png" alt="Tema Shiiru" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Shiiru</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/shiiru.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/shiiru-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/shiiru.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/shiiru-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/shiiru" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/purikura.png" alt="Tema Purikura" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Purikura</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/purikura.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/purikura-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/purikura.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/purikura-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/purikura" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/hagaki.png" alt="Tema Hagaki" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Hagaki</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/hagaki.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/hagaki-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/hagaki.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/hagaki-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/hagaki" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
 </div>
 
@@ -140,12 +142,12 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/umi.png" alt="Tema Umi" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Umi</b> <span class="st st-live">Live</span></p>
-    <a href="tema/demo/umi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/umi-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/umi.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/umi-dokumentasi.html" target="_blank" rel="noopener">Code</a><a href="https://momento.web.id/undangan-digital/demo/umi" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/pendopo.png" alt="Tema Pendopo Kamboja" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Pendopo Kamboja</b> <span class="st st-design">Design</span></p>
-    <a href="tema/demo/pendopo.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/pendopo-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/pendopo.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/pendopo-dokumentasi.html" target="_blank" rel="noopener">Code</a><span>Live View</span><span>Wrapped</span></div>
   </div>
 </div>
 
@@ -154,17 +156,17 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/aozora.jpg?v=2" alt="Tema Aozora" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Aozora</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/aozora" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/aozora" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/ren.jpg?v=2" alt="Tema Ren" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Ren</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/ren" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/ren" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/web/aozora-sakura.jpg?v=2" alt="Tema Aozora Sakura" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Aozora Sakura</b> <span class="st st-live">Live</span></p>
-    <a href="https://momento.web.id/undangan-digital/demo/aozora-sakura" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a>
+    <div class="tb"><span>Demo</span><span>Code</span><a href="https://momento.web.id/undangan-digital/demo/aozora-sakura" target="_blank" rel="noopener">Live View</a><span>Wrapped</span></div>
   </div>
 </div>
 
@@ -179,12 +181,12 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <a href="tema/koneko.png" target="_blank"><img src="tema/koneko-thumb.png" alt="Konsep tema Koneko" width="800" height="560" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px"></a>
     <p style="margin:8px 0 2px"><b>Koneko</b> <span class="st st-draft">Draft</span></p>
-    <a href="tema/koneko.png" target="_blank" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Lihat konsep</a>
+    <div class="tb"><a href="tema/koneko.png" target="_blank" rel="noopener">Demo</a><span>Code</span><span>Live View</span><span>Wrapped</span></div>
   </div>
   <div style="border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:10px">
     <img src="tema/demo/stardew.png" alt="Tema Stardew" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px">
     <p style="margin:8px 0 2px"><b>Stardew</b> <span class="st st-draft">Draft</span></p>
-    <a href="tema/demo/stardew.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Buka tema</a><a href="tema/demo/stardew-dokumentasi.html" target="_blank" rel="noopener" style="display:inline-block;padding:7px 12px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;font-weight:600;margin:4px 6px 0 0">Dokumentasi code</a>
+    <div class="tb"><a href="tema/demo/stardew.html" target="_blank" rel="noopener">Demo</a><a href="tema/demo/stardew-dokumentasi.html" target="_blank" rel="noopener">Code</a><span>Live View</span><span>Wrapped</span></div>
   </div>
 </div>
 <details style="margin:0 0 18px"><summary>Detail konsep Koneko</summary>
