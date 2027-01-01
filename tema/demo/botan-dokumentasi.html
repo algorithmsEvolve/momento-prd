@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dokumentasi code: tema Botan (revisi) | Momento</title>
+<style>
+:root{color-scheme:light dark}
+body{font:15px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.muted{opacity:.7}
+.btn{display:inline-block;padding:8px 14px;border:1px solid rgba(128,128,128,.5);border-radius:8px;text-decoration:none;margin:0 8px 8px 0;font-weight:600}
+.scr{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid rgba(128,128,128,.35);padding:6px 9px;text-align:left;vertical-align:top}
+code{background:rgba(128,128,128,.18);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:auto}pre code{background:none;padding:0}
+</style></head><body>
+<p><a href="../../template.html#siap-essential">← Template Tema Undangan</a></p>
+<h1>Dokumentasi code: tema Botan (revisi)</h1>
+<p class="muted">Tipe Essential. Revisi sesuai blueprint, diminta Vira 1 Jan 2027. Status Design, <b>belum tayang</b>. Untuk dicek Maomao.</p>
+<p><a class="btn" href="botan.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="https://momento.web.id/undangan-digital/demo/botan" target="_blank" rel="noopener">Versi tayang</a></p>
+
+<h2>1. Code</h2>
+<p>Perubahan dibuat di salinan repo website (dasar: <code>787f8a1</code>), tidak di-commit dan tidak di-push. Code mentahnya <b>tidak ditaruh di sini</b> karena repo PRD bisa dibaca umum. Minta berkas <code>botan-revisi.patch</code> ke Vira, lalu jalankan <code>git apply botan-revisi.patch</code>.</p>
+<p><code>botan.html</code> adalah demo statis hasil rakitan dengan data contoh. Jangan dipakai sebagai sumber code.</p>
+
+<h2>2. Urutan halaman</h2>
+<p>Cover, pembuka, mempelai, acara, foto dan video, cerita, RSVP dan ucapan, tanda kasih, dresscode dan Add Yours, penutup, footer Momento.</p>
+
+<h2>3. Yang berubah</h2>
+<div class="scr"><table><tr><th>Bagian</th><th>Isi</th></tr>
+<tr><td>Cover</td><td>Tanpa tanggal, sapaan "Dear". Sapaan belum bisa diganti dari admin</td></tr>
+<tr><td>Mempelai</td><td>Ada "anak ke-". Berdampingan mulai lebar 900px</td></tr>
+<tr><td>Acara</td><td>Simpan Tanggal, peta pratinjau, Lihat Lokasi. Peta memakai <code>mapUrl</code> acara apa adanya, tombol memakai <code>mapsUrl</code> pengaturan dengan cadangan <code>mapsHref</code></td></tr>
+<tr><td>Foto dan video</td><td>6 petak bergiliran, video diputar saat ditekan. Foto besar dirender di luar bagian galeri supaya tidak tertutup lapisan lain</td></tr>
+<tr><td>Tanda kasih</td><td>Amplop digital, alamat kirim, Online Wedding Gift</td></tr>
+<tr><td>Tambahan</td><td>Dresscode dan Add Yours</td></tr>
+<tr><td>Penutup</td><td>Kalimat bawaan: "Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu." (dikarang Levi, belum disetujui)</td></tr>
+</table></div>
+
+<h2>4. Yang perlu dicek Maomao</h2>
+<ul>
+<li>Begitu tayang, perubahan ini ikut mengubah <b>semua undangan Botan yang sudah ada</b>, termasuk milik client.</li>
+<li>Tes otomatis Botan sudah disesuaikan tetapi <b>belum dijalankan</b> (butuh database). Lint tanpa error.</li>
+<li>Kirim RSVP dan ucapan, serta putar video, belum dicoba. Belum diuji di HP asli.</li>
+</ul>
+</body></html>
