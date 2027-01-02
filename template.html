@@ -172,7 +172,20 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
 </div>
 
 <h3 id="initial-logo">Initial Logo</h3>
-<div class="note dev"><b>Notes for developer</b><br>Stok logo inisial gaya klasik untuk semua pasangan huruf A sampai Z, termasuk huruf kembar (676 logo). Status <span class="st st-design">Design</span>: sedang dicek Vira satu per satu, <b>belum dikerjakan di web</b>. File vektor satu warna (<code>#8d9daa</code>, latar transparan) ada di <code>tema/logo/AB.svg</code>: huruf pertama lalu huruf kedua. WV, KL, dan FZ dirapikan manual; AR digambar ulang dengan efek cat air tipis (disetujui 2 Jan 2027); sisanya disusun otomatis.</div>
+<div class="note dev"><b>Notes for developer</b><br>Logo inisial gaya klasik, huruf pertama lalu huruf kedua. <b>Label Fix = sudah disetujui Vira. Sekarang baru 10: AR, AS, AD, RN, KC, MA, WV, OB, HR, SA</b> (2 Jan 2027). Status <span class="st st-design">Design</span>, <b>belum dikerjakan di web</b>. File vektor satu warna (<code>#8d9daa</code>, latar transparan) ada di <code>tema/logo/AS.svg</code>; AR memakai efek cat air tipis. Pasangan lain ada di Stok lama di bawah, <b>belum disetujui</b>: jangan dipakai di web maupun undangan.</div>
+<div class="lg-grid">
+  <div class="lg-k ok"><img src="tema/logo/AR.svg" alt="Logo inisial AR" width="1000" height="1000" loading="lazy"><p>AR <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/AS.svg" alt="Logo inisial AS" width="1000" height="1000" loading="lazy"><p>AS <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/AD.svg" alt="Logo inisial AD" width="1000" height="1000" loading="lazy"><p>AD <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/RN.svg" alt="Logo inisial RN" width="1000" height="1000" loading="lazy"><p>RN <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/KC.svg" alt="Logo inisial KC" width="1000" height="1000" loading="lazy"><p>KC <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/MA.svg" alt="Logo inisial MA" width="1000" height="1000" loading="lazy"><p>MA <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/WV.svg" alt="Logo inisial WV" width="1000" height="1000" loading="lazy"><p>WV <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/OB.svg" alt="Logo inisial OB" width="1000" height="1000" loading="lazy"><p>OB <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/HR.svg" alt="Logo inisial HR" width="1000" height="1000" loading="lazy"><p>HR <span class="st st-live">Fix</span></p></div>
+  <div class="lg-k ok"><img src="tema/logo/SA.svg" alt="Logo inisial SA" width="1000" height="1000" loading="lazy"><p>SA <span class="st st-live">Fix</span></p></div>
+</div>
+<details style="margin:0 0 18px"><summary>Stok lama 676 pasangan (belum disetujui, untuk dicek)</summary>
 <p>Pilih huruf pertama, lalu tandai tiap logo <b>Oke</b> atau <b>Revisi</b>. Ketuk gambarnya untuk memperbesar. Tanda tersimpan di perangkat ini saja, jadi kalau sudah selesai tekan <b>Salin daftar revisi</b> lalu kirim ke Takumi.</p>
 <div id="lg">
   <div class="lg-az" role="group" aria-label="Huruf pertama"></div>
@@ -188,6 +201,7 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   <p class="muted" id="lg-kosong" hidden></p>
   <button type="button" id="lg-lanjut"></button>
 </div>
+</details>
 
 <h3 id="tema-ide">Bank ide, belum dibuat</h3>
 <div class="note dev"><b>Notes for developer</b><br>Ide di bawah <b>belum dipilih, belum dibuat, dan belum punya code</b>, jadi belum perlu dikerjakan. Kecuali yang bertanda "Sudah dibuat": lihat di bagian Sudah dibuat. Stardew sudah punya demo dan dokumentasi code, tetapi masih ide dan belum perlu dikerjakan.</div>
@@ -269,7 +283,7 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
 </style>
 <script>
 (function(){
-var AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),MANUAL={AR:1,WV:1,KL:1,FZ:1},KEY='momento-initial-logo';
+var AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),MANUAL={KL:1,FZ:1},OKE={AR:1,AS:1,AD:1,RN:1,KC:1,MA:1,WV:1,OB:1,HR:1,SA:1},KEY='momento-initial-logo';
 var root=document.getElementById('lg'),az=root.querySelector('.lg-az'),grid=root.querySelector('.lg-grid'),cari=document.getElementById('lg-cari'),
 hitung=document.getElementById('lg-hitung'),kosong=document.getElementById('lg-kosong'),lanjut=document.getElementById('lg-lanjut'),teks=document.getElementById('lg-teks'),salin=document.getElementById('lg-salin');
 var cek={},huruf='A',filter='huruf';
@@ -287,7 +301,7 @@ function ringkas(){
 }
 function kartu(p){
   return '<div class="lg-k '+(cek[p]||'')+'" data-p="'+p+'"><img src="tema/logo/'+p+'.svg" alt="Logo inisial '+p+'" width="1000" height="1000" loading="lazy">'+
-    '<p>'+p+(MANUAL[p]?' <small>dirapikan manual</small>':'')+'</p><div><button type="button" data-v="ok" aria-pressed="false">Oke</button><button type="button" data-v="rev" aria-pressed="false">Revisi</button></div></div>';
+    '<p>'+p+(OKE[p]?' <span class="st st-live">Fix</span>':MANUAL[p]?' <small>dirapikan manual</small>':'')+'</p><div><button type="button" data-v="ok" aria-pressed="false">Oke</button><button type="button" data-v="rev" aria-pressed="false">Revisi</button></div></div>';
 }
 function tampil(){
   var q=cari.value.toUpperCase().replace(/[^A-Z]/g,''),list;
