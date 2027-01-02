@@ -34,20 +34,20 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <pre><code>node gen.js</code></pre>
 
 <h2>2. Alur tamu</h2>
-<p>Sampul (nama mempelai, tanggal, "Kepada Yth."), tombol "Buka undangan". Rekaman suara langsung berbunyi, kamera berjalan ke pendopo. Gambar <b>menahan di depan pintu</b> sampai rekaman hampir selesai, lalu pintu terbuka dan masuk ke halaman hitung mundur tanpa potongan. Pembuka bisa dilewati dan diputar ulang.</p>
+<p>Sampul (nama mempelai, tanggal, "Kepada Yth."), tombol "Buka undangan". Rekaman suara langsung berbunyi, kamera berjalan ke pendopo. Gambar <b>menahan di depan pintu</b> sampai rekaman hampir selesai, lalu pintu terbuka dan masuk ke halaman hitung mundur tanpa potongan. Pembuka bisa dilewati.</p>
 <div class="scr"><table>
 <tr><th>Urutan isi</th><th>Isi</th></tr>
 <tr><td>1. Menanti Hari Bahagia</td><td>Satu layar sendiri (<code>section.pembuka</code>): foto kedua mempelai dan hitung mundur. HP atas bawah, desktop kiri kanan. Isi muncul bertahap lewat class <code>hadir</code>.</td></tr>
-<tr><td>2. Sang Pengantin</td><td>Ayat, foto, nama, orang tua.</td></tr>
+<tr><td>2. Sang Pengantin</td><td>Foto, nama, orang tua (tanpa kartu ayat).</td></tr>
 <tr><td>3. Hari Temanten</td><td>Kalender, Akad, Resepsi, simpan ke kalender.</td></tr>
-<tr><td>4. Lokasi</td><td>Gambar pendopo, pratinjau peta, buka peta, salin alamat, kolam koi.</td></tr>
-<tr><td>5. Jendela Kenangan</td><td>10 foto dalam 6 jendela, berganti bergiliran (tiap jendela 5 detik), video.</td></tr>
-<tr><td>6. Jalan ke Pendopo</td><td>Garis cerita empat kejadian berselang kiri dan kanan, bunga yang bisa diketuk.</td></tr>
+<tr><td>4. Lokasi</td><td>Kartu berbingkai sudut ukir (<code>.ukiran</code>): pratinjau peta di atas, nama gedung, alamat, buka peta, salin alamat. Kolam koi di bawahnya.</td></tr>
+<tr><td>5. Jendela Kenangan</td><td>10 foto dalam 6 jendela, berganti bergiliran (tiap jendela 5 detik) dengan efek daun jendela terbuka dari tengah ke kiri dan kanan (<code>.daun</code>), video.</td></tr>
+<tr><td>6. Jalan ke Pendopo</td><td>Garis cerita empat kejadian berselang kiri dan kanan: ikon kupu-kupu warna-warni, tahun, dan deskripsi tanpa judul. Bunga yang bisa diketuk.</td></tr>
 <tr><td>7. RSVP</td><td>Konfirmasi hadir.</td></tr>
 <tr><td>8. Doa Restu</td><td>Form dan daftar ucapan.</td></tr>
 <tr><td>9. Tanda Kasih</td><td>Rekening, alamat kirim, 6 online wedding gift.</td></tr>
 <tr><td>10. Sebelum Datang</td><td>Dress code, Add Yours.</td></tr>
-<tr><td>11. Penutup</td><td>Satu layar sendiri (<code>section#penutup</code>): kamboja berkumpul jadi karangan di sekitar inisial mengikuti gulir, kutipan mempelai, nama, pendopo kecil, tombol putar ulang, teks kaki tanpa logo. Lapisan bergerak parallax (<code>data-geser</code>).</td></tr>
+<tr><td>11. Penutup</td><td>Satu layar sendiri (<code>section#penutup</code>): kamboja berkumpul jadi karangan di sekitar dua huruf inisial tanpa &amp; (kiri agak naik, kanan agak turun) mengikuti gulir, kutipan mempelai, nama, pendopo kecil, teks kaki tanpa logo. Lapisan bergerak parallax (<code>data-geser</code>).</td></tr>
 </table></div>
 
 <h2>3. Aturan gerak dan tampilan</h2>
