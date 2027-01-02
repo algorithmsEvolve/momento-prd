@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="id" data-t="aozora"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Momento Wrapped, Alya &amp; Raka (contoh)</title>
+<style>
+:root{--red:#a3302a;--dark:#671a1b;--cream:#f5ecdc;--ink:#2d1613;--gold:#c29a58;--leaf:#6b7b55}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;font-family:"Segoe UI",system-ui,sans-serif;background:var(--red);color:var(--ink)}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+.in{margin:auto;width:100%;max-width:1100px}
+.center{text-align:center}
+.red{background:var(--red);color:var(--cream)}.cream{background:var(--cream)}.dark{background:var(--dark);color:var(--cream)}
+h1{font-size:clamp(48px,9vw,120px);line-height:1.05}
+h2{font-size:clamp(30px,4.5vw,56px);line-height:1.15;margin-bottom:28px}
+.lead{font-size:clamp(16px,1.7vw,21px);line-height:1.6;max-width:560px;margin:18px auto 0}
+.kicker{letter-spacing:3px;text-transform:uppercase;font-size:13px;opacity:.8;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stat{background:#fff;border-top:8px solid var(--red);border-radius:6px;padding:30px 12px;text-align:center}
+.stat b{display:block;font:400 clamp(46px,7vw,96px) Georgia,serif;color:var(--red)}
+.wishes{columns:3 260px;column-gap:18px}
+.wish{break-inside:avoid;background:var(--cream);color:var(--ink);border-radius:6px;padding:20px;margin-bottom:18px;line-height:1.55}
+.wish span{display:block;margin-top:10px;font-weight:600;color:var(--red)}
+.note{font-size:13px;opacity:.75;margin-top:18px}
+.pal{display:grid;grid-template-columns:repeat(5,1fr);margin-top:18px;gap:8px}
+.pal div{font-size:13px;text-align:center}
+.pal i{display:block;height:52px;border-radius:6px;margin-bottom:6px;border:1px solid #0002}
+.undangan .pre{display:block;margin:0 auto;width:min(100%,51vh);height:auto;aspect-ratio:10/7;object-fit:cover;border-radius:10px;box-shadow:0 10px 30px #0006}
+.undangan h2{margin-bottom:18px}.link{display:inline-block;margin-top:16px;border:1px solid #f5ecdc66;border-radius:99px;padding:7px 18px;font-size:15px}
+.buka{display:inline-block;margin-top:16px;background:var(--cream);color:var(--red);font-weight:600;text-decoration:none;border-radius:40px;padding:12px 26px}
+.habis,.st-habis .aktif{display:none}.st-habis .habis{display:block}.st-habis .link{text-decoration:line-through}.st-habis .pre{filter:grayscale(1);opacity:.7}
+.ask .card{background:#fff;border-radius:10px;padding:clamp(22px,3vw,40px);max-width:920px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.thumbs img,.ph{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.thumbs img.inv{grid-column:span 3;aspect-ratio:16/9;object-position:top}
+.ph{border:2px dashed var(--red);display:grid;place-items:center;text-align:center;font-size:12px;color:var(--red);padding:6px}
+.card h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:12px}
+.card p{line-height:1.6;margin-bottom:18px}
+button{font:600 15px "Segoe UI",system-ui,sans-serif;border:2px solid var(--red);border-radius:40px;padding:12px 22px;cursor:pointer;background:var(--red);color:#fff}
+button.alt{background:transparent;color:var(--red)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+label{display:block;font-size:14px;margin-bottom:12px}
+input{width:100%;font:16px "Segoe UI",sans-serif;padding:12px;margin-top:5px;border:1px solid #ccb9a0;border-radius:8px}
+.step{display:none}.step.on{display:block}
+.tag{position:fixed;top:10px;left:10px;background:#000a;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;z-index:2}
+#track{position:relative;height:100%;overflow:hidden;touch-action:none;user-select:none}
+section{position:absolute;inset:0;overflow-y:auto;display:flex;padding:60px 6vw 90px;opacity:0;visibility:hidden;transform:translateY(60px) scale(.98);transition:opacity .6s,transform .6s,visibility .6s}
+section.on{opacity:1;visibility:visible;transform:none}
+section.past{transform:translateY(-60px) scale(.98)}
+.ask{touch-action:pan-y}input{user-select:text}
+#bars{position:fixed;top:9px;left:10px;right:10px;display:flex;gap:5px;z-index:3}
+#bars i{flex:1;height:4px;border-radius:4px;background:#0006;overflow:hidden}
+#bars b{display:block;height:100%;width:0;background:#d9a94e;box-shadow:0 0 2px #000a}
+.tag{top:20px!important}
+.on .a{animation:up .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+.on h1.a{animation-name:pop;animation-duration:1.1s}
+.on .wish.a,.on .pal div.a{animation-name:pop}
+@keyframes up{from{opacity:0;transform:translateY(34px)}}
+@keyframes pop{0%{opacity:0;transform:scale(.6) rotate(-3deg)}70%{opacity:1;transform:scale(1.04) rotate(.5deg)}}
+@keyframes drift{from{object-position:40% 50%}to{object-position:60% 50%}}
+.petal{position:absolute;top:-24px;width:12px;height:18px;border-radius:12px 0 12px 0;opacity:.75;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+.cover{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.on .a,.petal{animation:none}.petal{display:none}}
+@media(max-width:720px){
+section{padding:58px 24px 64px}
+.stats{grid-template-columns:1fr;gap:10px}
+.stat{padding:12px}
+h2{margin-bottom:18px}.wish{padding:11px 14px;margin-bottom:8px;font-size:14px;line-height:1.45}.wish span{margin-top:4px}
+.pal{gap:5px}.pal div{font-size:10px}
+.ask .card{grid-template-columns:1fr;gap:18px}
+}
+.flow{height:54vh;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 8%,#000 90%,transparent);mask:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+.on .flow .wishes{animation:roll 18s linear both}
+@keyframes roll{to{transform:translateY(-900px)}}
+.flow .wishes{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-content:start}
+.flow .wish{margin:0}
+#all{background:var(--cream);border-color:var(--cream);color:var(--red);margin-top:14px}
+#list{position:fixed;inset:0;z-index:5;background:var(--dark);color:var(--cream);overflow-y:auto;padding:16px 6vw 40px}
+#list[hidden]{display:none}#list .wishes{columns:3 250px;max-width:1100px;margin:14px auto}
+#shut{position:sticky;top:0;background:var(--cream);color:var(--red)}
+.wishes .wish.alt{background:#a52f2c;color:#fbf1df;border-color:#c9605a}
+.wishes .wish.alt span{color:#f0cf90}
+#list .wishes{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-content:start}
+#list .wish{margin:0}
+.mh{display:grid;grid-template-columns:1fr 1fr;gap:14px 36px;max-width:900px;margin:auto;align-items:center}
+.mh figure{margin:0;text-align:center}
+.mh .foto{grid-row:span 3}
+.mh .foto img{height:62vh;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.mh svg{height:24vh;max-width:100%;border-radius:6px;box-shadow:0 2px 10px #0002}
+.mh figcaption{font-size:12px;opacity:.7;margin-top:4px}
+.mh .story{margin:0;font:italic 17px/1.5 Georgia,serif}
+.mh .pal{margin:0}.mh .pal i{height:34px}
+.run{overflow:hidden;width:100vw;margin-left:calc(50% - 50vw)}
+.rail{display:flex;width:max-content;animation:run 18s linear infinite}
+.rail img{height:32vh;width:auto;margin-right:12px;border-radius:8px}
+@keyframes run{to{transform:translateX(-50%)}}
+.run+.pal{max-width:560px;margin:16px auto 0}.run+.pal i{height:34px}
+.chips{list-style:none;padding:0;margin:16px auto 0;max-width:720px;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.chips li{background:var(--cream);color:var(--red);border-radius:99px;padding:5px 13px;font-size:13px}
+@media(max-width:700px){.mh{grid-template-columns:1fr;gap:10px;justify-items:center}.mh .foto{grid-row:auto}.mh .foto img{height:30vh}.mh svg{height:21vh}.mh .story{font-size:14px;text-align:center}.mh .pal{width:100%}.pal div{line-height:1.2}}
+@media(max-width:700px) and (max-height:720px){.mh{gap:7px}.mh .foto img{height:27vh}.mh svg{height:19vh}.mh .story{font-size:13px;line-height:1.4}.mh .pal i{height:24px}}
+@media(max-width:700px) and (max-height:720px){.rail img{height:26vh}}
+@media(prefers-reduced-motion:reduce){.rail{animation:none}.run{overflow-x:auto}}
+#snd{position:fixed;right:10px;top:18px;z-index:4;width:34px;height:34px;padding:0;border-radius:50%;background:#0004;color:#fff;border:1px solid #fff6;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);font-size:18px;line-height:1}
+#snd span{display:block;animation:putar 4s linear infinite}
+#snd[aria-pressed=true] span{animation-play-state:paused;opacity:.45}
+#snd[aria-pressed=true]::after{content:"";position:absolute;left:8px;right:8px;top:50%;height:2px;margin-top:-1px;background:#fff;border-radius:2px;transform:rotate(-45deg)}
+@keyframes putar{to{transform:rotate(360deg)}}
+#lempar:active{transform:scale(.94)}
+.rahasia{visibility:hidden;max-width:420px;margin:16px auto 0;background:var(--cream);color:var(--ink);border-radius:10px;padding:16px 18px;line-height:1.55;font-size:15px}
+.rahasia b{display:block;color:var(--red);margin-bottom:6px}
+.rahasia.buka-isi{visibility:visible;animation:pop .8s cubic-bezier(.2,.8,.2,1) both}
+#hujan{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+#hujan i{position:absolute;font-style:normal;line-height:1}
+@font-face{font-family:pop;src:url(a/f-pop.ttf);font-display:swap}@font-face{font-family:aozora-Pearl;src:url(a/f-aozora-Pearl.otf);font-display:swap}@font-face{font-family:ren-Gal;src:url(a/f-ren-Gal.woff);font-display:swap}
+:root[data-t=aozora]{--red:#263556;--dark:#263556;--ink:#263556;--cream:#fffff5;--gold:#7e7900;--hd:aozora-Pearl;--bf:pop;--gl:linear-gradient(#fffff5,#fffff5);--ln:#7e790066;--chip:#ffffff;--sheet:#fffff5fa;--bt:#fff;--base:#e3eef7;--m1:#263556;--m2:#3f5f8f;--m3:#afcbdd;--m4:#fffff5;--m5:#7e7900}
+:root[data-t=ren]{--red:#782626;--dark:#782626;--ink:#4a2a2a;--cream:#fffdfb;--gold:#cb877e;--hd:ren-Gal;--bf:pop;--gl:linear-gradient(#fffdfb,#fffdfb);--ln:#78262640;--chip:#ffffff;--sheet:#fffdfbfa;--bt:#fff;--base:#faf8f5;--m1:#782626;--m2:#cb877e;--m3:#fadfdf;--m4:#efeae4;--m5:#d0b6b5}
+:root[data-t=sakura]{--red:#5a6f9e;--dark:#5a6f9e;--ink:#46526e;--cream:#ffffff;--gold:#c995a2;--hd:aozora-Pearl;--bf:pop;--gl:linear-gradient(#ffffff,#ffffff);--ln:#c995a2;--chip:#ffffff;--sheet:#fffffffa;--bt:#fff;--base:#ececed;--m1:#6177a7;--m2:#c995a2;--m3:#d6dee5;--m4:#fffff5;--m5:#747b8a}
+
+section>.in{position:relative}
+[data-t=aozora] #orn::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;background-image:url(a/bg-aozora.webp)}
+[data-t=ren] #orn::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;background-image:url(a/bg-ren.webp)}
+[data-t=sakura] #orn::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;background-image:url(a/bg-sakura.webp);background-position:center top}
+[data-t=aozora] #orn i:nth-child(1){display:block;left:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:429/583;height:auto;background:url(a/biru.webp) left bottom/contain no-repeat}
+[data-t=aozora] #orn i:nth-child(2){display:block;right:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:429/583;height:auto;background:url(a/biru.webp) left bottom/contain no-repeat;transform:scaleX(-1)}
+[data-t=ren] #orn i:nth-child(1){display:block;left:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:543/755;height:auto;background:url(a/mawar-ki.webp) left bottom/contain no-repeat}
+[data-t=ren] #orn i:nth-child(2){display:block;right:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:543/755;height:auto;background:url(a/mawar-ka.webp) right bottom/contain no-repeat}
+[data-t=sakura] #orn i:nth-child(1){display:block;left:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:429/583;height:auto;background:url(a/biru.webp) left bottom/contain no-repeat}
+[data-t=sakura] #orn i:nth-child(2){display:block;right:0;bottom:0;width:clamp(112px,34vw,300px);aspect-ratio:429/583;height:auto;background:url(a/biru.webp) left bottom/contain no-repeat;transform:scaleX(-1)}
+/* aozora: garis emas ganda seperti undangannya */
+:root[data-t=aozora] section:not(.kisah)>.in:not(:has(>.card)),:root[data-t=aozora] .ask .card{border:1px solid #7e790099!important;border-radius:18px!important;outline:1px solid #7e790055;outline-offset:-7px}
+[data-t=aozora] :is(section button:not(.alt):not(#shut),.buka,#all){border-radius:99px}
+/* ren: kertas putih, garis marun tipis */
+:root[data-t=ren] section:not(.kisah)>.in:not(:has(>.card)),:root[data-t=ren] .ask .card{border:1.5px solid #78262655!important;border-radius:22px!important}
+[data-t=ren] :is(section button:not(.alt):not(#shut),.buka,#all){border-radius:14px}
+/* aozora sakura: bingkai lengkung, garis dan tombol merah muda */
+:root[data-t=sakura] section:not(.kisah)>.in:not(:has(>.card)),:root[data-t=sakura] .ask .card{border:1.5px solid #c995a2!important;border-radius:72px 72px 20px 20px!important}
+[data-t=sakura] section:not(.kisah)>.in:not(:has(>.card)),[data-t=sakura] .ask .card{padding-top:34px!important}
+:root:root:root[data-t=sakura] :is(section button:not(.alt):not(#shut),.buka,#all){background:#bd8391;border-color:#bd8391;border-radius:12px}
+
+html,body{font-family:var(--bf),system-ui,sans-serif;background:var(--base);color:var(--ink)}
+h1,h2,.big,.stat b{font-family:var(--hd),Georgia,serif!important}
+.red,.cream,.dark{background:transparent;color:var(--ink)}
+#orn{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#orn i{position:absolute;display:none;background-repeat:no-repeat;background-size:contain}
+#track{z-index:1}
+:where([data-t=taipuraita],[data-t=koyomi],[data-t=tsuki],[data-t=aozora],[data-t=ren],[data-t=sakura]) section>.in:not(:has(>.card)),:where([data-t=taipuraita],[data-t=koyomi],[data-t=tsuki],[data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card,:where([data-t=gyarari]) section:first-of-type>.in,#list{background:var(--gl);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--ln);border-radius:28px;box-shadow:0 18px 44px #0000002e}
+section>.in:not(:has(>.card)){padding:clamp(20px,3.5vw,44px)}
+.stat,.wish,.wishes .wish.alt,.chips li,.rahasia{background:var(--chip);border:1px solid var(--ln);color:var(--ink);box-shadow:0 4px 14px #00000014}
+.stat{border-top:1px solid var(--ln);border-radius:18px}.wish{border-radius:16px}
+.wish span,.wishes .wish.alt span,.stat b,.rahasia b{color:var(--red)}
+.ask .card,.card h2,.card p,label{color:var(--ink)}
+input{background:#fff;color:#222}
+button,.buka,#all{font-family:var(--bf),system-ui,sans-serif;background:var(--red);border:1px solid var(--red);color:var(--bt);box-shadow:0 8px 20px #0000002e}
+button.alt,#shut{background:transparent;color:var(--red);border:1px solid var(--red)}
+#shut{background:var(--sheet)}.link{border-color:var(--red)}
+.hp{display:block;position:relative;width:max-content;margin:0 auto;padding:7px;border-radius:32px;background:#15161b;box-shadow:inset 0 0 0 1.5px #7a7e89,0 18px 40px #0005}
+.hp::before{content:"";position:absolute;z-index:2;top:12px;left:50%;width:30%;height:11px;margin-left:-15%;border-radius:99px;background:#15161b}
+.hp::after{content:"";position:absolute;right:-3px;top:24%;width:3px;height:13%;border-radius:0 3px 3px 0;background:#3a3d46}
+.undangan .hp .pre,.thumbs .hp img.inv{display:block;margin:0;width:auto;max-width:none;height:min(36vh,440px);aspect-ratio:390/844;object-fit:cover;border-radius:26px;box-shadow:none}
+.thumbs .hp{grid-column:span 3;padding:5px;border-radius:22px}.thumbs .hp img.inv{height:22vh;border-radius:18px}.thumbs .hp::before{top:8px;height:7px}
+.run{width:auto;margin:0;border-radius:18px}.rail img{height:28vh;border-radius:16px;background:#ffffff80}
+.mh svg{border-radius:16px}
+#list{inset:14px;z-index:6;color:var(--ink);background:var(--sheet)}
+#bars i{background:#8885}#bars b{background:var(--red);box-shadow:none}
+.tag{display:none}
+#pilih{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:6px;align-items:center;padding:4px;border-radius:99px;background:#fffffff0;box-shadow:0 8px 24px #0003;font:14px system-ui,sans-serif;color:#222}
+#pilih button,#pilih select{font:600 14px system-ui,sans-serif;background:#eee;color:#222;border:0;border-radius:99px;box-shadow:none;padding:6px 12px}
+[data-t=yonaka] h1,[data-t=kage] h1{font-size:clamp(28px,8vw,52px)!important;line-height:1.5!important;white-space:nowrap;margin-top:6px}
+[data-t=yonaka] h2,[data-t=kage] h2{font-size:clamp(23px,6.2vw,36px)!important;line-height:1.9!important}
+.mh .story{font-family:var(--bf),system-ui,sans-serif!important}
+[data-t=yonaka] .stat b,[data-t=kage] .stat b{font-size:40px!important;line-height:1.3!important}
+[data-t=aizen] .stat b,[data-t=yonaka] .stat b,[data-t=kage] .stat b{font-family:var(--bf),system-ui,sans-serif!important}
+:root[data-t=yonaka]{--base:linear-gradient(170deg,#1c192c,#2a2444 55%,#15121f)}
+[data-t=yonaka] #orn::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#38315f,#15132a)}
+:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) .ask .card{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ask .thumbs,.ask .thumbs .hp{display:none!important}
+:root .ask .card{grid-template-columns:1fr;max-width:480px;margin:auto;text-align:center}
+:root .ask .card .row{justify-content:center}
+:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) .ask .card{background:linear-gradient(150deg,#ffffffa8,#ffffff42);border:1px solid #ffffffb0;border-radius:24px;padding:28px 22px;box-shadow:0 10px 30px #0000001f,inset 0 1px 0 #ffffff80;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
+:root:is([data-t=yonaka],[data-t=aizen]) .ask .card{background:linear-gradient(150deg,#ffffff33,#ffffff0f);border-color:#ffffff55;box-shadow:inset 0 1px 0 #ffffff40}
+:root[data-t=zasshi] .ask .card{border-color:#14141433}
+:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) .wish,:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) .wishes .wish.alt{background:linear-gradient(150deg,#ffffffa8,#ffffff42);border:1px solid #ffffffe0;-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);box-shadow:0 10px 24px #00000018,inset 0 1px 0 #fff}
+:is([data-t=yonaka],[data-t=aizen]) .wish,:is([data-t=yonaka],[data-t=aizen]) .wishes .wish.alt{background:linear-gradient(150deg,#ffffff33,#ffffff0f);border-color:#ffffff55;box-shadow:inset 0 1px 0 #ffffff40}
+:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) :is(button:not(.alt):not(#shut):not(#pilih *),.buka,#all){background:linear-gradient(180deg,#ffffff59,#ffffff0d),color-mix(in srgb,var(--red) 80%,transparent);border:1px solid #ffffffa6;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 8px 22px #0003,inset 0 1px 0 #ffffff80}
+:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen],[data-t=zasshi],[data-t=gyarari]) button.alt{background:#ffffff40;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+:is([data-t=botan],[data-t=yuugure],[data-t=bara],[data-t=kage],[data-t=gyarari]){--chip:#fffdf9}
+:root[data-t=yamato]{--chip:#f8f6f2}
+:root[data-t=yonaka]{--chip:#2c2845}:root[data-t=aizen]{--chip:#0c4043}
+:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm{font-size:clamp(34px,12.3vw,48px)!important;white-space:nowrap;line-height:1.6!important}
+:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm .amp{font-size:.6em;vertical-align:.1em;margin:0 .12em}
+[data-t=yuugure] h1.nm{font-size:clamp(44px,15.4vw,60px)!important}
+[data-t=bara] h1.nm{font-size:clamp(40px,13.8vw,54px)!important}
+[data-t=aizen] h1.nm{font-size:clamp(52px,19.5vw,76px)!important}
+[data-t=yamato] h1.nm{font-size:clamp(32px,11.5vw,45px)!important}
+:is([data-t=yonaka],[data-t=kage]) h1.nm{font-size:clamp(30px,10.2vw,40px)!important;line-height:2!important;margin-bottom:18px}
+h1.nm b{font:inherit}
+:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm b{display:block;}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm{white-space:normal!important;line-height:1.08!important;margin:10px 0 14px}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm .amp{display:block;font-size:.42em!important;line-height:1.1;margin:0}
+:root[data-t=botan] h1.nm{font-size:clamp(55px,min(20.0vw,10.3vh),78px)!important}
+:root[data-t=yamato] h1.nm{font-size:clamp(55px,min(20.0vw,10.3vh),78px)!important}
+:root[data-t=zasshi] h1.nm{font-size:clamp(57px,min(21.0vw,10.8vh),82px)!important}
+:root[data-t=yuugure] h1.nm{font-size:clamp(70px,min(25.6vw,13.2vh),100px)!important}
+:root[data-t=bara] h1.nm{font-size:clamp(64px,min(23.6vw,12.1vh),92px)!important}
+:root[data-t=aizen] h1.nm{font-size:clamp(76px,min(27.5vw,14vh),108px)!important}
+:root[data-t=yonaka] h1.nm{font-size:clamp(44px,min(16vw,8.2vh),62px)!important}
+:root[data-t=kage] h1.nm{font-size:clamp(44px,min(16vw,8.2vh),62px)!important}
+:root:is([data-t=yonaka],[data-t=kage]) h1.nm{line-height:1.85!important;margin:38px 0 22px}
+:root:is([data-t=yonaka],[data-t=kage]) h1.nm .amp{margin:4px 0 8px;line-height:1.3}
+:root[data-t=zasshi] h1.nm b{width:max-content;margin:0 auto;padding:0 14px;background:linear-gradient(transparent 38%,#f6d338 38% 74%,transparent 74%)}
+[data-t=zasshi] :is(button:not(.alt):not(#shut):not(#pilih *),.buka,#all){background:linear-gradient(180deg,#ffffff26,#ffffff00),#141414;color:#fff;border-color:#141414}
+[data-t=zasshi] .wish,[data-t=zasshi] .wishes .wish.alt{background:linear-gradient(150deg,#fffffff0,#fff3b8a6);border-color:#14141422}
+:is([data-t=botan],[data-t=yuugure],[data-t=bara],[data-t=kage]) section :is(p,h2,.kicker){text-shadow:0 0 6px #fff,0 0 12px #fff,0 0 3px #fff}
+:is([data-t=yonaka],[data-t=aizen]) section :is(p,h2,.kicker){text-shadow:0 0 6px #000,0 0 12px #000c}
+:is([data-t=botan],[data-t=aizen],[data-t=yonaka]) section :is(.wish p,.card p,.card h2),[data-t] .wish p{text-shadow:none}
+[data-t=yonaka] h1.nm .amp,[data-t=kage] h1.nm .amp{vertical-align:-.3em}
+/* botan: biru buram cuma di sampul, sisanya krem polos */
+:root[data-t=botan]{--base:#f6f1ea}
+:root[data-t=botan] #orn::before{inset:-24px;filter:blur(6px);background-image:linear-gradient(135deg,#ffffff4d,#ffffff0d 45%,#ffffff33),url(a/bg-botan-d.png)}
+:root[data-t=botan] #orn::before,:root[data-t=botan] #orn::after{transition:opacity .6s}
+:root[data-t=botan]:has(#track>section:not(:first-child).on) #orn::before,:root[data-t=botan]:has(#track>section:not(:first-child).on) #orn::after{opacity:0}
+:root[data-t=botan] *{text-shadow:none!important}
+:root[data-t=botan] :is(section button,.buka,.link,#all){font:600 15px/normal var(--bf),system-ui,sans-serif!important}
+:root[data-t=botan] section{padding-top:64px;padding-bottom:64px}
+:root[data-t=botan] .rahasia:not(.buka-isi){display:none}
+/* ornamen tema baru */
+[data-t=zasshi] #orn::after{content:"";position:absolute;left:18px;right:18px;top:64px;border-top:3px solid #141414}
+[data-t=gyarari] section:first-of-type>.in{border-radius:2px!important}
+[data-t=gyarari] #orn::before{content:"";position:absolute;left:0;right:0;top:64px;height:7px;background:#2b2c2e}
+[data-t=gyarari] #orn::after{content:"";position:absolute;left:50%;top:64px;width:min(94vw,760px);height:72vh;transform:translateX(-50%);background:radial-gradient(closest-side at 25% 20%,#fff,transparent),radial-gradient(closest-side at 75% 20%,#fff,transparent)}
+[data-t=gyarari] section:first-of-type>.in{border:8px solid #18191b;box-shadow:0 22px 34px #0004}
+[data-t=taipuraita] section>.in:not(:has(>.card)),[data-t=taipuraita] .ask .card{border:10px solid transparent;border-radius:6px!important;background:linear-gradient(#f1e9d8,#f1e9d8) padding-box,repeating-linear-gradient(-45deg,#b3342b 0 14px,#fbf7ec 14px 24px,#2f4f7a 24px 38px,#fbf7ec 38px 48px) border-box}
+[data-t=koyomi] #orn::before{content:"";position:absolute;left:0;right:0;top:0;height:62px;background:radial-gradient(circle at 28% 55%,#f4efe4 0 5px,#231f1c 6px 10px,transparent 11px),radial-gradient(circle at 72% 55%,#f4efe4 0 5px,#231f1c 6px 10px,transparent 11px),#b3362a}
+[data-t=koyomi] #orn::after{content:"12";position:absolute;right:-.06em;bottom:-.16em;font:700 60vw/1 Osw,sans-serif;color:#b3362a;opacity:.14}
+[data-t=koyomi] section>.in:not(:has(>.card)),[data-t=koyomi] .ask .card{border-radius:4px;border-top:10px solid #b3362a}
+[data-t=koyomi] #bars{top:4px}
+[data-t=tsuki] #orn::before{content:"";position:absolute;right:6vw;top:66px;width:min(19vw,104px);aspect-ratio:1;border-radius:50%;border:1px solid #d9bd83;background:radial-gradient(circle at 40% 38%,#f6ead0,#d9bd83 70%,#b99a5e);box-shadow:0 0 70px 14px #d9bd8366;opacity:.85}
+@media(max-width:720px){section{padding:74px 14px 24px}section>.in:not(:has(>.card)){padding:22px 16px}.mh .foto img{height:24vh}.mh svg{height:18vh}.flow{height:46vh}.rail img{height:22vh}}
+@media(min-width:900px) and (min-height:560px){
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm b,:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm .amp{display:inline}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm b{display:inline-block}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm{white-space:nowrap!important}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm .amp{font-size:.5em!important;margin:0 -.06em}
+:root[data-t=botan] h1.nm{font-size:min(8.9vw,15.9vh,152px)!important}
+:root[data-t=yuugure] h1.nm{font-size:min(11.5vw,20.4vh,196px)!important}
+:root[data-t=yamato] h1.nm{font-size:min(8.9vw,15.9vh,152px)!important}
+:root[data-t=yonaka] h1.nm{font-size:min(8.2vw,14.7vh,141px)!important}
+:root[data-t=bara] h1.nm{font-size:min(10.5vw,18.8vh,180px)!important}
+:root[data-t=kage] h1.nm{font-size:min(8.2vw,14.7vh,141px)!important}
+:root[data-t=aizen] h1.nm{font-size:min(14.6vw,25.9vh,248px)!important}
+:root[data-t=zasshi] h1.nm{font-size:min(11.1vw,19.7vh,189px)!important}
+:root:root[data-t=yonaka] h1.nm{margin:.54em 0 .98em!important;line-height:1.05!important;font-size:min(7.2vw,11.9vh,119px)!important}
+:root:root[data-t=kage] h1.nm{margin:.54em 0 .98em!important;line-height:1.05!important;font-size:min(7.2vw,11.9vh,119px)!important}
+:root:root[data-t=aizen] h1.nm{margin:14px 0 .45em!important;line-height:1.15!important}
+:root:root[data-t=bara] h1.nm{margin:14px 0 .22em!important;line-height:1.15!important}
+:root:root[data-t=yuugure] h1.nm{margin:14px 0 .15em!important;line-height:1.15!important}
+:root .ask .card{max-width:700px;padding:52px 56px}
+:root .ask .card h2{font-size:46px}
+:root .ask .card p,:root .ask .card button,:root .ask .card label{font-size:19px}
+}
+@media(max-width:700px) and (max-height:720px){.mh .foto img{height:20vh}.mh svg{height:15vh}.chips li{font-size:11px;padding:3px 9px}.rail img{height:18vh}}
+.ask .card .judul{display:none}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card{display:flex;flex-direction:column;width:100%;height:min(540px,calc(100svh - 140px));overflow-y:auto}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card>div:not(.thumbs){flex:1;display:flex;flex-direction:column}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .judul{display:block;margin:0}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .step.on{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:14px}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .step h2{font-family:var(--bf),system-ui,sans-serif!important;font-weight:400;font-size:20px!important;line-height:1.5!important;margin:0}
+:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .step :is(p,label,.row){margin:0}:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .step>button{align-self:center}
+@media(min-width:900px) and (min-height:560px){:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card{max-width:760px;height:min(580px,calc(100svh - 140px))}:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) .ask .card .step h2{font-size:26px!important}}
+
+[data-t] section>.in:not(:has(>.card)){margin-top:auto;margin-bottom:auto}
+:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) h1.nm{line-height:1.15!important}
+@media(max-width:899px),(max-height:559px){
+:root:root:root:is([data-t=aozora],[data-t=sakura]) h1.nm{font-size:clamp(46px,16.5vw,68px)!important}
+:root:root:root[data-t=ren] h1.nm{font-size:clamp(64px,23vw,96px)!important;line-height:1.05!important}
+}
+@media(min-width:900px) and (min-height:560px){
+:root:root:root:is([data-t=aozora],[data-t=sakura]) h1.nm{font-size:min(6.6vw,11.5vh,104px)!important}
+:root:root:root[data-t=ren] h1.nm{font-size:min(9.5vw,17vh,155px)!important}
+}
+@media(max-width:600px) and (max-height:580px){:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body section:first-of-type h1{font-size:44px!important}:root:root:root:root[data-t=ren] body section:first-of-type h1{font-size:58px!important}}
+:root:root:root:root[data-t=ren] body section h2:not(.judul):not(.step h2){font-size:34px!important;line-height:1.2!important;text-wrap:balance}
+:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body section h2:not(.judul):not(.step h2){font-size:26px!important;line-height:1.4!important;text-wrap:balance}
+:root:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body section.ask .card h2.judul{line-height:1.4!important}
+@media(max-width:600px){
+:root:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body h1.nm{font-size:clamp(40px,13vw,52px)!important;line-height:1.25!important;letter-spacing:.03em}
+:root:root:root:root:root[data-t=ren] body h1.nm{font-size:clamp(52px,17vw,68px)!important;line-height:1.15!important;letter-spacing:.02em}
+:root:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body section h2:not(.step h2):not(#x){font-size:21px!important;line-height:1.55!important;letter-spacing:.04em}
+:root:root:root:root:root[data-t=ren] body section h2:not(.step h2):not(#x){font-size:27px!important;line-height:1.35!important;letter-spacing:.02em}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .step h2{font-size:18px!important}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section :is(p,.lead):not(#x){font-size:12.5px!important;line-height:1.7!important;letter-spacing:.01em}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .note:not(#x){font-size:10.5px!important}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section :is(button,a.btn,.btn,.link):not(#x){font-size:12.5px!important}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .stat{font-size:12px!important}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .stat b{font-size:28px!important;line-height:1.4!important;letter-spacing:.04em}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .wish{font-size:11.5px!important;line-height:1.6!important}
+:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section .chips li{font-size:10px!important}
+}
+/*bunga-hp*/@media(max-width:600px){:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) #orn i:nth-child(-n+2){width:76px!important}:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section:not(.ask):not(.kisah){padding-bottom:96px!important}}
+/*renggang*/@media(max-width:600px){:root:root:root:root:root:root:is([data-t=aozora],[data-t=sakura]) body h2:not(#x){letter-spacing:.07em!important;font-variant-ligatures:none!important}}
+/*polos*/@media(max-width:600px){:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section:not(.ask):not(.kisah)>.in:not(#x){background:none!important;border:0!important;box-shadow:none!important;outline:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section:not(.ask):not(.kisah)>.in:not(#x)::before,:root:root:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section:not(.ask):not(.kisah)>.in:not(#x)::after{display:none!important}}
+@media(min-width:900px) and (min-height:560px){section>.in.undangan{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:clamp(40px,7vw,110px);max-width:960px;text-align:left;align-items:center}.undangan>*{grid-column:1}.undangan>.kicker{grid-row:2}.undangan>h2{grid-row:3;text-wrap:balance}.undangan>h2+.hp+div{grid-row:4}.undangan>.aktif,.undangan>.habis{grid-row:5}.undangan>.hp{grid-column:2;grid-row:1/-1}:root .undangan .hp .pre{height:min(68vh,660px)}.undangan .lead{margin-left:0;margin-right:0}}
+.fav-hint{position:sticky;top:48px;z-index:1;width:max-content;max-width:100%;margin:10px auto 0;padding:7px 16px;border-radius:99px;background:var(--sheet);border:1px solid var(--ln);font-size:13px;text-align:center;color:var(--ink)}
+#list .wish{position:relative;cursor:pointer;user-select:none;touch-action:manipulation}
+#list .wish.fav{outline:2px solid var(--red);outline-offset:-2px;padding-right:38px}
+#list .wish.fav::after{content:"\2665";position:absolute;right:13px;top:10px;font-size:20px;color:var(--red)}
+.kisah>.in{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.kisah .story{position:relative;flex:none;height:min(76svh,calc((100vw - 48px)*16/9),820px);aspect-ratio:9/16}
+.kisah canvas{display:block;width:100%;height:100%;border-radius:18px;box-shadow:0 18px 44px #0004}
+#lingkar{position:absolute;left:34.3%;top:22.65%;width:31.4%;height:17.7%;margin:0;border-radius:50%;cursor:pointer}
+#lingkar input{display:none}
+.kisah .aksi{display:flex;align-items:center;gap:10px}
+:root .kisah #acak{flex:none;width:42px;height:42px;min-width:0;margin:0;padding:11px;border-radius:50%;cursor:pointer}
+#acak svg{display:block;width:100%;height:100%}
+:root .kisah #bagi{margin:0;font:600 15px/normal var(--bf),system-ui,sans-serif;padding:12px 34px;border-radius:40px;cursor:pointer}
+:root .kisah{padding-top:58px;padding-bottom:14px}
+:root[data-t=taipuraita] .kisah>.in,:root[data-t=koyomi] .kisah>.in,:root[data-t=tsuki] .kisah>.in,:root[data-t=aozora] .kisah>.in,:root[data-t=ren] .kisah>.in,:root[data-t=sakura] .kisah>.in{padding:14px 10px}
+
+/* HP, Botan sampai Aizen: nama satu baris, isian lebih kecil */
+@media(max-width:899px),(max-height:559px){
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) h1.nm{white-space:nowrap!important;line-height:1.5!important;margin:12px 0!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) h1.nm b,:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) h1.nm .amp{display:inline!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) h1.nm .amp{font-size:.55em!important;margin:0 .1em!important;line-height:1!important;vertical-align:.08em!important}
+:root:root:root[data-t=botan] h1.nm{font-size:clamp(34px,12.3vw,48px)!important}
+:root:root:root[data-t=yuugure] h1.nm{font-size:clamp(42px,14.6vw,58px)!important}
+:root:root:root[data-t=yamato] h1.nm{font-size:clamp(32px,11.5vw,45px)!important}
+:root:root:root[data-t=yonaka] h1.nm{font-size:clamp(32px,11vw,44px)!important}
+:root:root:root[data-t=bara] h1.nm{font-size:clamp(38px,13vw,52px)!important}
+:root:root:root[data-t=kage] h1.nm{font-size:clamp(32px,11vw,44px)!important}
+:root:root:root[data-t=aizen] h1.nm{font-size:clamp(48px,17vw,68px)!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body :is(.kicker,.note,.story,#nope){font-size:11.5px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section .lead{font-size:14px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section :is(.stat,.step p,#nope){font-size:14px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body :is(section button,.buka,.link,#all,#shut){font-size:13.5px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section :is(h2:not(.judul),#nope){font-size:26px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section .stat b{font-size:40px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body :is(.wish,.wish span,.wish p,#nope){font-size:12.5px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section :is(.rahasia,.rahasia b,#nope){font-size:13.5px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section .step h2{font-size:18px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section .step label{font-size:12.5px!important}
+:root:root:is([data-t=botan],[data-t=yuugure],[data-t=yamato],[data-t=yonaka],[data-t=bara],[data-t=kage],[data-t=aizen]) body section .ask .card .judul{font-size:21px!important}
+:root:root:root[data-t=aizen] body section .ask .card .judul{font-size:38px!important}
+}
+@media(max-width:899px),(max-height:559px){
+:root:root:root:is([data-t=yonaka],[data-t=kage]) h1.nm{font-size:clamp(28px,9.2vw,36px)!important;margin:26px 0 22px!important;line-height:1.4!important}
+:root:root:root:is([data-t=yonaka],[data-t=kage]) body section h2:not(.judul){font-size:22px!important;line-height:1.5!important}
+:root:root:root[data-t=aizen] body section h2:not(.judul){font-size:34px!important}
+:root:root:root[data-t=yuugure] body section h2:not(.judul){font-size:28px!important}
+}
+@media(max-width:899px),(max-height:559px){
+:root:root:root:is([data-t=yonaka],[data-t=kage]) h1.nm{margin-bottom:36px!important}
+:root:root:root:is([data-t=yonaka],[data-t=kage]) body section h2:not(.judul){margin-bottom:24px!important}
+}
+/* halaman akhir: tanpa lantai abu di Gyarari, tanpa kotak luar di Taipuraita, Koyomi, Tsuki */
+:root[data-t=gyarari]:has(.kisah.on){--base:linear-gradient(#eceeee,#eceeee)}
+:root:root:root:is([data-t=taipuraita],[data-t=koyomi],[data-t=tsuki],[data-t=aozora],[data-t=ren],[data-t=sakura]) .kisah>.in{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0!important}
+@media(max-width:899px),(max-height:559px){
+:root:root:root .kisah{padding:0 0 8px}
+:root:root:root .kisah>.in{padding:0!important;margin-top:0;justify-content:flex-start;gap:6px}
+:root .kisah .story{margin-top:14px;height:min(177.8vw,calc(100svh - 76px))}
+:root .kisah canvas{border-radius:0;box-shadow:none;-webkit-mask-image:linear-gradient(#000 94%,#0000),linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000);mask-image:linear-gradient(#000 94%,#0000),linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}
+}
+/* judul tanpa glow di semua tema */
+:root:root:root section :is(h1,h1 *,h2,h2 *,.kicker,.judul){text-shadow:none!important}
+/* penutup lempar bunga: benar-benar di tengah; pesan rahasia baru makan tempat setelah terbuka */
+:root .rahasia:not(.buka-isi){display:none}
+:root:root:root #track>section:has(#lempar){padding-top:64px;padding-bottom:64px;justify-content:center}
+:root:root:root section:has(#lempar)>.in{margin-top:auto;margin-bottom:auto}
+:root:root:root .ask .card .judul{margin-top:18px}
+@media(min-width:900px) and (min-height:560px){:root:root:root .ask .card{height:min(580px,calc(100svh - 170px))}}
+/* halaman ringkasan di HP: tanpa latar dan hiasan halaman, cukup gambar yang siap dibagikan */
+@media(max-width:899px),(max-height:559px){
+:root:has(#track>section.kisah.on) #orn{visibility:hidden}
+:root:root:root[data-t=botan]:has(.kisah.on){--base:linear-gradient(#f6f1ea,#f6f1ea)}
+:root:root:root[data-t=yuugure]:has(.kisah.on){--base:linear-gradient(#f7eee9,#f7eee9)}
+:root:root:root[data-t=yamato]:has(.kisah.on){--base:linear-gradient(#d4c8ba,#d4c8ba)}
+:root:root:root[data-t=yonaka]:has(.kisah.on){--base:linear-gradient(#1c192c,#1c192c)}
+:root:root:root[data-t=bara]:has(.kisah.on){--base:linear-gradient(#fdf2f1,#fdf2f1)}
+:root:root:root[data-t=kage]:has(.kisah.on){--base:linear-gradient(#e7e5e0,#e7e5e0)}
+:root:root:root[data-t=aizen]:has(.kisah.on){--base:linear-gradient(#00282c,#00282c)}
+:root:root:root[data-t=zasshi]:has(.kisah.on){--base:linear-gradient(#ffffff,#ffffff)}
+:root:root:root[data-t=gyarari]:has(.kisah.on){--base:linear-gradient(#eceeee,#eceeee)}
+:root:root:root[data-t=taipuraita]:has(.kisah.on){--base:linear-gradient(#2c4a42,#2c4a42)}
+:root:root:root[data-t=koyomi]:has(.kisah.on){--base:linear-gradient(#f4efe4,#f4efe4)}
+:root:root:root[data-t=tsuki]:has(.kisah.on){--base:linear-gradient(#0a0f20,#0a0f20)}
+:root .kisah canvas{-webkit-mask-image:linear-gradient(#000 98.5%,#0000),linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000);mask-image:linear-gradient(#000 98.5%,#0000),linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000)}
+:root:root:root[data-t=yamato] #orn i{width:40vw}
+:root:root:root[data-t=yamato] #orn i:nth-of-type(1){left:-9vw!important}
+:root:root:root[data-t=yamato] #orn i:nth-of-type(2){right:-9vw!important}
+}
+
+html,body{overflow:hidden;overscroll-behavior:none}
+:root:root #track>section{overflow:hidden}
+:root:root #list{display:flex;flex-direction:column;overflow:hidden;padding-bottom:64px}
+:root:root #list[hidden]{display:none}
+:root:root #list .wishes{flex:1;min-height:0;width:100%;overflow:hidden;align-content:start}
+:root:root #list .wishes .lain{display:none}
+#hal{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;align-items:center;gap:18px;color:var(--ink);font-size:14px}
+#hal button{width:40px;height:40px;padding:0;border-radius:50%;font-size:22px;line-height:1}
+#hal button:disabled{opacity:.35}
+:root:root:root .ask .card{max-height:none;overflow:visible}
+
+:root:root .ask{touch-action:none}
+:root:root:root:root body section.ask .card h2.judul{font-size:var(--jd,30px)!important;line-height:1.15!important;text-wrap:balance}
+:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section.ask .card>div:has(>h2.judul){justify-content:center}
+:root:root:root:is([data-t=aozora],[data-t=ren],[data-t=sakura]) body section.ask .card>div>.step{flex:0 1 auto;margin-top:22px}
+@media(max-width:600px){:root:root:root:root body section.ask .card .row{flex-direction:column;align-items:center;gap:12px}
+:root:root:root:root body section.ask .card .row>button{min-width:170px}}
+@media(max-width:600px){
+:root:root:root:root[data-t=omokage] body section:not(.kisah)>.in:not(:has(>.card)){padding:34px 28px 30px!important}
+:root:root:root:root[data-t=purikura] body section:not(.kisah)>.in:not(:has(>.card)){padding:34px 32px 32px!important}
+:root:root:root:root:is([data-t=omokage],[data-t=purikura]) body .stat{padding-top:8px!important;padding-bottom:8px!important}
+:root:root:root:root:is([data-t=omokage],[data-t=purikura]) body .stat b{font-size:34px!important;line-height:1.2!important}}
+@media(max-width:600px) and (max-height:580px){:root:root:root:root:root[data-t=purikura] body section:not(.kisah)>.in:not(:has(>.card)){padding-top:28px!important;padding-bottom:28px!important}}
+@media(max-width:899px),(max-height:559px){:root:root:root[data-t=aozora]:has(.kisah.on){--base:linear-gradient(#e3eef7,#e3eef7)}:root:root:root[data-t=ren]:has(.kisah.on){--base:linear-gradient(#faf8f5,#faf8f5)}:root:root:root[data-t=sakura]:has(.kisah.on){--base:linear-gradient(#ececed,#ececed)}}
+</style><style>.pal div{text-shadow:0 0 5px var(--paper,#fff)}:is([data-t=botan],[data-t=aizen],[data-t=yonaka]) .pal div{background:var(--chip);border-radius:8px;text-shadow:none;padding-bottom:2px}</style><style>.duo{white-space:nowrap}@media(max-width:899px),(max-height:559px){.duo{display:block}}</style><style>:root:root:root:root .kisah #bagi{width:46px;height:46px;padding:0!important;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}</style></head><body>
+<div id="orn" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="tag">Contoh, data karangan</div>
+<main id="track">
+<section class="red center cover"><div class="in">
+<div class="kicker">Momento Wrapped</div>
+<h1 class="nm"><b>Alya</b> <span class="amp">&amp;</span> <b>Raka</b></h1>
+<p class="lead">12 Juni 2027, hari yang kalian tunggu-tunggu. Terima kasih ya sudah percaya sama Momento. Boleh kami ceritain sedikit perjalanannya?</p>
+<button id="mulai" class="buka">Buka ceritanya</button>
+<p class="note">Nanti ketuk untuk lanjut, tahan untuk jeda</p>
+</div></section>
+
+<section class="dark center"><div class="in undangan">
+<div class="kicker" id="tm">Tema Aozora</div>
+<h2>Undangan yang kalian pilih</h2>
+<span class="hp"><img class="pre" data-cover alt="Tampilan undangan Alya dan Raka, tema Koyomi"></span>
+<div><p class="link">momento.web.id/alya-raka</p></div>
+<div class="aktif">
+<p class="lead">Linknya masih aktif sampai 12 Juni 2028, jadi boleh mampir lagi kapan aja kalau lagi kangen.</p>
+<span class="buka">Buka undangan</span>
+</div>
+<div class="habis">
+<p class="lead">Masa aktifnya sudah selesai, jadi linknya lagi istirahat. Kalau mau dibuka lagi, bisa diperpanjang Rp50.000 per tahun, linknya tetap sama.</p>
+<p class="note">Kabari aja lewat @momentoprjct, ya.</p>
+</div>
+</div></section>
+
+<section class="cream center"><div class="in">
+<h2>Ternyata banyak yang sayang sama kalian</h2>
+<div class="stats">
+<div class="stat"><b>250</b>tamu diundang</div>
+<div class="stat"><b>187</b>bilang mau datang</div>
+<div class="stat"><b>100</b>ucapan dan doa masuk</div>
+</div></div></section>
+
+<section class="dark"><div class="in">
+<h2 class="center">Ada titipan doa buat kalian</h2>
+<div class="flow"><div class="wishes">
+<div class="wish">Selamat menempuh hidup baru! Semoga jadi rumah paling nyaman buat satu sama lain.<span>Dinda</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga rukun sampai rambut memutih.<span>Bagas</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga sabarnya panjang dan tawanya banyak.<span>Tante Ratna</span></div>
+<div class="wish">Akhirnya sah juga. Semoga sakinah, mawaddah, warahmah.<span>Nisa</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga rezekinya lancar dan hatinya lapang.<span>Fajar & keluarga</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Saling jaga terus, ya.<span>Rizky</span></div>
+<div class="wish">Barakallahu lakuma. Ditunggu undangan makan di rumah barunya.<span>Putri</span></div>
+<div class="wish">Acaranya hangat sekali. Jangan lupa tetap pacaran, ya.<span>Om Hendra</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga setiap pulang selalu terasa senang.<span>Sari</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga rukun sampai rambut memutih.<span>Andi</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga sabarnya panjang dan tawanya banyak.<span>Maya</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Bude Wati</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga rezekinya lancar dan hatinya lapang.<span>Yoga</span></div>
+<div class="wish">Akhirnya sah juga. Saling jaga terus, ya.<span>Intan</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga sakinah, mawaddah, warahmah.<span>Pak Surya</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Jangan lupa tetap pacaran, ya.<span>Lala</span></div>
+<div class="wish">Barakallahu lakuma. Semoga setiap pulang selalu terasa senang.<span>Dimas</span></div>
+<div class="wish">Acaranya hangat sekali. Ditunggu undangan makan di rumah barunya.<span>Keluarga Wijaya</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga segera diberi kabar gembira berikutnya.<span>Ayu</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Reza</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga rezekinya lancar dan hatinya lapang.<span>Tika</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga sabarnya panjang dan tawanya banyak.<span>Mas Arif</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga sakinah, mawaddah, warahmah.<span>Vina</span></div>
+<div class="wish">Akhirnya sah juga. Jangan lupa tetap pacaran, ya.<span>Galih</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Saling jaga terus, ya.<span>Bu Yanti</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Ditunggu undangan makan di rumah barunya.<span>Dinda</span></div>
+<div class="wish">Barakallahu lakuma. Semoga segera diberi kabar gembira berikutnya.<span>Bagas</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga setiap pulang selalu terasa senang.<span>Tante Ratna</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga rukun sampai rambut memutih.<span>Nisa</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga sabarnya panjang dan tawanya banyak.<span>Fajar & keluarga</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga sakinah, mawaddah, warahmah.<span>Rizky</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga rezekinya lancar dan hatinya lapang.<span>Putri</span></div>
+<div class="wish">Selamat ya, kalian berdua! Saling jaga terus, ya.<span>Om Hendra</span></div>
+<div class="wish">Akhirnya sah juga. Ditunggu undangan makan di rumah barunya.<span>Sari</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Jangan lupa tetap pacaran, ya.<span>Andi</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga setiap pulang selalu terasa senang.<span>Maya</span></div>
+<div class="wish">Barakallahu lakuma. Semoga rukun sampai rambut memutih.<span>Bude Wati</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga segera diberi kabar gembira berikutnya.<span>Yoga</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Intan</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga rezekinya lancar dan hatinya lapang.<span>Pak Surya</span></div>
+<div class="wish">Selamat menempuh hidup baru! Saling jaga terus, ya.<span>Lala</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga sakinah, mawaddah, warahmah.<span>Dimas</span></div>
+<div class="wish">Selamat ya, kalian berdua! Jangan lupa tetap pacaran, ya.<span>Keluarga Wijaya</span></div>
+<div class="wish">Akhirnya sah juga. Semoga setiap pulang selalu terasa senang.<span>Ayu</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Ditunggu undangan makan di rumah barunya.<span>Reza</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga segera diberi kabar gembira berikutnya.<span>Tika</span></div>
+<div class="wish">Barakallahu lakuma. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Mas Arif</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga rukun sampai rambut memutih.<span>Vina</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga sabarnya panjang dan tawanya banyak.<span>Galih</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga sakinah, mawaddah, warahmah.<span>Bu Yanti</span></div>
+<div class="wish">Selamat menempuh hidup baru! Jangan lupa tetap pacaran, ya.<span>Dinda</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Saling jaga terus, ya.<span>Bagas</span></div>
+<div class="wish">Selamat ya, kalian berdua! Ditunggu undangan makan di rumah barunya.<span>Tante Ratna</span></div>
+<div class="wish">Akhirnya sah juga. Semoga segera diberi kabar gembira berikutnya.<span>Nisa</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga setiap pulang selalu terasa senang.<span>Fajar & keluarga</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga rukun sampai rambut memutih.<span>Rizky</span></div>
+<div class="wish">Barakallahu lakuma. Semoga sabarnya panjang dan tawanya banyak.<span>Putri</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Om Hendra</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga rezekinya lancar dan hatinya lapang.<span>Sari</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Saling jaga terus, ya.<span>Andi</span></div>
+<div class="wish">Selamat menempuh hidup baru! Ditunggu undangan makan di rumah barunya.<span>Maya</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Jangan lupa tetap pacaran, ya.<span>Bude Wati</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga setiap pulang selalu terasa senang.<span>Yoga</span></div>
+<div class="wish">Akhirnya sah juga. Semoga rukun sampai rambut memutih.<span>Intan</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga segera diberi kabar gembira berikutnya.<span>Pak Surya</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Lala</span></div>
+<div class="wish">Barakallahu lakuma. Semoga rezekinya lancar dan hatinya lapang.<span>Dimas</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga sabarnya panjang dan tawanya banyak.<span>Keluarga Wijaya</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Semoga sakinah, mawaddah, warahmah.<span>Ayu</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Jangan lupa tetap pacaran, ya.<span>Reza</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga setiap pulang selalu terasa senang.<span>Tika</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Ditunggu undangan makan di rumah barunya.<span>Mas Arif</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga segera diberi kabar gembira berikutnya.<span>Vina</span></div>
+<div class="wish">Akhirnya sah juga. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Galih</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga rukun sampai rambut memutih.<span>Bu Yanti</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga sabarnya panjang dan tawanya banyak.<span>Dinda</span></div>
+<div class="wish">Barakallahu lakuma. Semoga sakinah, mawaddah, warahmah.<span>Bagas</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga rezekinya lancar dan hatinya lapang.<span>Tante Ratna</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Saling jaga terus, ya.<span>Nisa</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Ditunggu undangan makan di rumah barunya.<span>Fajar & keluarga</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga segera diberi kabar gembira berikutnya.<span>Rizky</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga setiap pulang selalu terasa senang.<span>Putri</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga rukun sampai rambut memutih.<span>Om Hendra</span></div>
+<div class="wish">Akhirnya sah juga. Semoga sabarnya panjang dan tawanya banyak.<span>Sari</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga jadi rumah paling nyaman buat satu sama lain.<span>Andi</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga rezekinya lancar dan hatinya lapang.<span>Maya</span></div>
+<div class="wish">Barakallahu lakuma. Saling jaga terus, ya.<span>Bude Wati</span></div>
+<div class="wish">Acaranya hangat sekali. Semoga sakinah, mawaddah, warahmah.<span>Yoga</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Jangan lupa tetap pacaran, ya.<span>Intan</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga setiap pulang selalu terasa senang.<span>Pak Surya</span></div>
+<div class="wish">Selamat menempuh hidup baru! Semoga rukun sampai rambut memutih.<span>Lala</span></div>
+<div class="wish">Selamat berbahagia, pengantin baru. Semoga segera diberi kabar gembira berikutnya.<span>Dimas</span></div>
+<div class="wish">Selamat ya, kalian berdua! Semoga jadi rumah paling nyaman buat satu sama lain.<span>Keluarga Wijaya</span></div>
+<div class="wish">Akhirnya sah juga. Semoga rezekinya lancar dan hatinya lapang.<span>Ayu</span></div>
+<div class="wish">Maaf belum bisa datang, tapi doanya sampai. Semoga sabarnya panjang dan tawanya banyak.<span>Reza</span></div>
+<div class="wish">Terharu lihat kalian sampai di hari ini. Semoga sakinah, mawaddah, warahmah.<span>Tika</span></div>
+<div class="wish">Barakallahu lakuma. Jangan lupa tetap pacaran, ya.<span>Mas Arif</span></div>
+<div class="wish">Acaranya hangat sekali. Saling jaga terus, ya.<span>Vina</span></div>
+<div class="wish">Cie, resmi jadi suami istri. Ditunggu undangan makan di rumah barunya.<span>Galih</span></div>
+<div class="wish">Ikut bahagia sekali lihat kalian. Semoga segera diberi kabar gembira berikutnya.<span>Bu Yanti</span></div>
+</div></div>
+<p class="center"><button id="all">Baca semua 100 ucapan</button></p>
+<p class="note center">Tenang, ucapan ini cuma buat kalian, nggak ikut kami bagikan.</p>
+</div></section>
+
+<section class="cream"><div class="in">
+<h2 class="center">Masih ingat maharnya?</h2>
+<div class="mh">
+<figure class="foto"><img src="a/mahar-a.webp" alt="Mahar"></figure>
+<p class="story">Waktu itu Alya pengin serba merah marun, bunganya penuh di sekeliling, dan nama kalian ditulis sambung. Kalau Raka, titipannya cuma satu: logam mulianya harus kelihatan jelas di tengah.</p>
+<figure class="desain"><svg viewBox="0 0 300 340" role="img" aria-label="Preview desain mahar"><rect width="300" height="340" fill="#fff"/><rect x="14" y="14" width="272" height="312" rx="4" fill="#fbf6ee" style="stroke:var(--m4)" stroke-width="7"/><path d="M70 270V135a80 80 0 0 1 160 0v135z" style="fill:var(--m1)"/><circle cx="75" cy="70" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="69" cy="81" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="56" cy="81" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="49" cy="70" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="55" cy="59" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="69" cy="59" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="62" cy="70" r="7" style="fill:var(--m4)"/><circle cx="108" cy="52" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="102" cy="63" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="89" cy="63" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="82" cy="52" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="89" cy="41" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="102" cy="41" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="95" cy="52" r="7" style="fill:var(--m4)"/><circle cx="61" cy="108" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="55" cy="119" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="42" cy="119" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="35" cy="108" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="41" cy="97" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="55" cy="97" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="48" cy="108" r="7" style="fill:var(--m4)"/><circle cx="251" cy="262" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="245" cy="273" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="232" cy="273" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="225" cy="262" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="232" cy="251" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="245" cy="251" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="238" cy="262" r="7" style="fill:var(--m4)"/><circle cx="218" cy="280" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="212" cy="291" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="199" cy="291" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="192" cy="280" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="199" cy="269" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="212" cy="269" r="12" style="fill:var(--m2);stroke:var(--m1)" /><circle cx="205" cy="280" r="7" style="fill:var(--m4)"/><circle cx="265" cy="225" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="259" cy="236" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="246" cy="236" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="239" cy="225" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="246" cy="214" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="259" cy="214" r="12" style="fill:var(--m1);stroke:var(--m1)" /><circle cx="252" cy="225" r="7" style="fill:var(--m4)"/><circle cx="79" cy="268" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="73" cy="279" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="60" cy="279" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="53" cy="268" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="59" cy="257" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="73" cy="257" r="12" style="fill:var(--m3);stroke:var(--m1)" /><circle cx="66" cy="268" r="7" style="fill:var(--m4)"/><circle cx="253" cy="62" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="247" cy="73" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="234" cy="73" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="227" cy="62" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="234" cy="51" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="247" cy="51" r="12" style="fill:var(--m5);stroke:var(--m1)" /><circle cx="240" cy="62" r="7" style="fill:var(--m4)"/><g text-anchor="middle" style="fill:var(--m3)" font-family="Georgia,serif"><text x="150" y="128" font-size="30" font-style="italic">Alya</text><text x="150" y="152" font-size="20">&amp;</text><text x="150" y="182" font-size="30" font-style="italic">Raka</text><text x="150" y="206" font-size="11">12 . 06 . 2027</text><text x="150" y="254" font-size="10">Logam mulia 5 gram</text></g><rect x="134" y="215" width="32" height="22" rx="3" style="fill:var(--m4)"/></svg><figcaption>Ini desain yang waktu itu kalian setujui</figcaption></figure>
+<div class="pal">
+<div><i style="background:var(--m1)"></i>Utama</div>
+<div><i style="background:var(--m2)"></i>Kedua</div>
+<div><i style="background:var(--m3)"></i>Dasar</div>
+<div><i style="background:var(--m4)"></i>Aksen</div>
+<div><i style="background:var(--m1)"></i>Lembut</div>
+</div>
+</div></div></section>
+<section class="dark center"><div class="in">
+<h2>Barisan paling cantik hari itu</h2>
+<div class="run"><div class="rail">
+<img src="a/ses-3.webp" alt="Seserahan">
+<img src="a/ses-5.webp" alt="Seserahan">
+<img src="a/ses-7.webp" alt="Seserahan">
+</div></div>
+<div class="pal">
+<div><i style="background:var(--m2)"></i>Kedua</div>
+<div><i style="background:#d98c74"></i>Koral</div>
+<div><i style="background:var(--m3)"></i>Dasar</div>
+<div><i style="background:#b98b5e"></i>Kayu</div>
+<div><i style="background:#6b7b55"></i>Hijau daun</div>
+</div>
+<ul class="chips"><li>Seperangkat alat salat</li><li>Al-Qur’an</li><li>Perawatan kulit</li><li>Riasan</li><li>Parfum</li><li>Tas</li><li>Sepatu</li><li>Kain dan baju</li><li>Handuk</li><li>Perhiasan</li></ul>
+</div></section>
+
+<section class="red center"><div class="in">
+<h2>Makasih ya, <span class="duo">Alya &amp; Raka</span></h2>
+<p class="lead">Acaranya cuma sehari, tapi ceritanya masih panjang. Senang sekali Momento bisa ikut ada di halaman pertamanya.</p>
+<button id="lempar" class="buka">Lempar bunga &#10047;</button>
+<p class="note" id="kata" aria-live="polite">Lempar tiga kali, ada yang nyelip di buketnya.</p>
+<div class="rahasia"><b>Pesan rahasia dari Momento</b>Kalau nanti debat soal siapa yang lupa matiin lampu, ingat hari ini dulu, ya. Kalian pernah sekompak ini.</div>
+</div></section>
+
+<section class="cream ask"><div class="in"><div class="card">
+<div class="thumbs">
+<span class="hp"><img class="inv" data-cover alt="Tampilan undangan"></span>
+<img src="a/mahar-b.webp" alt="Mahar"><img src="a/ses-3.webp" alt="Seserahan">
+
+</div>
+<div>
+<h2 class="judul">Satu hal lagi, ya</h2>
+<div class="step on" id="s1">
+<h2>Boleh kami pamerin sedikit?</h2>
+<p>Kami pengin cerita soal kalian di Instagram Momento, pakai tampilan undangan, foto mahar dan seserahan. Ucapan dari tamu nggak ikut, kok.</p>
+<div class="row"><button data-go="s2">Boleh dong</button><button class="alt" data-go="no">Simpan aja</button></div>
+</div>
+<div class="step" id="s2">
+<h2>Sekalian collab, yuk?</h2>
+<p>Kalau mau, unggahannya juga nongol di profil Instagram kalian setelah undangan collab diterima.</p>
+<div class="row"><button data-go="s3">Mau dong</button><button class="alt" data-go="yes">Nggak usah dulu</button></div>
+</div>
+<form class="step" id="s3">
+<h2>Boleh tahu username Instagram kalian?</h2>
+<label>Username pertama<input required pattern="@?[A-Za-z0-9._]{1,30}" placeholder="@username" autocomplete="off"></label>
+<label>Username pasangan (boleh dikosongin)<input pattern="@?[A-Za-z0-9._]{1,30}" placeholder="@username" autocomplete="off"></label>
+<button>Kirim</button>
+</form>
+<div class="step" id="collab"><h2>Siap, makasih ya</h2><p>Nanti tolong terima undangan collab dari @momentoprjct di Instagram kalian, ya.</p></div>
+<div class="step" id="yes"><h2>Asyik, makasih ya</h2><p>Kami unggah tanpa collab. Selamat menempuh hidup baru, ya.</p></div>
+<div class="step" id="no"><h2>Siap, nggak apa-apa</h2><p>Semuanya tetap jadi milik kalian. Terima kasih sudah ajak kami ikut di hari bahagia kalian. Selamat menempuh hidup baru, ya.</p></div>
+</div></div></div></section>
+<section class="cream center kisah"><div class="in"><div class="story"><canvas id="kanvas" width="1080" height="1920" role="img" aria-label="Preview story hari bahagia Alya dan Raka"></canvas><label id="lingkar" aria-label="Upload foto kalian"><input id="pasang" type="file" accept="image/*"></label></div><div class="aksi"><button type="button" id="bagi" aria-label="Simpan gambar" title="Simpan gambar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg></button><button type="button" id="acak" aria-label="Ganti kata-kata" title="Ganti kata-kata"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/><path d="M3 12A9 9 0 0 1 18.500 5.800L21 8"/><path d="M21 3v5h-5"/></svg></button></div></div></section>
+</main>
+<div id="pilih"><button id="prv" aria-label="Tema sebelumnya">&lsaquo;</button><select id="sel" aria-label="Pilih tema"><option value="aozora">1. Aozora</option><option value="ren">2. Ren</option><option value="sakura">3. Aozora Sakura</option></select><button id="nxt" aria-label="Tema berikutnya">&rsaquo;</button></div>
+<script>
+{const C={"aozora":"a/cv-aozora.webp","ren":"a/cv-ren.webp","sakura":"a/cv-sakura.webp"},K=Object.keys(C);
+const set=v=>{if(!C[v])v=K[0];document.documentElement.dataset.t=v;document.querySelectorAll('[data-cover]').forEach(i=>i.src=C[v]);sel.value=v;tm.textContent='Tema '+sel.selectedOptions[0].text.split('. ')[1];history.replaceState(0,'',(q=>(q.set('t',v),'?'+q))(new URLSearchParams(location.search)))};
+const go=d=>set(K[(K.indexOf(sel.value)+d+K.length)%K.length]);
+sel.onchange=()=>{set(sel.value);sel.blur()};prv.onclick=()=>go(-1);nxt.onclick=()=>go(1);
+set(new URLSearchParams(location.search).get('t'))}
+</script>
+<div id="bars"></div>
+<button id="snd" aria-label="Matikan atau nyalakan musik" aria-pressed="false"><span>&#9834;</span></button>
+<div id="list" hidden><button id="shut">Tutup</button><div class="wishes"></div></div>
+<script>
+const t=document.getElementById('track'),S=[...t.children],n=S.length,bars=document.getElementById('bars');
+bars.innerHTML='<i><b></b></i>'.repeat(n);
+const fill=[...bars.querySelectorAll('b')],dur=[0,9,6,18,11,12,12,0];
+S.forEach(s=>s.querySelectorAll('.kicker,h1,h2:not(.card h2),.lead,.note,.stat,.mh figure,.story,.run,.pal div,.chips li,.pre,.link,.buka,.card').forEach((e,i)=>{e.classList.add('a');e.style.setProperty('--d',(.25+Math.min(i,12)*.18)+'s')}));
+// contoh: ?status=habis menampilkan versi undangan yang sudah tidak aktif
+if(new URLSearchParams(location.search).get('status')==='habis')t.classList.add('st-habis');
+const cols=['var(--cream)','var(--gold)','var(--red)'];
+for(let i=0;i<22;i++){const p=document.createElement('span');p.className='petal';p.style.cssText='left:'+(i*4.6)+'%;background:'+cols[i%3]+';animation-duration:'+(5+i%5)+'s;animation-delay:-'+(i*1.7%7)+'s';S[0].appendChild(p)}
+let c=0,el=0,last=null,held=false;
+let ac,master,bus,muted=location.search.includes("diam"),pick=0;
+const CH=[[50,54,57],[45,49,52],[47,50,54],[42,45,49],[43,47,50],[50,54,57],[43,47,50],[45,49,52]];
+const MEL=[[78,76,74,73,71,69,71,73],[74,73,71,69,67,66,67,64],[74,78,81,79,78,74,78,76,74,71,74,81,79,83,81,79]];
+const hz=m=>440*Math.pow(2,(m-69)/12);
+const env=(x,o,t,a,v,d)=>{const g=x.createGain();g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d);g.connect(o);return g};
+const osc=(x,g,type,f,t,d,cents)=>{const s=x.createOscillator();s.type=type;s.frequency.value=f;s.detune.value=cents||0;s.connect(g);s.start(t);s.stop(t+d+.05);return s};
+const noise=x=>x.nz||(x.nz=(()=>{const b=x.createBuffer(1,x.sampleRate,x.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return b})());
+const hit=(x,o,t,type,f,v,d)=>{const s=x.createBufferSource(),q=x.createBiquadFilter();s.buffer=noise(x);q.type=type;q.frequency.value=f;s.connect(q);q.connect(env(x,o,t,.002,v,d));s.start(t,Math.random()*.5,d+.02)};
+const INST={
+keys:(x,o,t,m,d,v)=>{const g=env(x,o,t,.012,v,d);osc(x,g,'sine',hz(m),t,d,-6);osc(x,g,'sine',hz(m),t,d,7);osc(x,env(x,o,t,.005,v*.25,d*.35),'sine',hz(m)*2,t,d)},
+piano:(x,o,t,m,d,v)=>{osc(x,env(x,o,t,.006,v,d),'triangle',hz(m),t,d);osc(x,env(x,o,t,.004,v*.35,d*.5),'sine',hz(m)*2,t,d,3);osc(x,env(x,o,t,.003,v*.12,d*.25),'sine',hz(m)*3,t,d,5)},
+strings:(x,o,t,m,d,v)=>{const g=x.createGain(),q=x.createBiquadFilter();q.type='lowpass';q.frequency.value=Math.min(3200,hz(m)*4+500);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+Math.min(.45,d*.35));g.gain.setValueAtTime(v,t+d*.85);g.gain.linearRampToValueAtTime(0,t+d+.35);g.connect(q);q.connect(o);const l=x.createOscillator(),a=x.createGain();l.frequency.value=5.2;a.gain.value=7;l.connect(a);[-8,8].forEach(c=>a.connect(osc(x,g,'sawtooth',hz(m),t,d+.4,c).detune));l.start(t);l.stop(t+d+.4)},
+pluck:(x,o,t,m,d,v)=>{const C=x.pl||(x.pl={});if(!C[m]){const sr=x.sampleRate,N=Math.round(sr/hz(m)),b=x.createBuffer(1,sr*2,sr),a=b.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=i<N?Math.random()*2-1:(a[i-N]+a[i-N+1])*.498;for(let i=1;i<N*2;i++)a[i]=(a[i]+a[i-1])/2;C[m]=b}const s=x.createBufferSource(),g=x.createGain();s.buffer=C[m];g.gain.setValueAtTime(v,t);g.gain.setTargetAtTime(0,t+d,.12);s.connect(g);g.connect(o);s.start(t);s.stop(t+d+.6)},
+bell:(x,o,t,m,d,v)=>{osc(x,env(x,o,t,.003,v,d),'sine',hz(m),t,d);osc(x,env(x,o,t,.002,v*.22,d*.3),'sine',hz(m)*2.76,t,d)},
+kick:(x,o,t,m,d,v)=>{const s=osc(x,env(x,o,t,.004,v,.28),'sine',120,t,.28);s.frequency.exponentialRampToValueAtTime(45,t+.2)},
+snare:(x,o,t,m,d,v)=>hit(x,o,t,'bandpass',1700,v,.18),
+hat:(x,o,t,m,d,v)=>hit(x,o,t,'highpass',7000,v,.05),
+crackle:(x,o,t,m,d,v)=>hit(x,o,t,'highpass',2500,v,.012)};
+const make=(bpm,beats,part)=>{const e=[],b=60/bpm,L=beats*b;MEL.forEach((mel,p)=>CH.forEach((c,i)=>{const at=(p*8+i)*L,per=mel.length/8,notes=mel.slice(i*per,(i+1)*per);part({p,i,c,at,b,L,notes,add:(inst,off,m,d,v)=>e.push([at+off,inst,m,d,v])})}));return{e:e.sort((a,z)=>a[0]-z[0]),len:24*L}};
+const SONGS=[{n:'Kanon Waltz Dansa',g:1.7,wet:.35,cut:9000,...make(132,3,({p,c,b,L,notes,add})=>{
+ add('piano',0,c[0]-12,b*1.6,.19);[1,2].forEach(k=>c.forEach(m=>add('piano',k*b,m+12,b*.8,.045)));
+ notes.forEach((m,k)=>{const s=L/notes.length;add('bell',k*s,m,s*1.6,.11);add('strings',k*s,m-12,s,.022)});
+ add('kick',0,0,0,.14);add('hat',b,0,0,.035);add('hat',2*b,0,0,.035)})}];
+const chain=(x,out,s)=>{const bus=x.createGain(),q=x.createBiquadFilter(),cv=x.createConvolver(),w=x.createGain(),cp=x.createDynamicsCompressor();const len=Math.round(x.sampleRate*2.2),ir=x.createBuffer(2,len,x.sampleRate);for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}cv.buffer=ir;bus.gain.value=s.g||1;q.type='lowpass';q.frequency.value=s.cut;w.gain.value=s.wet;bus.connect(q);q.connect(cp);q.connect(cv);cv.connect(w);w.connect(cp);cp.connect(out);return bus};
+let queue=0,base=0,old=null;
+const play_=()=>{if(bus)bus.disconnect();bus=chain(ac,master,SONGS[pick]);queue=0;base=ac.currentTime+.1};
+const pump=()=>{const s=SONGS[pick];for(;;){if(queue>=s.e.length){queue=0;base+=s.len}const [at,inst,m,d,v]=s.e[queue];const t=base+at;if(t>ac.currentTime+.5)break;if(t>ac.currentTime-.05)INST[inst](ac,bus,t,m,d,v);queue++}};
+const music=()=>{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A();master=ac.createGain();master.gain.value=muted?0:.9;master.connect(ac.destination);play_();setInterval(pump,100)};
+let unlocked=0;const fresh=()=>Date.now()-unlocked<600;
+const unlock=()=>{if(ac&&ac.state!=='running'){unlocked=Date.now();ac.resume()}};
+['pointerup','touchend','click','keydown'].forEach(v=>addEventListener(v,unlock,true));
+music();
+if(ac)ac.resume();
+mulai.onclick=()=>go(1);
+// penutup: lempar bunga, lemparan ketiga membuka pesan
+const hujan=document.body.appendChild(Object.assign(document.createElement('div'),{id:'hujan'}));
+let lemparan=0;
+lempar.onclick=()=>{lemparan++;el=0;
+ const r=lempar.getBoundingClientRect(),warna=['#f5ecdc','#c29a58','#e8a39b','#fff'],bentuk=['\u273F','\u2740','\u2665'];
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<36;i++){const p=document.createElement('i');p.textContent=bentuk[i%3];
+  p.style.cssText='left:'+(r.left+r.width/2)+'px;top:'+r.top+'px;color:'+warna[i%4]+';font-size:'+(14+Math.random()*22)+'px';hujan.appendChild(p);
+  const x=(Math.random()-.5)*innerWidth*.9,y=-(90+Math.random()*innerHeight*.45),putar=(Math.random()-.5)*720;
+  p.animate([{transform:'translate(0,0)',opacity:1},{transform:'translate('+x*.7+'px,'+y+'px) rotate('+putar/2+'deg)',opacity:1,offset:.4},{transform:'translate('+x+'px,'+(y+innerHeight*.6)+'px) rotate('+putar+'deg)',opacity:0}],{duration:1500+Math.random()*900,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=()=>p.remove()}
+ if(ac)[74,78,81,86].forEach((m,i)=>INST.bell(ac,master,ac.currentTime+i*.07,m,.7,.1));
+ kata.textContent=lemparan===1?'Cieee, selamat ya (lagi)!':lemparan===2?'Sekali lagi, yang semangat.':'Ketuk di luar tombol untuk lanjut.';
+ if(lemparan>=3){document.querySelector('.rahasia').classList.add('buka-isi');lempar.innerHTML='Lempar lagi &#10047;'}};
+const paint=()=>document.querySelectorAll('.wishes').forEach(g=>{const k=getComputedStyle(g).gridTemplateColumns.split(' ').length;[...g.children].forEach((e,i)=>e.classList.toggle('alt',(i%k+Math.floor(i/k))%2===1))});
+addEventListener('resize',paint);paint();
+all.onclick=()=>{const l=list.querySelector('.wishes');if(!l.children.length)l.innerHTML=document.querySelector('.flow .wishes').innerHTML;list.hidden=false;paint();hold(true)};
+shut.onclick=()=>{list.hidden=true;hold(false)};
+snd.onclick=()=>{if(fresh())return;muted=!muted;if(master)master.gain.value=muted?0:.9;snd.setAttribute('aria-pressed',muted)};
+document.addEventListener('visibilitychange',()=>ac&&(document.hidden?ac.suspend():ac.resume()));
+document.querySelectorAll('.rail').forEach(r=>{const one=r.innerHTML,k=Math.ceil(5/r.children.length);r.innerHTML=one.repeat(k*2);r.style.animationDuration=(r.children.length/2*4)+'s'});
+const count=()=>S[c].querySelectorAll('.stat b').forEach((b,i)=>{const to=+(b.dataset.v||(b.dataset.v=b.textContent)),k=Math.max(0,Math.min(1,(el-.4-i*.22)/1.6));b.textContent=Math.round(to*(1-Math.pow(1-k,3)))});
+const go=i=>{c=Math.max(0,Math.min(n-1,i));el=0;S.forEach((s,j)=>{s.classList.toggle('on',j===c);s.classList.toggle('past',j<c)});fill.forEach((f,j)=>f.style.width=j<c||(c&&j===c&&!dur[c])?'100%':'0');count()};
+const tick=now=>{if(last!==null&&!held){el+=Math.min(.1,(now-last)/1000);if(dur[c]){fill[c].style.width=Math.min(100,el/dur[c]*100)+'%';if(el>=dur[c])go(c+1)}count()}last=now;requestAnimationFrame(tick)};
+let y0=0,x0=0,t0=0,down=false;
+const hold=v=>{held=v;S[c].getAnimations({subtree:true}).forEach(a=>v?a.pause():a.play())};
+t.addEventListener('pointerdown',e=>{if(e.target.closest('a,button,input,label,canvas,.card,.rahasia'))return;down=true;x0=e.clientX;y0=e.clientY;t0=Date.now();hold(true)});
+addEventListener('pointerup',e=>{if(!down)return;down=false;hold(false);const dy=e.clientY-y0;if(Math.abs(dy)>50)go(c+(dy<0?1:-1));else if(Date.now()-t0<300&&(!c||!fresh()))go(c+(c&&x0<innerWidth/3?-1:1))});
+addEventListener('pointercancel',()=>{down=false;hold(false)});
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||!list.hidden)return;if(['ArrowRight','ArrowDown'].includes(e.key))go(c+1);if(['ArrowLeft','ArrowUp'].includes(e.key))go(c-1);if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();hold(!held)}});
+go(Math.min(n-1,+new URLSearchParams(location.search).get('s')||0));requestAnimationFrame(tick);
+const show=id=>document.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+s3.onsubmit=e=>{e.preventDefault();show('collab')};
+</script>
+<script>
+const PB={"aozora":"a/bg-aozora.webp","ren":"a/bg-ren.webp","sakura":"a/bg-sakura.webp"};
+{ // ucapan favorit: ketuk 2x di daftar semua ucapan, paling banyak 3
+ const l=list.querySelector('.wishes'),fav=new Set();let last=null,at=0;
+ const hint=document.createElement('p');hint.className='fav-hint';hint.setAttribute('aria-live','polite');shut.after(hint);
+ const tulis=m=>hint.textContent=m||('*ketuk 2x untuk menjadikan ucapan favorit ('+fav.size+'/3)');
+ const tandai=()=>[...l.children].forEach((e,i)=>{e.classList.toggle('fav',fav.has(i))});
+ all.addEventListener('click',()=>{tandai();tulis()});
+ l.addEventListener('click',e=>{const w=e.target.closest('.wish');if(!w)return;const now=Date.now();
+  if(w!==last||now-at>450){last=w;at=now;return}last=null;
+  const i=[...l.children].indexOf(w);
+  if(fav.has(i))fav.delete(i);else if(fav.size>=3)return tulis('Sudah 3. Ketuk 2x salah satunya untuk melepas.');else fav.add(i);
+  w.classList.toggle('fav',fav.has(i));tulis()});
+ if(location.search.includes('uji')){all.click();[0,4].forEach(i=>{l.children[i].click();l.children[i].click()})}
+}
+{ // halaman terakhir: ringkasan untuk story
+ const Q=["Two souls, one quiet forever.","In you, my heart found its home.","Love is a promise kept on ordinary days.","Of all the roads, mine led softly to you.","Forever begins with a gentle yes.","You are my favorite place to stay.","Grow old with me, the best is yet to bloom.","Where you go, my heart goes too.","Two hands, one journey, endless tomorrows.","I choose you, today and every dawn after.","Love turned two stories into one.","With you, even silence feels like music.","Side by side, in sunlight and in rain.","My heart knew you long before my eyes did.","And so, together, we begin."];
+ const BG={aozora:'#f1f6fa',ren:'#fbf9f6',sakura:'#f2f1f1',botan:'#f6f1ea',yuugure:'#f7eee9',yamato:'#d4c8ba',yonaka:'#1c192c',bara:'#fdf2f1',kage:'#e7e5e0',aizen:'#00282c',zasshi:'#ffffff',gyarari:'#eceeee',taipuraita:'#2c4a42',koyomi:'#f4efe4',tsuki:'#0a0f20'};
+ const cv=kanvas,x=cv.getContext('2d'),W=1080,H=1920,cache={};let polos=false,q=Math.floor(Math.random()*Q.length),foto=null,nomor=0;
+ const muat=src=>cache[src]||(cache[src]=new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=src}));
+ const url=s=>(s.match(/url\("?([^")]+)"?\)/)||[])[1];
+ const tutup=(im,X,Y,w,h)=>{const s=Math.max(w/im.width,h/im.height),sw=w/s,sh=h/s;x.drawImage(im,(im.width-sw)/2,(im.height-sh)/2,sw,sh,X,Y,w,h)};
+ const kotak=(X,Y,w,h,r)=>{x.beginPath();x.roundRect(X,Y,w,h,r)};
+ const baris=(s,max)=>{const out=[''];for(const k of s.split(' ')){const c=(out[out.length-1]+' '+k).trim();if(x.measureText(c).width>max&&out[out.length-1])out.push(k);else out[out.length-1]=c}return out};
+  const latarPremium=(x,t,bg,hias,tutup)=>{
+  if(bg){if(t==='sakura'){const s=1080/bg.width;x.drawImage(bg,0,0,1080,Math.max(1920,bg.height*s))}else tutup(bg,0,0,1080,1920)}
+  const warna={aozora:'#7e7900aa',ren:'#78262666',sakura:'#c995a2'}[t];
+  if(t!=='sakura'){x.strokeStyle=warna;x.lineWidth=3;x.beginPath();x.roundRect(46,90,988,1740,t==='ren'?40:24);x.stroke();if(t==='aozora'){x.lineWidth=2;x.beginPath();x.roundRect(60,104,960,1712,16);x.stroke()}}
+  hias.forEach((h,i)=>{if(!h.im)return;const w=270,hh=w*h.im.height/h.im.width;x.save();if(i%2){x.translate(1080,0);if(t!=='ren')x.scale(-1,1);else x.translate(-w,0)}x.drawImage(h.im,0,1920-hh,w,hh);x.restore()});
+ };
+ const gambar=async()=>{const no=++nomor,t=document.documentElement.dataset.t,cs=getComputedStyle(document.documentElement),v=k=>cs.getPropertyValue(k).trim();
+  const ink=v('--ink'),aksen=v('--red'),hd=v('--hd')+',serif',bf=v('--bf')+',sans-serif';
+  await Promise.all(['60px '+hd,'40px '+bf].map(f=>document.fonts.load(f).catch(()=>0)));
+  const latar=getComputedStyle(orn,'::before'),u=t!=='botan'&&url(latar.backgroundImage),hias=[];
+  for(const i of orn.children){const s=getComputedStyle(i),su=s.display!=='none'&&url(s.backgroundImage);if(su){const p=s.backgroundPosition.split(' ');hias.push({im:await muat(su),px:parseFloat(p[0])/100||0,py:parseFloat(p[1])/100||0,f:s.filter,o:+s.opacity})}}
+  const bg=u?await muat(u):null;
+  const [inv,mhr,ses]=await Promise.all([document.querySelector('.thumbs img.inv'),...document.querySelectorAll('.thumbs img:not(.inv)')].map(e=>muat(e.getAttribute('src'))));
+  if(no!==nomor)return;
+  x.save();x.filter='none';latarPremium(x,t,await muat(PB[t]),hias.length?hias:[],tutup);
+  hias.length=0;
+  if(t==='tsuki'){x.fillStyle='#efe4c8';for(let i=0;i<140;i++){x.globalAlpha=.25+(i%5)/10;x.beginPath();x.arc((i*397)%W,(i*823)%H,1+i%3,0,7);x.fill()}x.globalAlpha=1}
+  const dua=t==='yamato'||t==='yonaka';
+  for(const h of hias){if(!h.im)continue;
+   for(const atas of dua?[true,false]:[null]){
+    const yt=t==='yamato',lw=dua?(yt?.33:.35):.46,lh=dua?.26:.34,s=Math.min(W*lw/h.im.width,H*lh/h.im.height),w=h.im.width*s,hh=h.im.height*s;let X=(W-w)*h.px,Y=(H-hh)*h.py;
+    x.save();x.filter=h.f;x.globalAlpha=h.o;
+    if(dua){const geser=yt?65:100;X+=h.px<.5?-geser:geser}
+    if(dua){Y=atas?0:H-hh;if(atas!==yt){x.translate(0,2*Y+hh);x.scale(1,-1)}}
+    if(t==='aizen'&&h.py>.5)Y+=130;
+   if(t==='yuugure'&&h.px<.5&&h.py>.5)X-=w*.46;
+    x.drawImage(h.im,X,Y,w,hh);x.restore()}}
+  x.filter='none';x.globalAlpha=1;
+  if(t==='taipuraita'){x.fillStyle='#f1e9d8';x.fillRect(60,90,960,1740);x.save();x.beginPath();x.rect(60,90,960,1740);x.rect(90,120,900,1680);x.clip('evenodd');x.translate(540,960);x.rotate(-Math.PI/4);for(let i=-1600,k=0;i<1600;i+=48,k++){x.fillStyle=k%2?'#2f4f7a':'#b3342b';x.fillRect(i,-1600,28,3200)}x.restore()}
+  if(t==='koyomi'){x.fillStyle='#b3362a';x.fillRect(0,0,W,110);x.fillStyle='#f4efe4';for(const a of [300,780]){x.beginPath();x.arc(a,60,18,0,7);x.fill()}}
+  if(t==='tsuki'){x.fillStyle='#d9bd83';x.shadowColor='#d9bd83';x.shadowBlur=60;x.beginPath();x.arc(920,170,66,0,7);x.fill();x.shadowBlur=0}
+  if(t==='zasshi'){x.fillStyle='#141414';x.fillRect(70,120,940,8)}
+  if(t==='gyarari'){x.fillStyle='#2b2c2e';x.fillRect(0,80,W,18)}
+  const halo=BG[t];
+  const teks=(s,y,font,warna,max)=>{x.font=font;x.fillStyle=warna;x.textAlign='center';const judul=y<360;x.shadowColor=judul?'transparent':halo;x.shadowBlur=judul?0:18;x.fillText(s,540,y,max);x.fillText(s,540,y,max);x.shadowBlur=0};
+  if(t==='zasshi'){x.fillStyle='#f6d338';x.fillRect(250,270,580,44)}
+  teks('Alya & Raka',['yonaka','kage'].includes(t)?320:310,(['yonaka','kage'].includes(t)?'80px ':t==='ren'?'150px ':'90px ')+hd,t==='bara'?'#c26a6c':aksen,860);
+  teks('12 . 06 . 2027',['yonaka','kage'].includes(t)?422:385,'32px '+bf,ink);
+  x.save();x.beginPath();x.arc(540,605,170,0,7);x.fillStyle=v('--chip').startsWith('#')?v('--chip'):'#fff';x.fill();x.clip();
+  if(foto)tutup(foto,370,435,340,340);x.restore();
+  x.beginPath();x.arc(540,605,170,0,7);x.lineWidth=8;x.strokeStyle=aksen;x.stroke();
+  if(!foto){const gelap=false,c1=gelap?'#f6efdc':aksen;if(polos)teks('A & R',630,'80px '+hd,c1,400);else{teks('+',610,'300 100px '+bf,c1);teks('Upload foto',680,'600 30px '+bf,c1)}}
+  const label=(n,X,y)=>{x.font='600 28px '+bf;x.fillStyle=ink;x.textAlign='center';x.shadowColor=halo;x.shadowBlur=14;x.fillText(n,X,y);x.fillText(n,X,y);x.shadowBlur=0};
+  [[mhr,'Mahar',120],[ses,'Seserahan',720]].forEach(([im,n,X])=>{x.fillStyle=aksen;x.shadowColor='#0004';x.shadowBlur=24;kotak(X,970,240,360,20);x.fill();x.shadowBlur=0;
+   if(im){x.save();kotak(X+8,978,224,344,13);x.clip();tutup(im,X+8,978,224,344);x.restore()}
+   label(n,X+120,1386)});
+  x.fillStyle='#1c1c1e';x.shadowColor='#0006';x.shadowBlur=26;kotak(420,900,240,500,40);x.fill();x.shadowBlur=0;x.lineWidth=3;x.strokeStyle='#8a8a8e';x.stroke();
+  if(inv){x.save();kotak(431,911,218,478,30);x.clip();tutup(inv,431,911,218,478);x.restore()}
+  x.fillStyle='#1c1c1e';kotak(505,920,70,20,10);x.fill();
+  label('Undangan',540,1456);
+  [1,2,3,4,5].forEach((k,i)=>{x.beginPath();x.arc(380+i*80,1540,28,0,7);x.fillStyle=v('--m'+k);x.fill();x.lineWidth=3;x.strokeStyle='#ffffffcc';x.stroke()});
+  const kursif='italic 40px '+bf;x.font=kursif;const ls=baris('\u201C'+Q[q]+'\u201D',780);ls.forEach((s,i)=>teks(s,1650-(ls.length-2)*22+i*56,kursif,ink));
+  teks('@momentoprjct',1765,'600 30px '+bf,aksen);
+  x.restore()};
+ acak.onclick=()=>{q=(q+1+Math.floor(Math.random()*(Q.length-1)))%Q.length;gambar()};
+ pasang.onchange=()=>{const f=pasang.files[0];if(!f)return;const i=new Image();i.onload=()=>{foto=i;gambar()};i.src=URL.createObjectURL(f)};
+ bagi.onclick=async()=>{polos=true;await gambar();polos=false;cv.toBlob(async b=>{gambar();const f=new File([b],'story-alya-raka.png',{type:'image/png'});
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+  if(ios&&navigator.canShare&&navigator.canShare({files:[f]}))return navigator.share({files:[f]}).catch(()=>0);
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click()},'image/png')};
+ const K=S[S.length-1];
+ const segar=()=>{if(K.classList.contains('on'))gambar()};
+ new MutationObserver(segar).observe(K,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(()=>setTimeout(segar,60)).observe(document.documentElement,{attributes:true,attributeFilter:['data-t']});
+ for(const id of ['collab','yes','no']){const b=document.createElement('button');b.type='button';b.textContent='Lihat ringkasan kalian';b.onclick=()=>go(n-1);document.getElementById(id).append(b)}
+ setTimeout(segar,300);
+}
+{ // judul Yonaka dan Kage selalu satu baris: huruf mengecil sampai muat
+ const pas=()=>{const t=document.documentElement.dataset.t;for(const h of document.querySelectorAll('#track>section h2')){
+   h.style.removeProperty('font-size');h.style.removeProperty('white-space');if(t!=='yonaka'&&t!=='kage')continue;
+   h.style.removeProperty('line-height');if(h.querySelector('.duo')&&matchMedia('(max-width:899px),(max-height:559px)').matches){h.style.setProperty('line-height','1.8','important');h.style.setProperty('font-size','25px','important');continue}
+   const p=h.parentElement,c=getComputedStyle(p),muat=Math.min(p.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),h.closest('section').clientWidth-40)-6;if(muat<=0)continue;
+   h.style.setProperty('white-space','nowrap','important');const r=document.createRange();r.selectNodeContents(h);
+   const lebar=()=>r.getBoundingClientRect().width*(h.offsetWidth/(h.getBoundingClientRect().width||h.offsetWidth||1));
+   let f=parseFloat(getComputedStyle(h).fontSize);while(f>13&&lebar()>muat)h.style.setProperty('font-size',(f-=1)+'px','important')}};
+ const nanti=()=>setTimeout(pas,80);
+ new MutationObserver(nanti).observe(document.documentElement,{attributes:true,attributeFilter:['data-t']});
+ new MutationObserver(nanti).observe(track,{subtree:true,attributes:true,attributeFilter:['class','hidden']});
+ addEventListener('resize',nanti);document.fonts.ready.then(nanti);document.fonts.addEventListener('loadingdone',nanti);nanti();
+}
+{ // satu layar tanpa scroll: isi dikecilkan seperlunya, daftar ucapan dibagi per halaman
+ const semua=()=>document.querySelectorAll('#track>section');
+ const pas=()=>{ if(/INPUT|TEXTAREA/.test(document.activeElement?.tagName))return;
+  // judul halaman pertanyaan seukuran judul "Ternyata banyak yang sayang"; lewat --jd karena font-size inline dihapus pengatur judul lain
+  const acuan=[...document.querySelectorAll('#track h2')].find(h=>h.textContent.startsWith('Ternyata')),judul=document.querySelector('.ask .judul');
+  const samakan=d=>{if(acuan&&judul&&d.contains(judul))judul.style.setProperty('--jd',parseFloat(getComputedStyle(acuan).fontSize)*({aozora:1,ren:1.35,sakura:1}[document.documentElement.dataset.t]||1)*(acuan.closest('.in').style.zoom||1)/(d.style.zoom||1)+'px')};
+  semua().forEach((s,i)=>{const d=s.querySelector(':scope>.in');if(!d)return;let z=1;d.style.zoom='';samakan(d);
+   // sampul: ukuran asli selama teks, tombol, dan gambarnya masih utuh di layar
+   const lewat=()=>i?s.scrollHeight>s.clientHeight+1:[...d.querySelectorAll('h1,h2,p,button,img')].some(e=>e.offsetParent&&e.getBoundingClientRect().bottom>s.getBoundingClientRect().bottom-4);
+   while(lewat()&&z>.5){z-=.02;d.style.zoom=z;samakan(d)}s.scrollTop=0})};
+ const w=list.querySelector('.wishes'),nav=document.createElement('div');nav.id='hal';
+ nav.innerHTML='<button type="button" aria-label="Halaman sebelumnya">&lsaquo;</button><span></span><button type="button" aria-label="Halaman berikutnya">&rsaquo;</button>';list.append(nav);
+ const [mundur,no,maju]=nav.children;let hal=0,isi=[];
+ const tampil=()=>{hal=Math.max(0,Math.min(hal,isi.length-1));[...w.children].forEach(e=>e.classList.toggle('lain',!isi[hal]?.includes(e)));no.textContent=(hal+1)+' / '+isi.length;mundur.disabled=!hal;maju.disabled=hal>=isi.length-1};
+ const bagi=()=>{if(list.hidden||!w.children.length)return;[...w.children].forEach(e=>e.classList.remove('lain'));
+  const baris=[];[...w.children].forEach(e=>{const b=baris.at(-1);if(b&&b.atas===e.offsetTop){b.el.push(e);b.t=Math.max(b.t,e.offsetHeight)}else baris.push({atas:e.offsetTop,t:e.offsetHeight,el:[e]})});
+  const muat=w.clientHeight-4,sela=parseFloat(getComputedStyle(w).rowGap)||0,pinggir=parseFloat(getComputedStyle(w).paddingTop)+parseFloat(getComputedStyle(w).paddingBottom);isi=[];let pakai=pinggir;
+  baris.forEach(b=>{if(!isi.length||pakai+b.t>muat){isi.push([]);pakai=pinggir}isi.at(-1).push(...b.el);pakai+=b.t+sela});tampil()};
+ mundur.onclick=e=>{e.stopPropagation();hal--;tampil()};maju.onclick=e=>{e.stopPropagation();hal++;tampil()};
+ for(const ev of ['click','pointerdown','pointerup','touchstart','touchend'])nav.addEventListener(ev,e=>e.stopPropagation());
+ new MutationObserver(()=>{hal=0;requestAnimationFrame(bagi)}).observe(list,{attributes:true,attributeFilter:['hidden']});
+ new MutationObserver(()=>requestAnimationFrame(pas)).observe(document.getElementById('track'),{subtree:true,attributes:true,attributeFilter:['class']});
+ new MutationObserver(()=>requestAnimationFrame(pas)).observe(document.documentElement,{attributes:true,attributeFilter:['data-t']});
+ const ulang=()=>{pas();bagi()};addEventListener('resize',ulang);addEventListener('load',ulang);document.fonts.ready.then(ulang);
+ document.addEventListener('load',e=>{if(e.target.tagName==='IMG')requestAnimationFrame(pas)},true);
+ document.addEventListener('focusout',()=>setTimeout(pas,250));setTimeout(ulang,600);
+
+ // ketukan di bagian kosong kotak pertanyaan ikut memindahkan halaman (tombol dan isian tidak)
+ let ketuk=null;
+ document.querySelector('#track>section.ask').addEventListener('pointerdown',e=>{ketuk=e.target.closest('.card')&&!e.target.closest('a,button,input,textarea,select,label')&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)?{x:e.clientX,y:e.clientY,t:Date.now()}:null});
+ addEventListener('pointerup',e=>{const k=ketuk;ketuk=null;if(k&&Math.abs(e.clientX-k.x)<24&&Math.abs(e.clientY-k.y)<24&&Date.now()-k.t<600)go(c+(k.x<innerWidth/3?-1:1))});
+ addEventListener('pointercancel',()=>{ketuk=null});
+}
+</script><script>if(new URLSearchParams(location.search).has('satu'))document.getElementById('pilih').style.display='none'</script>
+</body></html>
