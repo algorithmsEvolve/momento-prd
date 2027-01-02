@@ -28,7 +28,7 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
 .st-draft{color:var(--mute)}.st-design{color:var(--dev)}.st-live{color:#2e7d4f}html[data-theme=dark] .st-live{color:#7fd0a0}
 </style></head><body>
 <div class="bar"><b>Template Tema Undangan</b><button id="thm" type="button">Mode gelap</button></div>
-<div class="main"><nav class="side" aria-label="Daftar tema"><h4>Tema</h4><a href="#tema-siap">Sudah dibuat</a><a href="#tema-ide">Bank ide</a><h4>Ide per tipe</h4><a href="#tema-classic">Classic</a><a href="#tema-signature">Signature</a><a href="#tema-premium">Premium</a></nav>
+<div class="main"><nav class="side" aria-label="Daftar tema"><h4>Tema</h4><a href="#tema-siap">Sudah dibuat</a><a href="#initial-logo">Initial Logo</a><a href="#tema-ide">Bank ide</a><h4>Ide per tipe</h4><a href="#tema-classic">Classic</a><a href="#tema-signature">Signature</a><a href="#tema-premium">Premium</a></nav>
 <main><div><h2 id="template-undangan">Template Tema Undangan</h2>
 <p>Tema yang sudah punya code bisa dibuka dan dibaca dokumentasinya. Setiap tema baru yang kita buat masuk ke sini beserta dokumentasi code-nya. Tema yang sudah tayang di website ada di <a href="https://momento.web.id/undangan-digital" target="_blank" rel="noopener">momento.web.id/undangan-digital</a>.</p>
 <p>Label status: <span class="st st-draft">Draft</span> desain belum jadi &nbsp; <span class="st st-design">Design</span> desain sudah fix, belum live &nbsp; <span class="st st-live">Live</span> sudah masuk web Momento (sudah dikerjakan Maomao).</p>
@@ -171,6 +171,24 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
   </div>
 </div>
 
+<h3 id="initial-logo">Initial Logo</h3>
+<div class="note dev"><b>Notes for developer</b><br>Stok logo inisial gaya klasik untuk semua pasangan huruf A sampai Z, termasuk huruf kembar (676 logo). Status <span class="st st-design">Design</span>: sedang dicek Vira satu per satu, <b>belum dikerjakan di web</b>. File vektor satu warna (<code>#8d9daa</code>, latar transparan) ada di <code>tema/logo/AB.svg</code>: huruf pertama lalu huruf kedua. WV, KL, dan FZ dirapikan manual; sisanya disusun otomatis.</div>
+<p>Pilih huruf pertama, lalu tandai tiap logo <b>Oke</b> atau <b>Revisi</b>. Ketuk gambarnya untuk memperbesar. Tanda tersimpan di perangkat ini saja, jadi kalau sudah selesai tekan <b>Salin daftar revisi</b> lalu kirim ke Takumi.</p>
+<div id="lg">
+  <div class="lg-az" role="group" aria-label="Huruf pertama"></div>
+  <div class="lg-bar">
+    <label>Cari <input id="lg-cari" type="text" maxlength="2" placeholder="AB" autocomplete="off" autocapitalize="characters"></label>
+    <button type="button" data-f="huruf" aria-pressed="true">Per huruf</button>
+    <button type="button" data-f="rev" aria-pressed="false">Yang revisi</button>
+    <button type="button" id="lg-salin">Salin daftar revisi</button>
+  </div>
+  <p class="muted" id="lg-hitung" aria-live="polite"></p>
+  <textarea id="lg-teks" rows="3" readonly hidden aria-label="Daftar revisi"></textarea>
+  <div class="lg-grid"></div>
+  <p class="muted" id="lg-kosong" hidden></p>
+  <button type="button" id="lg-lanjut"></button>
+</div>
+
 <h3 id="tema-ide">Bank ide, belum dibuat</h3>
 <div class="note dev"><b>Notes for developer</b><br>Ide di bawah <b>belum dipilih, belum dibuat, dan belum punya code</b>, jadi belum perlu dikerjakan. Kecuali yang bertanda "Sudah dibuat": lihat di bagian Sudah dibuat. Stardew sudah punya demo dan dokumentasi code, tetapi masih ide dan belum perlu dikerjakan.</div>
 <p>Ide dari Takumi, dicatat 27 Des 2026. Tanda ⭐ adalah saran Takumi, bukan keputusan. Ide Signature disimpan dulu. Ide Essential dan Classic dari Takumi sudah tayang semua, jadi dikeluarkan dari daftar ini. Koneko (Classic) ditambahkan 30 Des 2026. Stardew (Classic) dipindah ke daftar ini 30 Des 2026. Kantor Pos (Classic) ditambahkan 30 Des 2026. Photobooth dan Kantor Pos dipindah ke Sudah dibuat 30 Des 2026, keduanya Classic (Design), dengan nama Purikura dan Hagaki. Bawah Laut (Signature) dipindah ke Sudah dibuat 30 Des 2026 dengan nama Umi (Design). Pendopo Kamboja (Signature) dipindah ke Sudah dibuat 30 Des 2026 (Design). Signature berisi 7 ide. Nama contoh (Alya &amp; Raka, 12 Juni 2027, Bandung) hanya data rekaan. Ketuk gambar untuk memperbesar. Tipe tema ada di <a href="index.html#tipe-tema">1.1</a>.</p>
@@ -231,6 +249,78 @@ th,td{text-align:left;padding:8px 11px;border-bottom:1px solid var(--line);verti
 </table></div>
 
 </div></main></div>
+<style>
+#lg button{font:inherit;font-size:14px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+#lg input{font:inherit;width:64px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-transform:uppercase}
+.lg-az{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:10px 0}
+#lg .lg-az button{padding:0;font-weight:700}#lg .lg-az button.beres{border-color:#2e7d4f;color:#2e7d4f}
+#lg button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.lg-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#lg-teks{width:100%;font:inherit;font-size:14px;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.lg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:0 0 12px}
+.lg-k{border:2px solid var(--line);border-radius:12px;padding:8px;background:var(--card)}
+.lg-k.ok{border-color:#2e7d4f}.lg-k.rev{border-color:#d9822b}
+.lg-k img{display:block;width:100%;height:auto;aspect-ratio:1;background:#fbfaf8;border-radius:8px}
+.lg-k p{margin:6px 0;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}.lg-k p small{font-weight:400;color:var(--mute)}
+.lg-k div{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#lg .lg-k.ok button[data-v=ok]{background:#2e7d4f;color:#fff;border-color:#2e7d4f}
+#lg .lg-k.rev button[data-v=rev]{background:#d9822b;color:#fff;border-color:#d9822b}
+#foto img[src$=".svg"]{background:#fbfaf8;width:min(92vw,92vh)}
+</style>
+<script>
+(function(){
+var AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''),MANUAL={WV:1,KL:1,FZ:1},KEY='momento-initial-logo';
+var root=document.getElementById('lg'),az=root.querySelector('.lg-az'),grid=root.querySelector('.lg-grid'),cari=document.getElementById('lg-cari'),
+hitung=document.getElementById('lg-hitung'),kosong=document.getElementById('lg-kosong'),lanjut=document.getElementById('lg-lanjut'),teks=document.getElementById('lg-teks'),salin=document.getElementById('lg-salin');
+var cek={},huruf='A',filter='huruf';
+try{cek=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+function simpan(){try{localStorage.setItem(KEY,JSON.stringify(cek))}catch(e){}}
+function daftar(v){return Object.keys(cek).filter(function(p){return cek[p]===v}).sort()}
+function ringkas(){
+  var ok=daftar('ok').length,rev=daftar('rev').length;
+  hitung.textContent='Sudah dicek '+(ok+rev)+' dari 676 · Oke '+ok+' · Revisi '+rev;
+  [].forEach.call(az.children,function(b){
+    var h=b.textContent;
+    b.classList.toggle('beres',AZ.every(function(x){return cek[h+x]}));
+    b.setAttribute('aria-pressed',filter==='huruf'&&!cari.value&&h===huruf);
+  });
+}
+function kartu(p){
+  return '<div class="lg-k '+(cek[p]||'')+'" data-p="'+p+'"><img src="tema/logo/'+p+'.svg" alt="Logo inisial '+p+'" width="1000" height="1000" loading="lazy">'+
+    '<p>'+p+(MANUAL[p]?' <small>dirapikan manual</small>':'')+'</p><div><button type="button" data-v="ok" aria-pressed="false">Oke</button><button type="button" data-v="rev" aria-pressed="false">Revisi</button></div></div>';
+}
+function tampil(){
+  var q=cari.value.toUpperCase().replace(/[^A-Z]/g,''),list;
+  if(q.length===2)list=[q];
+  else if(q)list=AZ.map(function(x){return q+x});
+  else if(filter==='rev')list=daftar('rev');
+  else list=AZ.map(function(x){return huruf+x});
+  grid.innerHTML=list.map(kartu).join('');
+  kosong.hidden=list.length>0;kosong.textContent='Belum ada yang ditandai revisi.';
+  var n=AZ[AZ.indexOf(huruf)+1];
+  lanjut.hidden=!!q||filter!=='huruf'||!n;lanjut.textContent=n?'Lanjut huruf '+n:'';
+  [].forEach.call(root.querySelectorAll('[data-f]'),function(b){b.setAttribute('aria-pressed',!q&&b.getAttribute('data-f')===filter)});
+  ringkas();
+}
+AZ.forEach(function(h){var b=document.createElement('button');b.type='button';b.textContent=h;b.onclick=function(){huruf=h;filter='huruf';cari.value='';tampil()};az.appendChild(b)});
+[].forEach.call(root.querySelectorAll('[data-f]'),function(b){b.onclick=function(){filter=b.getAttribute('data-f');cari.value='';tampil()}});
+cari.oninput=tampil;
+lanjut.onclick=function(){huruf=AZ[AZ.indexOf(huruf)+1];tampil();az.scrollIntoView()};
+grid.addEventListener('click',function(e){
+  var b=e.target.closest('button[data-v]');if(!b)return;
+  var k=b.closest('.lg-k'),p=k.getAttribute('data-p'),v=b.getAttribute('data-v');
+  if(cek[p]===v)delete cek[p];else cek[p]=v;
+  simpan();k.className='lg-k '+(cek[p]||'');ringkas();teks.hidden=true;
+});
+salin.onclick=function(){
+  var r=daftar('rev');
+  teks.value=r.length?'Revisi initial logo ('+r.length+'): '+r.join(', '):'Belum ada yang ditandai revisi.';
+  teks.hidden=false;teks.select();
+  if(navigator.clipboard)navigator.clipboard.writeText(teks.value).then(function(){salin.textContent='Tersalin';setTimeout(function(){salin.textContent='Salin daftar revisi'},1500)},function(){});
+};
+tampil();
+})();
+</script>
 <script>
 (function(){var r=document.documentElement,b=document.getElementById('thm'),v=null;
 try{v=localStorage.getItem('prd-theme')}catch(e){}
