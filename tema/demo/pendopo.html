@@ -8,7 +8,9 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 h1{font:400 min(76px,8.6vh) Pinyon;line-height:1}
 .dan{font:italic 400 30px Cormorant;color:#9C5A33;line-height:1}
 .gar{width:130px;height:1px;background:#9C5A33;margin:8px auto;position:relative}.gar:after{content:"";position:absolute;left:61px;top:-4px;width:8px;height:8px;background:#9C5A33;transform:rotate(45deg)}
-#cover{padding-top:5vh;padding-bottom:4vh}#cover .dan{margin:2.2vh 0 2.6vh}
+#cover{padding-top:5vh;padding-bottom:4vh;transition:opacity 1.4s ease-in-out,translate 1.6s ease-in-out}#cover.off{translate:0 -28px}.nama2{display:contents}
+@media(min-width:760px){.nama2{display:flex;align-items:center;justify-content:center;gap:28px;margin:1.5vh 0}.nama2 h1{font-size:min(92px,11vh)}#cover .nama2 .dan{margin:0;font-size:38px}}
+#cover .dan{margin:2.2vh 0 2.6vh}
 .yth{margin-top:auto;background:#FBF3E2f2;border:1px solid #9C5A33;outline:4px solid #FBF3E2f2;border-radius:12px;padding:7px 26px;font:500 13px Hanken}.yth b{display:block;font:400 20px Cormorant}
 button{cursor:pointer;font:600 15px Hanken;border:0}
 #buka{margin-top:14px;background:#1F4A3C;color:#FBF3E2;border-radius:30px;padding:13px 34px;outline:1px solid #E8C67A;outline-offset:-5px;box-shadow:0 8px 16px #0005}
@@ -19,7 +21,7 @@ button{cursor:pointer;font:600 15px Hanken;border:0}
 #sapa p{font:italic 400 24px Cormorant;background:#FBF3E2e6;border-radius:40px;padding:6px 24px}
 </style></head><body>
 <canvas id="c"></canvas>
-<div class="lyr" id="cover"><div class="kap">THE WEDDING OF</div><h1>Alya</h1><div class="dan">&amp;</div><h1>Raka</h1><div class="gar"></div><div class="kap">12 . 06 . 2027</div>
+<div class="lyr" id="cover"><div class="kap">THE WEDDING OF</div><div class="nama2"><h1>Alya</h1><div class="dan">&amp;</div><h1>Raka</h1></div><div class="gar"></div><div class="kap">12 . 06 . 2027</div>
 <div class="yth">Kepada Yth.<b class="tamu">Bapak/Ibu Tamu Undangan</b></div><button id="buka">Buka undangan</button></div>
 <div class="lyr off" id="sapa"><p>Halo, <span class="tamu">Bapak/Ibu Tamu Undangan</span></p></div>
 <div id="info" class="off"><span>Naikkan volume, ada pesan suara dari kami</span></div>
@@ -85,7 +87,7 @@ function gambar(now){
   if(T>=9.3&&!terbuka){terbuka=true;$('#lewati').classList.add('off');terbuka=true;bukaIsi();isi.classList.add('bebas')}
   if(T>=9.35)hadirkan();
   if(T>=AKHIR)tamat()}
- const t=T,pagi=mulai===null?1:halus(0,3.2,t);
+ const t=T,pagi=1;
  x.setTransform(dpr,0,0,dpr,0,0);
  // langit: subuh ke pagi
  const gl=x.createLinearGradient(0,0,0,H);gl.addColorStop(0,warna('#2B3A5C','#F8EBD3',pagi));gl.addColorStop(.45,warna('#7A5A78','#FBE3C6',pagi));gl.addColorStop(.75,warna('#D98B74','#F3D3BC',pagi));x.fillStyle=gl;x.fillRect(0,0,W,H);
@@ -188,9 +190,12 @@ $('#lewati').onclick=()=>{pesan.pause();musik.volume=.5;tamat()};
 .alur li{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;position:relative}
 .alur li::before{content:'';position:absolute;left:calc(50% - 1.5px);top:-15px;bottom:-15px;width:3px;background:#D8AE5E}
 .alur li:first-child::before{top:50%}.alur li:last-child::before{bottom:50%}
-.alur .ikon{grid-area:1/1;justify-self:center;width:clamp(96px,14vw,128px);aspect-ratio:1;filter:drop-shadow(0 7px 8px #1f3b3035);animation:apung 5s ease-in-out infinite alternate}
-@keyframes apung{to{translate:0 -9px}}
-.alur .ikon img{width:100%;height:100%;display:block}
+.alur .ikon{grid-area:1/1;justify-self:center;width:clamp(54px,8vw,70px);aspect-ratio:1;filter:drop-shadow(0 7px 8px #1f3b3035);animation:terbang 5.5s ease-in-out infinite}
+@keyframes terbang{0%,100%{translate:0 0;rotate:-7deg}25%{translate:14px -14px;rotate:8deg}50%{translate:-4px -6px;rotate:-3deg}75%{translate:-14px 10px;rotate:9deg}}
+@keyframes kepak{to{scale:.45 1}}
+.alur li:nth-child(2) .ikon{animation-delay:-1.4s}.alur li:nth-child(3) .ikon{animation-delay:-2.8s}.alur li:nth-child(4) .ikon{animation-delay:-4.1s}
+@media(prefers-reduced-motion:reduce){.alur .ikon,.alur .ikon img{animation:none}}
+.alur .ikon img{width:100%;height:100%;display:block;animation:kepak .32s ease-in-out infinite alternate}
 .alur .titik{grid-area:1/2;justify-self:center;position:relative;z-index:1;width:16px;height:16px;border-radius:50%;background:#FCF4E2;border:3px solid #9C5A33;transition:.5s}
 .alur li.ada .titik{background:#E9808F;box-shadow:0 0 0 6px #E9B3C188}
 .alur .teks{grid-area:1/3;text-align:left;background:#FCF4E2f2;border:1px solid #D8AE5E;border-radius:18px;padding:9px 13px;font-size:16px;line-height:1.35}
@@ -378,13 +383,13 @@ $$('[data-salin]').forEach(b=>b.onclick=()=>{navigator.clipboard?.writeText(b.da
 $('#kuncup').onclick=e=>{const b=e.currentTarget,o=b.classList.toggle('buka');b.setAttribute('aria-expanded',o);$('#janji').classList.toggle('buka',o)};
 function hitung(){const d=Math.max(0,(new Date('2027-06-12T08:00:00+07:00')-Date.now())/1000|0);$('#hitung').innerHTML=[['Hari',d/86400|0],['Jam',d%86400/3600|0],['Menit',d%3600/60|0],['Detik',d%60]].map(([n,v])=>'<div><span><b>'+v+'</b>'+n+'</span></div>').join('')}hitung();setInterval(hitung,1000);
 $('#kal').innerHTML=['Sn','Sl','Rb','Km','Jm','Sb','Mg'].map(h=>'<span><b>'+h+'</b></span>').join('')+'<span></span>'+[...Array(30)].map((_,i)=>'<span class="'+(i==11?'hari':'')+'">'+(i+1)+'</span>').join('');
-// 10 foto bergiliran di 6 jendela, tiap jendela ganti setiap 5 detik
+// 10 foto bergiliran di 6 jendela; setelah keenamnya berganti, diam 3 detik
 const slot=[...Array(6)].map((_,i)=>{const f=document.createElement('figure');f.className='muncul';f.innerHTML='<img src="'+FOTO[i]+'" alt="Foto kenangan">';$('#jendela').append(f);io.observe(f);return f});
 let giliran=0,berikut=6;
-setInterval(()=>{if(!isi.classList.contains('buka')||document.hidden)return;const f=slot[giliran++%6];
+(function ganti(){let tunda=833;if(isi.classList.contains('buka')&&!document.hidden){const f=slot[giliran++%6];
  const pakai=slot.map(s=>s.querySelector(':scope>img').getAttribute('src'));while(pakai.includes(FOTO[berikut%10]))berikut++;
  const lama=f.querySelector(':scope>img'),asal=lama.getAttribute('src');lama.src=FOTO[berikut++%10];
- const daun=['ki','ka'].map(n=>{const d=document.createElement('i');d.className='daun '+n;d.innerHTML='<img alt="">';d.firstChild.src=asal;f.append(d);return d});setTimeout(()=>daun.forEach(d=>d.remove()),1800)},5000/6);
+ const daun=['ki','ka'].map(n=>{const d=document.createElement('i');d.className='daun '+n;d.innerHTML='<img alt="">';d.firstChild.src=asal;f.append(d);return d});setTimeout(()=>daun.forEach(d=>d.remove()),1800);if(giliran%6===0)tunda=4700}setTimeout(ganti,tunda)})();
 $('#kado').innerHTML=['Mesin kopi','Set seprai','Set panci','Teko','Set mangkok','Lampu meja'].map((n,i)=>'<div class="kartu"><img src="'+KADO[i]+'" alt="'+n+'"><b>'+n+'</b><a class="tbl" target="_blank" rel="noopener" href="https://www.tokopedia.com/search?q='+encodeURIComponent(n)+'">Kirim kado</a></div>').join('');
 const tambah=(n,t,atas)=>{const d=document.createElement('div'),b=document.createElement('b');b.textContent=n;d.append(b,t);$('#daftar')[atas?'prepend':'append'](d)};
 [['Dina','Selamat ya! Semoga jadi keluarga yang hangat.'],['Bagas','Lancar sampai hari H, bro.'],['Tante Rini','Sakinah, mawaddah, warahmah. Aamiin.'],['Sekar','Akhirnya! Aku datang paling awal.'],['Pak Darto','Barakallahu lakuma wa baraka alaikuma.'],['Nadia','Cantik sekali undangannya. Bahagia selalu!'],['Fajar','Semoga rukun terus sampai kakek nenek.'],['Ibu Wulan','Ikut bahagia, semoga diberi rezeki yang luas.'],['Yoga','Ditunggu traktirannya, pengantin baru.'],['Ayu','Peluk jauh untuk kalian berdua.']].forEach(([n,t])=>tambah(n,t));
