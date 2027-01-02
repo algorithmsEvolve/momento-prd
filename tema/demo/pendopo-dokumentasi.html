@@ -18,40 +18,42 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <body>
 <p><a href="../../template.html#template-undangan">← Template Tema Undangan</a></p>
 <h1>Dokumentasi code: tema Pendopo Kamboja</h1>
-<p class="muted">Tipe Signature (perjalanan menuju pendopo joglo: pembuka bergerak lalu parallax dari pagi sampai malam). Disetujui Vira 30 Des 2026. Dicatat untuk Maomao.</p>
+<p class="muted">Tipe Signature (perjalanan menuju pendopo joglo: pembuka bergerak lalu parallax dari pagi sampai malam). Disetujui Vira 30 Des 2026, direvisi 2 Jan 2027. Dicatat untuk Maomao.</p>
 <p><a class="btn" href="pendopo.html" target="_blank" rel="noopener">Buka tema</a><a class="btn" href="pendopo.html" download>Unduh code jadi</a><a class="btn" href="pendopo-source.zip" download>Unduh sumber (zip)</a></p>
 
 <h2>1. Bentuk</h2>
 <p>Satu berkas HTML berdiri sendiri (sekitar 3,6 MB; gambar, huruf, musik, video, dan suara sudah tertanam). Ilustrasi berupa lapisan SVG yang dirender sekali ke canvas, tanpa video pembuka. Huruf Pinyon Script, Cormorant Garamond, dan Hanken Grotesk.</p>
 <div class="scr"><table>
 <tr><th>Berkas</th><th>Isi</th></tr>
-<tr><td><code>page.html</code></td><td>Sampul, pembuka, halaman mempelai. Media ditandai <code>{{nama}}</code>.</td></tr>
-<tr><td><code>isi.html</code></td><td>Semua bagian setelah mempelai, data contoh, latar parallax, kolam koi.</td></tr>
+<tr><td><code>page.html</code></td><td>Sampul, pembuka, gapura. Media ditandai <code>{{nama}}</code>.</td></tr>
+<tr><td><code>isi.html</code></td><td>Semua bagian isi (hitung mundur sampai penutup), data contoh, latar parallax, kolam koi.</td></tr>
 <tr><td><code>flora.js</code>, <code>kit.js</code>, <code>bantu.js</code>, <code>lib.js</code></td><td>Gambar joglo, gunung, sawah, bunga, dan lapisan lain.</td></tr>
-<tr><td><code>assets/</code>, <code>fonts/</code></td><td>Foto, video, musik, contoh rekaman, logo, huruf.</td></tr>
+<tr><td><code>assets/</code>, <code>fonts/</code></td><td>Foto, video, musik, contoh rekaman, huruf.</td></tr>
 <tr><td><code>gen.js</code></td><td>Menyatukan semuanya menjadi <code>out/index.html</code>.</td></tr>
 </table></div>
 <pre><code>node gen.js</code></pre>
 
 <h2>2. Alur tamu</h2>
-<p>Sampul (nama mempelai, tanggal, "Kepada Yth."), tombol "Buka undangan". Rekaman suara langsung berbunyi, kamera berjalan ke pendopo. Gambar <b>menahan di depan pintu</b> sampai rekaman hampir selesai, lalu pintu terbuka dan masuk ke halaman mempelai tanpa potongan. Pembuka bisa dilewati dan diputar ulang.</p>
+<p>Sampul (nama mempelai, tanggal, "Kepada Yth."), tombol "Buka undangan". Rekaman suara langsung berbunyi, kamera berjalan ke pendopo. Gambar <b>menahan di depan pintu</b> sampai rekaman hampir selesai, lalu pintu terbuka dan masuk ke halaman hitung mundur tanpa potongan. Pembuka bisa dilewati dan diputar ulang.</p>
 <div class="scr"><table>
 <tr><th>Urutan isi</th><th>Isi</th></tr>
-<tr><td>1. Pembuka dan Mempelai</td><td>Hitung mundur, lalu Sang Mempelai: foto, nama, orang tua.</td></tr>
-<tr><td>2. Hari Bahagia</td><td>Kalender, Akad, Resepsi, simpan ke kalender.</td></tr>
-<tr><td>3. Lokasi</td><td>Gambar pendopo, pratinjau peta, buka peta, salin alamat, kolam koi.</td></tr>
-<tr><td>4. Galeri</td><td>10 foto dalam 6 jendela, berganti bergiliran (tiap jendela 5 detik), video.</td></tr>
-<tr><td>5. Cerita Kami</td><td>Garis cerita empat kejadian berselang kiri dan kanan, bunga yang bisa diketuk.</td></tr>
-<tr><td>6. Konfirmasi</td><td>RSVP.</td></tr>
-<tr><td>7. Ucapan &amp; Doa</td><td>Form dan daftar ucapan.</td></tr>
-<tr><td>8. Tanda Kasih</td><td>Rekening, alamat kirim, 6 online wedding gift.</td></tr>
-<tr><td>9. Jangan Lupa</td><td>Dress code, Add Yours, salam penutup, logo Momento.</td></tr>
+<tr><td>1. Menanti Hari Bahagia</td><td>Satu layar sendiri (<code>section.pembuka</code>): foto kedua mempelai dan hitung mundur. HP atas bawah, desktop kiri kanan. Isi muncul bertahap lewat class <code>hadir</code>.</td></tr>
+<tr><td>2. Sang Pengantin</td><td>Ayat, foto, nama, orang tua.</td></tr>
+<tr><td>3. Hari Temanten</td><td>Kalender, Akad, Resepsi, simpan ke kalender.</td></tr>
+<tr><td>4. Lokasi</td><td>Gambar pendopo, pratinjau peta, buka peta, salin alamat, kolam koi.</td></tr>
+<tr><td>5. Jendela Kenangan</td><td>10 foto dalam 6 jendela, berganti bergiliran (tiap jendela 5 detik), video.</td></tr>
+<tr><td>6. Jalan ke Pendopo</td><td>Garis cerita empat kejadian berselang kiri dan kanan, bunga yang bisa diketuk.</td></tr>
+<tr><td>7. RSVP</td><td>Konfirmasi hadir.</td></tr>
+<tr><td>8. Doa Restu</td><td>Form dan daftar ucapan.</td></tr>
+<tr><td>9. Tanda Kasih</td><td>Rekening, alamat kirim, 6 online wedding gift.</td></tr>
+<tr><td>10. Sebelum Datang</td><td>Dress code, Add Yours.</td></tr>
+<tr><td>11. Penutup</td><td>Satu layar sendiri (<code>section#penutup</code>): kamboja berkumpul jadi karangan di sekitar inisial mengikuti gulir, kutipan mempelai, nama, pendopo kecil, tombol putar ulang, teks kaki tanpa logo. Lapisan bergerak parallax (<code>data-geser</code>).</td></tr>
 </table></div>
 
 <h2>3. Aturan gerak dan tampilan</h2>
 <ul>
 <li><b>Suara harus dimulai di dalam ketukan "Buka undangan"</b> (aturan putar otomatis browser).</li>
-<li>Judul bagian tanpa latar bulat. Logo Momento di kaki tanpa latar putih.</li>
+<li>Judul bagian tanpa latar bulat. Kaki tanpa logo, hanya teks momento.web.id | @momentoprjct.</li>
 <li>Langit berubah mengikuti gulir: pagi, siang, senja, malam berlampion. Tulisan judul berubah terang saat gelap.</li>
 <li>Desktop memenuhi layar penuh; HP responsif.</li>
 <li>Hiasan tidak boleh menutupi nama mempelai.</li>
@@ -61,13 +63,14 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <div class="scr"><table>
 <tr><th>Fungsi</th><th>Tugas</th></tr>
 <tr><td><code>masuk</code>, <code>gambar</code>, <code>tamat</code></td><td>Pembuka, penahanan selama rekaman, pindah ke isi.</td></tr>
-<tr><td><code>ruangMempelai</code></td><td>Gapura halaman mempelai.</td></tr>
+<tr><td><code>ruangMempelai</code>, <code>hadirkan</code></td><td>Gapura dan munculnya halaman hitung mundur.</td></tr>
+<tr><td><code>penutup</code></td><td>Karangan kamboja dan parallax penutup.</td></tr>
 <tr><td><code>latar</code>, <code>kolam</code></td><td>Latar parallax dan kolam koi.</td></tr>
 <tr><td><code>hiasIsi</code></td><td>Hiasan awan, bunga, dan pendopo pada isi.</td></tr>
 </table></div>
 
 <h2>5. Data yang harus disambung ke Form Isi Data</h2>
-<p>Nama panggilan dan lengkap, orang tua, foto mempelai, 10 foto galeri, video, cerita, acara dan tanggal (juga hitung mundur, kalender, tautan simpan kalender), lokasi dan tautan peta, rekening, alamat kirim, 6 barang hadiah beserta tautan, rekaman suara, musik, dress code, Add Yours. Data masih ditulis langsung di <code>page.html</code> dan <code>isi.html</code>.</p>
+<p>Nama panggilan dan lengkap, orang tua, foto mempelai, foto berdua, kutipan penutup, 10 foto galeri, video, cerita, acara dan tanggal (juga hitung mundur, kalender, tautan simpan kalender), lokasi dan tautan peta, rekening, alamat kirim, 6 barang hadiah beserta tautan, rekaman suara, musik, dress code, Add Yours. Data masih ditulis langsung di <code>page.html</code> dan <code>isi.html</code>.</p>
 
 <h2>6. Parameter link</h2>
 <p><code>?to=Nama%20Tamu</code> menampilkan nama tamu. <code>?senyap</code> mematikan semua suara, hanya untuk uji.</p>
@@ -76,7 +79,7 @@ pre{background:rgba(128,128,128,.14);padding:12px;border-radius:8px;overflow-x:a
 <ul>
 <li>RSVP hanya menampilkan pemberitahuan dan ucapan hanya muncul sementara. Keduanya harus disambung ke server.</li>
 <li>Rekaman masih suara komputer contoh. Ganti dengan rekaman asli; lama penahanan mengikuti panjang rekaman.</li>
-<li>Lagu, foto, video, nama, alamat, rekening, dan barang hadiah adalah contoh. Ganti dan pastikan hak pakainya.</li>
+<li>Lagu, foto, video, kutipan penutup, nama, alamat, rekening, dan barang hadiah adalah contoh. Ganti dan pastikan hak pakainya.</li>
 <li>Belum diuji di HP asli.</li>
 </ul>
 
